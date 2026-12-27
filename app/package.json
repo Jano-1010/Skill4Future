@@ -1,0 +1,20 @@
+{
+  "name": "skill4future-app",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "www": "node www.mjs",
+    "ios": "node www.mjs && cap sync ios",
+    "xcode": "cap open ios"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@capacitor/core": "9.2.1",
+    "@capacitor/ios": "9.2.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "9.2.1"
+  }
+}

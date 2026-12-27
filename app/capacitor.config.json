@@ -1,0 +1,7 @@
+{
+  "appId": "ch.skill4future.app",
+  "appName": "Skill4Future",
+  "webDir": "www",
+  "loggingBehavior": "debug",
+  "ios": { "contentInset": "never" }
+}

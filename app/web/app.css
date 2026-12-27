@@ -1,0 +1,21 @@
+/* Nur in der App: Abstand zu Kamera und Home-Balken, Leiste unten, Teilen-Knopf */
+:root{--leiste:calc(56px + env(safe-area-inset-bottom));}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(84px + env(safe-area-inset-top));}
+body{padding-bottom:var(--leiste);-webkit-tap-highlight-color:transparent;}
+.site-header{padding-top:env(safe-area-inset-top);}
+.site-header,.site-footer,#inhalt{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right);}
+/* Farbige Flächen laufen bis zum Bildschirmrand, der Text bleibt im sicheren Bereich */
+.paths,.areas,.topic-hero,.topic-body{margin-left:calc(-1*env(safe-area-inset-left));margin-right:calc(-1*env(safe-area-inset-right));border-left:env(safe-area-inset-left) solid transparent;border-right:env(safe-area-inset-right) solid transparent;}
+a,button,img{-webkit-touch-callout:none;}
+.app-leiste{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;justify-content:center;height:var(--leiste);padding:0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);background:var(--s4f-flaeche);border-top:1px solid var(--s4f-linie);}
+.app-leiste a{flex:1;max-width:170px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;color:var(--s4f-grau);font-size:12px;font-weight:600;text-decoration:none;}
+.app-leiste a[aria-current]{color:var(--s4f-blau);}
+.app-leiste svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;}
+.app-teilen{all:unset;box-sizing:border-box;width:44px;height:44px;display:flex;align-items:center;justify-content:center;color:var(--s4f-blau);cursor:pointer;}
+.app-teilen svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+.app-teilen:focus-visible,.app-leiste a:focus-visible{outline:2px solid var(--s4f-akzent);outline-offset:-3px;}
+/* Zählt die nutzbare Breite ohne den Rand neben Kamera oder Statusanzeige */
+.site-header{container-type:inline-size;}
+@container (max-width:430px){.site-header .brand{gap:8px;}.site-header .brand img{width:36px;height:36px;}.site-header .brand span{font-size:17px;}.site-header .head-r{gap:6px;}}
+@container (max-width:350px){.site-header .brand span{display:none;}}
+@media print{.app-leiste,.app-teilen{display:none!important;}body{padding-bottom:0;}.site-header{padding-top:0;}}
