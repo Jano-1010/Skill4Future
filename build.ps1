@@ -201,7 +201,7 @@ Get-ChildItem (Join-Path $root 'content/themen') -Filter *.md | ForEach-Object {
     id = $id; bereich = $meta['bereich']; titel = $meta['titel']; kurz = $meta['kurztitel']
     icon = $meta['icon']; order = [int]$meta['reihenfolge']
     verwandt = @(($meta['verwandt'] -split ',') | ForEach-Object { $_.Trim() } | Where-Object { $_ })
-    video = $meta['video']; stand = $(if ($meta['stand']) { $meta['stand'] } else { $STAND_DEFAULT })
+    video = $meta['video']; vorlage = $meta['vorlage']; stand = $(if ($meta['stand']) { $meta['stand'] } else { $STAND_DEFAULT })
     lead = $lead; leadFirst = (Plain ($leadParas | Select-Object -First 1).Replace("`n", ' ').Trim())
     sections = $sections; minutes = [Math]::Max(1, [Math]::Ceiling($words / 190))
   }
@@ -293,6 +293,7 @@ foreach ($t in $topics) {
     if ($cls -eq 'sec checks') { [void]$sb.Append('<p class="progress" aria-live="polite"></p>' + "`n") }
     [void]$sb.Append((Render-Blocks $s.lines))
     if ($cls -eq 'sec checks') { [void]$sb.Append('<button type="button" class="print-btn" id="printBtn">Drucken oder als PDF sichern</button><p class="hinweis">Deine Haken werden nicht gespeichert. Drucke die Seite aus, wenn du sie behalten willst.</p>' + "`n") }
+    if ($cls -eq 'sec checks' -and $t.vorlage) { [void]$sb.Append('<p class="vorlage"><a href="../downloads/' + $t.vorlage + '.pdf" download>Gratis-Vorlage zum Thema herunterladen (PDF)</a></p>' + "`n") }
     [void]$sb.Append('</section>' + "`n")
     [void]$toc.Append('<li><a href="#' + $sid + '">' + (Inline $s.title) + '</a></li>')
   }

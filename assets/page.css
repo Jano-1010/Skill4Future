@@ -167,3 +167,5 @@ td{font-variant-numeric:tabular-nums;}
 .topic-hero h1,.sec h2{hyphens:auto;overflow-wrap:anywhere;}
 .pn{min-width:0;font-size:17px;padding:12px;hyphens:auto;overflow-wrap:anywhere;}
 }
+.sec .vorlage{margin:16px 0 0;font-weight:600;}
+@media print{.vorlage{display:none;}}

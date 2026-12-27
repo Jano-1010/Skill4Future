@@ -1,0 +1,29 @@
+/* Gestaltung der PDF-Vorlagen (A4) */
+@font-face{font-family:'League Spartan';src:url('../../assets/fonts/league-spartan.woff2') format('woff2');font-weight:100 900;}
+@font-face{font-family:'Source Sans 3';src:url('../../assets/fonts/source-sans-3.woff2') format('woff2');font-weight:200 900;}
+@page{size:A4;margin:0;}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+body{font:10.5pt/1.42 'Source Sans 3',sans-serif;color:#0F1B2D;}
+.s{width:210mm;height:297mm;padding:13mm 16mm 18mm;position:relative;overflow:hidden;break-after:page;}
+.s:last-child{break-after:auto;}
+header{display:flex;align-items:center;gap:9px;font:600 10pt 'League Spartan';letter-spacing:.06em;text-transform:uppercase;color:#164782;border-bottom:1.5px solid #164782;padding-bottom:7px;margin-bottom:15px;}
+header img{width:26px;height:26px;}header span:last-child{margin-left:auto;font:400 9pt 'Source Sans 3';letter-spacing:0;text-transform:none;color:#5A6474;}
+h1{font:600 25pt/1.05 'League Spartan';color:#164782;margin-bottom:5px;}
+h2{font:600 13.5pt/1.2 'League Spartan';color:#164782;margin:15px 0 6px;}
+p{margin-bottom:6px;}.lead{font-size:12pt;color:#5A6474;margin-bottom:10px;}
+table{width:100%;border-collapse:collapse;}
+th{background:#EAF0F8;color:#164782;text-align:left;font-weight:600;padding:5px 8px;font-size:9.5pt;}
+td{border-bottom:1px solid #CBD9EC;padding:5.5px 8px;vertical-align:top;}
+th.b,td.b{width:30mm;text-align:right;}td.b{color:#5A6474;}
+tr.t td{font-weight:600;background:#F5F7FA;border-top:1.5px solid #164782;}
+ul{list-style:none;}ul.c li{padding:3.5px 0 3.5px 23px;position:relative;}
+ul.c li::before{content:'';position:absolute;left:0;top:6px;width:11px;height:11px;border:1.4px solid #164782;border-radius:2.5px;}
+ul.p li{padding:2px 0 2px 14px;position:relative;}ul.p li::before{content:'';position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:#4FA3E0;}
+.z{display:grid;grid-template-columns:1fr 1fr;gap:0 9mm;}
+.k{background:#E6F2FB;border-radius:7px;padding:9px 13px;margin:12px 0;}.k p:last-child{margin:0;}
+.l{border-bottom:1px solid #9DB6D9;height:8.2mm;}
+.f{display:flex;gap:9mm;margin-bottom:6px;}.f div{flex:1;border-bottom:1px solid #9DB6D9;padding:9px 0 3px;color:#5A6474;font-size:9.5pt;}
+/* .weit: mehr Schreibraum, .eng: volle Seiten */
+.weit ul.c li{padding-top:6.5px;padding-bottom:6.5px;}.weit ul.c li::before{top:9px;}.weit h2{margin-top:21px;}
+.eng td{padding-top:3.8px;padding-bottom:3.8px;}.eng h2{margin:11px 0 4px;}
+footer{position:absolute;left:16mm;right:16mm;bottom:8mm;font-size:8pt;color:#5A6474;border-top:1px solid #CBD9EC;padding-top:5px;display:flex;justify-content:space-between;}

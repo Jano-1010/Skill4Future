@@ -25,7 +25,9 @@ Website: https://jano-1010.github.io/Skill4Future/
 | `content/themen/*.md` | **Die Inhalte**, ein Markdown-Dokument pro Thema |
 | `content/lernpfade.json` | Lernpfade und Aussagen des Einstiegs-Checks |
 | `content/bereiche.json` | Hauptbereiche und Untergruppen |
-| `content/seiten/*.html` | Startseite, Einstieg, Über uns, Datenschutz (nur der Inhalt) |
+| `content/seiten/*.html` | Startseite, Einstieg, Gratis-Vorlagen, Über uns, Datenschutz (nur der Inhalt) |
+| `content/downloads/*.html` | Quellen der Gratis-PDFs. Nach einer Änderung im Browser öffnen und als PDF nach `downloads/` drucken (A4, ohne Ränder, mit Hintergrundgrafiken) |
+| `downloads/*.pdf` | Gratis-Vorlagen. **Bezahlte Unterlagen nie hier ablegen**, das Repository ist öffentlich |
 | `content/_rahmen.html` | Gemeinsamer Rahmen aller Seiten: Kopf, Menü, Fusszeile, Sicherheitsregeln |
 | `content/_thema.html`, `content/_pfad.html` | Vorlagen für Themen- und Lernpfadseiten |
 | `build.ps1` | Erzeugt alle Seiten und `assets/nodes.js` aus `content/` |
@@ -51,6 +53,7 @@ kurztitel: Säule 3a        # Beschriftung im Netz
 icon: 🔒
 reihenfolge: 3             # Position im Bereich
 verwandt: etf, saeule2     # IDs verwandter Themen
+vorlage: monatsbudget      # optional, Name eines PDF in downloads/
 video:                     # optional, YouTube-Link (wird als Link gezeigt, nicht eingebettet)
 stand: Oktober 2026
 ---

@@ -88,3 +88,4 @@
 .group>p{color:var(--s4f-grau);font-size:16px;line-height:1.5;margin:4px 0 14px;}
 .group+.group{margin-top:28px;}
 @media (max-width:560px){.start{padding:48px 18px 44px;}.paths__in{padding:44px 18px;}.paths h2,.hero__title,.ein__alt h2{font-size:32px;}}
+.start__dl a{color:var(--s4f-blau);font-size:17px;}
