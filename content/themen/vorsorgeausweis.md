@@ -6,7 +6,7 @@ kurztitel: Vorsorgeausweis
 icon: 📄
 reihenfolge: 6
 verwandt: saeule2, vorsorgeluecke
-stand: Oktober 2026
+stand: Dezember 2026
 ---
 Der Vorsorgeausweis ist die jährliche Übersicht deiner Pensionskasse. Er zeigt, wie viel Kapital du angespart hast und welche Leistungen du bei Pensionierung, Invalidität oder Tod erwarten kannst. Wer ihn lesen kann, erkennt früh, ob die Rente später reicht.
 
@@ -40,7 +40,7 @@ Alle Zahlen sind erfunden und dienen nur dem Verständnis.
 | Angabe | Wert |
 | --- | --- |
 | Jahreslohn | CHF 70'000 |
-| Versicherter Lohn | CHF 43'540 |
+| Versicherter Lohn | CHF 43'120 |
 | Altersguthaben heute | CHF 85'000 |
 | Projiziertes Altersguthaben mit 65 (ohne Zins) | CHF 280'000 |
 | Umwandlungssatz | 5,8 % |
