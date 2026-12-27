@@ -1,0 +1,92 @@
+{
+  "pfade": [
+    { "id": "leben-im-griff", "titel": "Dein Leben im Griff", "situation": "Ich will Ordnung in mein Leben bringen", "icon": "🧭",
+      "text": "Der Einstieg für alle, die nicht wissen, wo sie anfangen sollen. Du startest bei dir selbst und baust daraus einen Alltag, der funktioniert.",
+      "schritte": [
+        ["selbstkenntnis", "Standort bestimmen und Werte klären"],
+        ["ziele", "Aus Wünschen einen Plan machen"],
+        ["organisation", "Termine, Aufgaben und Papiere im Griff haben"],
+        ["digitale-balance", "Zeit und Aufmerksamkeit zurückholen"],
+        ["stress", "Druck früh erkennen und abbauen"],
+        ["ernaehrung", "Günstig und vernünftig essen"]
+      ] },
+    { "id": "lehrstelle", "titel": "Lehrstelle finden", "situation": "Ich suche eine Lehrstelle oder Stelle", "icon": "💼",
+      "text": "Von der ersten Idee bis zum unterschriebenen Vertrag, in der Reihenfolge, in der du es brauchst.",
+      "schritte": [
+        ["selbstkenntnis", "Stärken und Interessen kennen"],
+        ["berufsweg", "Berufe erkunden und schnuppern"],
+        ["netzwerken", "Türen über Kontakte öffnen"],
+        ["bewerbung", "Dossier zusammenstellen"],
+        ["vorstellungsgespraech", "Im Gespräch überzeugen"],
+        ["arbeitsvertrag", "Vertrag und Lohn prüfen"]
+      ] },
+    { "id": "erster-lohn", "titel": "Mein erster Lohn", "situation": "Ich verdiene zum ersten Mal Geld", "icon": "🧾",
+      "text": "Der Lohn ist da. Diese Schritte sorgen dafür, dass Ende Monat noch etwas davon da ist.",
+      "schritte": [
+        ["lohnabrechnung", "Verstehen, was abgezogen wird"],
+        ["budget", "Den Lohn aufteilen, bevor er weg ist"],
+        ["sparkonto", "Den Notgroschen aufbauen"],
+        ["schulden", "Teure Fallen erkennen"],
+        ["steuererklaerung", "Geld für die Steuern zurücklegen"],
+        ["saeule3a", "Früh mit der Vorsorge beginnen"]
+      ] },
+    { "id": "volljaehrig", "titel": "18 – und jetzt?", "situation": "Ich werde oder bin gerade 18", "icon": "🔑",
+      "text": "Ab dem 18. Geburtstag unterschreibst und haftest du selbst. Das sind die Punkte, die sich wirklich ändern.",
+      "schritte": [
+        ["behoerden", "Neue Rechte und Pflichten kennen"],
+        ["kvg-grundversicherung", "Krankenkasse und Franchise selbst wählen"],
+        ["steuererklaerung", "Die erste Steuererklärung ausfüllen"],
+        ["saeule1", "AHV-Beiträge ohne Lücke"],
+        ["schulden", "Verträge und Kredite nüchtern prüfen"],
+        ["haftpflicht", "Für Schäden abgesichert sein"]
+      ] },
+    { "id": "erste-wohnung", "titel": "Erste eigene Wohnung", "situation": "Ich will von zu Hause ausziehen", "icon": "🏠",
+      "text": "Erst rechnen, dann suchen, dann unterschreiben. So wird der Auszug nicht zur Schuldenfalle.",
+      "schritte": [
+        ["budget", "Herausfinden, wie viel Miete drinliegt"],
+        ["erste-wohnung", "Suchen, bewerben, unterschreiben"],
+        ["haftpflicht", "Mieterschäden absichern"],
+        ["hausrat", "Eigene Sachen absichern"],
+        ["behoerden", "Umzug melden und Adressen ändern"],
+        ["konflikte", "In der WG und mit Nachbarn klarkommen"],
+        ["ernaehrung", "Einkaufen und kochen mit kleinem Budget"]
+      ] },
+    { "id": "versicherungs-cockpit", "titel": "Versicherungs-Cockpit", "situation": "Ich habe keinen Überblick über meine Versicherungen", "icon": "🛡️",
+      "text": "In acht Schritten zur eigenen Übersicht: Was ist Pflicht, was fehlt und was kannst du dir sparen?",
+      "schritte": [
+        ["kvg-grundversicherung", "Pflicht: Krankenkasse und Franchise prüfen"],
+        ["unfall-uvg", "Pflicht: Unfalldeckung klären, nichts doppelt zahlen"],
+        ["haftpflicht", "Wichtigste freiwillige Deckung"],
+        ["hausrat", "Lohnt es sich für deine Sachen?"],
+        ["motorfahrzeug", "Nur mit eigenem Fahrzeug"],
+        ["zusatzversicherung", "Was die Grundversicherung nicht zahlt"],
+        ["rechtsschutz", "Für wen es sich lohnt"],
+        ["reise", "Einzeln oder gar nicht versichern"]
+      ] },
+    { "id": "investieren", "titel": "Anfangen zu investieren", "situation": "Ich will mein Geld anlegen", "icon": "📈",
+      "text": "Kein Tipp, welche Aktie steigt. Sondern die Grundlagen in der richtigen Reihenfolge.",
+      "schritte": [
+        ["sparkonto", "Zuerst die Reserve"],
+        ["zinseszins", "Warum Zeit mehr zählt als der Betrag"],
+        ["risikoprofil", "Wie viel Schwankung verträgst du?"],
+        ["anlageklassen", "Was es überhaupt gibt"],
+        ["etf", "Breit gestreut und günstig"],
+        ["diversifikation", "Klumpenrisiken vermeiden"],
+        ["rebalancing", "Auf Kurs bleiben"]
+      ] }
+  ],
+  "check": [
+    ["Ich kann erklären, warum mein Nettolohn tiefer ist als der Bruttolohn.", "lohnabrechnung", "geld"],
+    ["Ich weiss, wie viel Geld ich pro Monat ausgebe und wofür.", "budget", "geld"],
+    ["Ich weiss, welche Franchise ich bei der Krankenkasse habe und warum.", "kvg-grundversicherung", "geld"],
+    ["Ich kann drei Dinge nennen, die mir im Leben wirklich wichtig sind.", "selbstkenntnis", "persoenlichkeit"],
+    ["Ich habe ein Ziel und kenne den nächsten konkreten Schritt.", "ziele", "persoenlichkeit"],
+    ["Ich bestimme, wann ich am Handy bin, und nicht umgekehrt.", "digitale-balance", "persoenlichkeit"],
+    ["Ich kann einen Konflikt ansprechen, ohne dass er eskaliert.", "konflikte", "alltag"],
+    ["Ich finde wichtige Unterlagen wie Verträge oder Zeugnisse sofort.", "organisation", "alltag"],
+    ["Ich weiss, was ich bei einem Mietvertrag prüfen muss.", "erste-wohnung", "alltag"],
+    ["Ich weiss, welche Berufe oder Weiterbildungen zu mir passen.", "berufsweg", "beruf"],
+    ["Mein Bewerbungsdossier ist aktuell und fehlerfrei.", "bewerbung", "beruf"],
+    ["Ich kann im Vorstellungsgespräch meine Stärken mit Beispielen belegen.", "vorstellungsgespraech", "beruf"]
+  ]
+}

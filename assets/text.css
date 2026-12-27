@@ -1,0 +1,9 @@
+/* Textseiten (Datenschutz) */
+.txt{max-width:760px;margin:0 auto;padding:56px 24px 72px;font-size:18px;line-height:1.7;}
+.txt .badge{display:inline-block;background:var(--s4f-akzent-hell);color:var(--s4f-akzent-dunkel);font-size:13px;letter-spacing:.14em;text-transform:uppercase;padding:4px 12px;border-radius:99px;}
+.txt h1{font-family:var(--font-heading);font-weight:600;font-size:clamp(32px,5vw,48px);line-height:1.05;color:var(--s4f-blau);margin:18px 0 16px;}
+.txt h2{font-family:var(--font-heading);font-weight:600;font-size:26px;color:var(--s4f-blau);margin:36px 0 10px;}
+.txt p{margin:0 0 1em;}
+.txt__lead{font-size:20px;}
+.txt li{margin-bottom:.6em;}
+.txt__stand{font-size:14px;color:var(--s4f-grau);margin-top:36px!important;}

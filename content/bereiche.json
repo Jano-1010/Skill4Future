@@ -3,40 +3,31 @@
     "label": "Skill4Future",
     "short": "Skill4Future",
     "icon": "🧭",
-    "description": "Dein persönliches Wissensnetz für Versicherung, Vorsorge, Investition und Vermögensallokation in der Schweiz."
+    "description": "Kompetenzen fürs Leben: Geld, Persönlichkeit, Alltag und Beruf in der Schweiz."
   },
+  "hauptbereiche": [
+    { "id": "geld", "label": "Wirtschaft, Versicherung und Finanzen", "short": "Geld", "icon": "💰", "order": 0,
+      "description": "Vom ersten Lohn bis zur Altersvorsorge: verstehen, rechnen und selbst entscheiden." },
+    { "id": "persoenlichkeit", "label": "Persönlichkeitsentwicklung", "short": "Ich", "icon": "🧠", "order": 1,
+      "description": "Wissen, was dir wichtig ist, Ziele erreichen und mit Druck umgehen." },
+    { "id": "alltag", "label": "Soziale und praktische Kompetenzen", "short": "Alltag", "icon": "🤝", "order": 2,
+      "description": "Gut miteinander reden, den Alltag organisieren, wohnen, essen und Behördliches erledigen." },
+    { "id": "beruf", "label": "Berufliche Orientierung", "short": "Beruf", "icon": "💼", "order": 3,
+      "description": "Den passenden Weg finden, dich bewerben und im Gespräch überzeugen." }
+  ],
   "bereiche": [
-    {
-      "id": "versicherung",
-      "label": "Versicherung",
-      "short": "Versicherung",
-      "icon": "🛡️",
-      "order": 0,
-      "description": "Welche Risiken musst du absichern – und wo zahlst du zu viel? Die wichtigsten Versicherungen in der Schweiz verständlich erklärt."
-    },
-    {
-      "id": "vorsorge",
-      "label": "Vorsorge",
-      "short": "Vorsorge",
-      "icon": "🏛️",
-      "order": 1,
-      "description": "Das Drei-Säulen-System der Schweiz – und wie du heute für morgen vorsorgst."
-    },
-    {
-      "id": "investition",
-      "label": "Investition",
-      "short": "Investition",
-      "icon": "📈",
-      "order": 2,
-      "description": "Geld anlegen ohne Fachchinesisch: Grundlagen, Produkte und Kosten."
-    },
-    {
-      "id": "allokation",
-      "label": "Vermögensallokation",
-      "short": "Allokation",
-      "icon": "🧩",
-      "order": 3,
-      "description": "Wie du dein Vermögen sinnvoll aufteilst – passend zu Zielen, Zeit und Risiko."
-    }
+    { "id": "budget", "haupt": "geld", "label": "Lohn, Budget und Steuern", "short": "Lohn & Budget", "icon": "🧾", "order": 0,
+      "description": "Die Grundlage: Was kommt rein, was geht raus und was bleibt übrig?" },
+    { "id": "versicherung", "haupt": "geld", "label": "Versicherung", "short": "Versicherung", "icon": "🛡️", "order": 1,
+      "description": "Welche Risiken musst du absichern – und wo zahlst du zu viel? Die wichtigsten Versicherungen in der Schweiz verständlich erklärt." },
+    { "id": "vorsorge", "haupt": "geld", "label": "Vorsorge", "short": "Vorsorge", "icon": "🏛️", "order": 2,
+      "description": "Das Drei-Säulen-System der Schweiz – und wie du heute für morgen vorsorgst." },
+    { "id": "investition", "haupt": "geld", "label": "Investition", "short": "Investition", "icon": "📈", "order": 3,
+      "description": "Geld anlegen ohne Fachchinesisch: Grundlagen, Produkte und Kosten." },
+    { "id": "allokation", "haupt": "geld", "label": "Vermögensallokation", "short": "Allokation", "icon": "🧩", "order": 4,
+      "description": "Wie du dein Vermögen sinnvoll aufteilst – passend zu Zielen, Zeit und Risiko." },
+    { "id": "persoenlichkeit", "haupt": "persoenlichkeit", "label": "Persönlichkeitsentwicklung", "short": "Ich", "icon": "🧠", "order": 0, "description": "" },
+    { "id": "alltag", "haupt": "alltag", "label": "Soziale und praktische Kompetenzen", "short": "Alltag", "icon": "🤝", "order": 0, "description": "" },
+    { "id": "beruf", "haupt": "beruf", "label": "Berufliche Orientierung", "short": "Beruf", "icon": "💼", "order": 0, "description": "" }
   ]
 }

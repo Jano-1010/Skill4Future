@@ -3,10 +3,10 @@
 
   var ACCENT = "#4FA3E0";
   var ICONS = {
-    versicherung: ["M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"],
-    vorsorge: ["M11 17h3v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-3a3.16 3.16 0 0 0 2-2h1a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1h-1a5 5 0 0 0-2-4V3a4 4 0 0 0-3.2 1.6l-.3.4H11a6 6 0 0 0-6 6v1a5 5 0 0 0 2 4v3a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1z", "M16 10h.01", "M2 8v1a2 2 0 0 0 2 2h1"],
-    investition: ["M16 7h6v6", "m22 7-8.5 8.5-5-5L2 17"],
-    allokation: ["M21 12c.552 0 1.005-.449.95-.998a10 10 0 0 0-8.953-8.951c-.55-.055-.998.398-.998.95v8a1 1 0 0 0 1 1z", "M21.21 15.89A10 10 0 1 1 8 2.83"]
+    geld: ["M19 7V5a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v3", "M3 6v12a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-3", "M18 12a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1z"],
+    persoenlichkeit: ["M12 3a4 4 0 1 1 0 8 4 4 0 0 1 0-8z", "M5 21a7 7 0 0 1 14 0"],
+    alltag: ["M3 10.5 12 3l9 7.5", "M5 9v11a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9", "M10 21v-6h4v6"],
+    beruf: ["M4 7h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2z", "M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2", "M2 13h20"]
   };
   var POS = [["50%", "14%"], ["86%", "50%"], ["50%", "86%"], ["14%", "50%"]];
   var ANGLES = [-90, 0, 90, 180];
@@ -22,7 +22,13 @@
   }
 
   var areas = kids("hub").map(function (a, i) {
-    return { id: a.id, name: a.short || a.label, label: a.label, lead: a.description, topics: kids(a.id) };
+    // Kinder sind entweder Themen (mit Seite) oder Untergruppen mit eigenen Themen
+    var groups = kids(a.id).filter(function (k) { return !k.page; }).map(function (g) {
+      return { id: g.id, label: g.label, lead: g.description, topics: kids(g.id) };
+    });
+    var direct = kids(a.id).filter(function (k) { return k.page; });
+    if (direct.length) { groups.unshift({ id: a.id, label: "", lead: "", topics: direct }); }
+    return { id: a.id, name: a.short || a.label, label: a.label, lead: a.description, groups: groups };
   });
   if (!areas.length) { return; }
 
@@ -102,9 +108,11 @@
   });
 
   // Alle Themen
-  document.getElementById("allGrid").innerHTML = areas.map(function (a, i) {
-    return '<div class="all__col"><strong>' + (i + 1) + " · " + esc(a.name) + "</strong>" +
-      a.topics.map(function (t) { return '<a href="' + esc(t.page) + '">' + esc(t.short || t.label) + "</a>"; }).join("") + "</div>";
+  document.getElementById("allGrid").innerHTML = areas.map(function (a) {
+    return a.groups.map(function (g) {
+      return '<div class="all__col"><strong>' + esc(g.label || a.label) + "</strong>" +
+        g.topics.map(function (t) { return '<a href="' + esc(t.page) + '">' + esc(t.short || t.label) + "</a>"; }).join("") + "</div>";
+    }).join("");
   }).join("");
 
   function render() {
@@ -123,14 +131,18 @@
     document.getElementById("kicker").textContent = "Bereich " + (sel + 1) + " von " + areas.length;
     document.getElementById("areaName").textContent = a.label;
     document.getElementById("areaLead").textContent = a.lead;
-    topicsEl.innerHTML = a.topics.map(function (t) {
-      return '<a class="topic" href="' + esc(t.page) + '"><div class="bar"></div><strong>' + esc(t.label) +
-        '</strong><span class="d">' + esc(t.description) + '</span><span class="go">Öffnen →</span></a>';
+    topicsEl.innerHTML = a.groups.map(function (g) {
+      return '<div class="group" id="gruppe-' + esc(g.id) + '">' +
+        (g.label ? "<h3>" + esc(g.label) + "</h3><p>" + esc(g.lead) + "</p>" : "") +
+        '<div class="topics">' + g.topics.map(function (t) {
+          return '<a class="topic" href="' + esc(t.page) + '"><div class="bar"></div><strong>' + esc(t.label) +
+            '</strong><span class="d">' + esc(t.description) + '</span><span class="go">Öffnen →</span></a>';
+        }).join("") + "</div></div>";
     }).join("");
   }
 
-  function scrollToAreas() {
-    var el = document.getElementById("bereiche");
+  function scrollToAreas(id) {
+    var el = document.getElementById(id || "bereiche");
     if (el) { el.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" }); }
   }
 
@@ -145,6 +157,9 @@
     var h = (location.hash || "").slice(1);
     for (var i = 0; i < areas.length; i++) {
       if (areas[i].id === h) { sel = i; render(); scrollToAreas(); return true; }
+      for (var k = 0; k < areas[i].groups.length; k++) {
+        if (areas[i].groups[k].id === h) { sel = i; render(); scrollToAreas("gruppe-" + h); return true; }
+      }
     }
     return false;
   }
