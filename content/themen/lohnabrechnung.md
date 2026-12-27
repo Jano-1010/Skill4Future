@@ -12,7 +12,7 @@ Im Vertrag steht der Bruttolohn, auf dem Konto landet der Nettolohn. Dazwischen 
 
 ## Auf einen Blick
 - **Brutto** ist der vereinbarte Lohn, **netto** ist das, was ausbezahlt wird. Rechne beim Budget immer mit netto.
-- Fix sind 2026 **5,3 % für AHV/IV/EO** und **1,1 % für die Arbeitslosenversicherung** (bis CHF 148'200 Jahreslohn). Der Arbeitgeber zahlt gleich viel dazu.
+- Fix sind 2026 und 2027 **5,3 % für AHV/IV/EO** und **1,1 % für die Arbeitslosenversicherung** (bis CHF 148'200 Jahreslohn). Der Arbeitgeber zahlt gleich viel dazu.
 - Nichtberufsunfall, Krankentaggeld und Pensionskasse sind **je nach Betrieb verschieden**. Steuern sind für die meisten Angestellten **nicht** abgezogen.
 
 ## So funktioniert's

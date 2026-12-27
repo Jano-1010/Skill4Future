@@ -6,14 +6,14 @@ kurztitel: Säule 2 – PK
 icon: 💼
 reihenfolge: 2
 verwandt: saeule1, vorsorgeausweis, saeule3a
-stand: Oktober 2026
+stand: Dezember 2026
 ---
 Die zweite Säule ist die berufliche Vorsorge, die Pensionskasse. Zusammen mit der AHV soll sie im Alter die gewohnte Lebenshaltung ermöglichen. Du sparst über deinen Arbeitgeber ein Alterskapital an und bist gleichzeitig gegen Invalidität und Tod abgesichert.
 
 ## Auf einen Blick
-- Obligatorisch versichert bist du, wenn du bei einem Arbeitgeber mehr als **CHF 22'680** pro Jahr verdienst (Eintrittsschwelle 2026). Versichert wird der **koordinierte Lohn**: Jahreslohn minus CHF 26'460 (Koordinationsabzug).
+- Obligatorisch versichert bist du, wenn du bei einem Arbeitgeber mehr als **CHF 23'040** pro Jahr verdienst (Eintrittsschwelle 2027). Versichert wird der **koordinierte Lohn**: Jahreslohn minus CHF 26'880 (Koordinationsabzug), höchstens aber der Lohn bis CHF 92'160.
 - Die Altersgutschriften steigen mit dem Alter: **7 %** (25–34), **10 %** (35–44), **15 %** (45–54), **18 %** (55–64) des koordinierten Lohns. Arbeitgeber und Arbeitnehmer zahlen mindestens je die Hälfte.
-- Der gesetzliche Mindestzins beträgt 2026 **1,25 %**. Der Mindest-Umwandlungssatz im Obligatorium liegt bei 6,8 %.
+- Der gesetzliche Mindestzins beträgt ab 2027 **2 %** (2026: 1,25 %). Der Mindest-Umwandlungssatz im Obligatorium liegt bei 6,8 %.
 
 ## So funktioniert's
 **Sparen und Risiko:** Ab dem 1. Januar nach dem 17. Geburtstag bist du gegen Invalidität und Tod versichert. Das Alterssparen beginnt ab dem 1. Januar nach dem 24. Geburtstag, das heisst mit 25 Jahren. Jedes Jahr wird dir ein Teil des Lohns gutgeschrieben, dazu kommt der Zins. Das Ganze heisst Altersguthaben.
@@ -29,16 +29,16 @@ Die zweite Säule ist die berufliche Vorsorge, die Pensionskasse. Zusammen mit d
 Dein Stand steht auf dem [Vorsorgeausweis](thema:vorsorgeausweis). Die [Säule 3a](thema:saeule3a) ergänzt deine Pensionskasse.
 
 ## Beispiel: Wie wächst dein Guthaben?
-Du verdienst CHF 70'000 pro Jahr. Der koordinierte Lohn beträgt 70'000 minus 26'460, also **CHF 43'540**. Darauf werden die Altersgutschriften berechnet:
+Du verdienst CHF 70'000 pro Jahr. Der koordinierte Lohn beträgt 70'000 minus 26'880, also **CHF 43'120**. Darauf werden die Altersgutschriften berechnet:
 
 | Alter | Satz | Jährliche Gutschrift (Arbeitnehmer und Arbeitgeber zusammen) |
 | --- | --- | --- |
-| 25–34 | 7 % | CHF 3'048 |
-| 35–44 | 10 % | CHF 4'354 |
-| 45–54 | 15 % | CHF 6'531 |
-| 55–64 | 18 % | CHF 7'837 |
+| 25–34 | 7 % | CHF 3'018 |
+| 35–44 | 10 % | CHF 4'312 |
+| 45–54 | 15 % | CHF 6'468 |
+| 55–64 | 18 % | CHF 7'762 |
 
-Bei gleichbleibendem Lohn kommen über die 40 Jahre rund **CHF 217'700** zusammen, ohne Zinsen. Aus 400'000 Franken Altersguthaben würde bei einem Umwandlungssatz von 6,8 % eine Jahresrente von CHF 27'200. Viele Kassen verwenden im überobligatorischen Bereich tiefere Sätze. Der Satz deiner Kasse steht im Reglement oder auf dem Vorsorgeausweis.
+Bei gleichbleibendem Lohn kommen über die 40 Jahre rund **CHF 215'600** zusammen, ohne Zinsen. Aus 400'000 Franken Altersguthaben würde bei einem Umwandlungssatz von 6,8 % eine Jahresrente von CHF 27'200. Viele Kassen verwenden im überobligatorischen Bereich tiefere Sätze. Der Satz deiner Kasse steht im Reglement oder auf dem Vorsorgeausweis.
 
 ## Häufige Fehler
 - **Freizügigkeitsguthaben vergessen:** Bei Auszeit oder Stellenwechsel nicht liegen lassen. Melde die neue Anschrift und prüfe, wo dein Geld liegt.
@@ -56,6 +56,7 @@ Bei gleichbleibendem Lohn kommen über die 40 Jahre rund **CHF 217'700** zusamme
 - [ ] Ich kenne die Folgen eines Wohneigentums-Vorbezugs.
 
 ## Quellen
-- [Bundesamt für Sozialversicherungen: Masszahlen der beruflichen Vorsorge 2025/2026](https://www.bsv.admin.ch/dam/de/sd-web/GZplHByBJoFc/Internet_Masszahlenarticles_25_26_d.pdf)
+- [Bundesamt für Sozialversicherungen: Beträge ab 1. Januar 2027](https://www.bsv.admin.ch/dam/de/sd-web/7b0mzel2zpRw/d_neue-Betraege-2027_bf.pdf)
+- [Bundesrat: Mindestzinssatz ab 2027](https://www.admin.ch/de/newnsb/8DF8zxcfvu7l)
 - [Bundesgesetz über die berufliche Vorsorge (BVG) auf Fedlex](https://www.fedlex.admin.ch/eli/cc/1983/797_797_797/de)
 - [Bundesamt für Sozialversicherungen: Altersvorsorge](https://www.bsv.admin.ch/de/altersvorsorge)

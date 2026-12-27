@@ -6,7 +6,7 @@ kurztitel: Säule 3b
 icon: 🏦
 reihenfolge: 4
 verwandt: saeule3a, sparkonto, etf
-stand: Oktober 2026
+stand: Dezember 2026
 ---
 Die Säule 3b ist das freie Sparen. Dazu gehören alle Formen von Vermögensaufbau ausserhalb der gebundenen Vorsorge: Sparkonto, Wertschriften, Immobilien oder auch freiwillige Lebensversicherungen. Du bist völlig flexibel, bekommst dafür aber keinen festen Steuerabzug wie bei der [Säule 3a](thema:saeule3a).
 
@@ -35,7 +35,7 @@ Die Säule 3b ist ein Sammelbegriff. Sie besteht aus allem, was du freiwillig f�
 | Höhe der Einzahlungen | begrenzt | frei |
 | Eignung | langfristiger Vorsorgeaufbau | flexible Ziele, Reserve, Zusatzsparen |
 
-Beispiel: Wenn du CHF 7'258 in die 3a einzahlst und bei einem Grenzsteuersatz von 25 % rund CHF 1'800 Steuern sparst, ist das ein sicherer Vorteil, den dir das freie Sparen nicht bietet. Bleibt Geld übrig, das du schon vor der Pensionierung brauchen könntest, etwa für Wohneigentum oder eine Auszeit, gehört es in die 3b.
+Beispiel: Wenn du CHF 7'373 in die 3a einzahlst und bei einem Grenzsteuersatz von 25 % rund CHF 1'800 Steuern sparst, ist das ein sicherer Vorteil, den dir das freie Sparen nicht bietet. Bleibt Geld übrig, das du schon vor der Pensionierung brauchen könntest, etwa für Wohneigentum oder eine Auszeit, gehört es in die 3b.
 
 ## Häufige Fehler
 - **Lebensversicherung als reines Sparprodukt kaufen:** Abschlusskosten und Risikoprämien schmälern den Ertrag, bei vorzeitiger Auflösung ist der Rückkaufswert oft tiefer als die einbezahlte Summe.

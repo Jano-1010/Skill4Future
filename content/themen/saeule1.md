@@ -6,14 +6,14 @@ kurztitel: Säule 1 – AHV
 icon: 🏛️
 reihenfolge: 1
 verwandt: unfall-uvg, saeule2, vorsorgeluecke
-stand: Oktober 2026
+stand: Dezember 2026
 ---
 Die erste Säule ist die staatliche Grundversicherung. Sie besteht aus der AHV (Alters- und Hinterlassenenversicherung), der IV (Invalidenversicherung) und weiteren Leistungen wie den Ergänzungsleistungen. Sie soll den Existenzbedarf im Alter, bei Invalidität und im Todesfall sichern.
 
 ## Auf einen Blick
 - Die AHV läuft im **Umlageverfahren**: Die Beiträge der Erwerbstätigen finanzieren direkt die Renten von heute. Die Beiträge für AHV, IV und Erwerbsersatz betragen zusammen 10,6 % des Lohns, die Hälfte zahlt der Arbeitgeber.
-- Für die volle Rente brauchst du **44 Beitragsjahre**. 2026 liegt die monatliche Altersrente zwischen CHF 1'260 und CHF 2'520, ab Januar 2027 zwischen CHF 1'280 und CHF 2'560.
-- Im Dezember 2026 wird erstmals eine **13. AHV-Rente** ausbezahlt.
+- Für die volle Rente brauchst du **44 Beitragsjahre**. 2027 liegt die monatliche Altersrente zwischen CHF 1'280 und CHF 2'560 (2026: CHF 1'260 bis CHF 2'520).
+- Seit 2026 wird jeweils im Dezember eine **13. AHV-Rente** ausbezahlt.
 
 ## So funktioniert's
 **Beitragspflicht:** Wer erwerbstätig ist, zahlt ab dem 1. Januar nach dem 17. Geburtstag Beiträge, das gilt auch für Lernende. Wer nicht erwerbstätig ist, etwa in Ausbildung, zahlt ab dem 1. Januar nach dem 20. Geburtstag mindestens einen Mindestbeitrag. Das Referenzalter beträgt 65 Jahre.
@@ -31,14 +31,14 @@ Die erste Säule ist die staatliche Grundversicherung. Sie besteht aus der AHV (
 Zusammen mit der [zweiten Säule](thema:saeule2) soll die AHV deine gewohnte Lebenshaltung weiterführen, die dritte Säule füllt Lücken.
 
 ## Beispiel: Was kostet ein fehlendes Beitragsjahr?
-Für die Maximalrente von CHF 2'520 pro Monat gilt: Pro fehlendem Beitragsjahr sinkt die Rente grob um 1/44 oder rund 2,3 %.
+Für die Maximalrente von CHF 2'560 pro Monat gilt: Pro fehlendem Beitragsjahr sinkt die Rente grob um 1/44 oder rund 2,3 %.
 
 | Grösse | Betrag |
 | --- | --- |
-| Maximalrente pro Monat (2026) | CHF 2'520 |
-| Kürzung pro fehlendem Jahr, rund | CHF 57 pro Monat |
-| Kürzung pro Jahr, rund | CHF 687 |
-| Kürzung über 20 Rentenjahre, rund | CHF 13'700 |
+| Maximalrente pro Monat (2027) | CHF 2'560 |
+| Kürzung pro fehlendem Jahr, rund | CHF 58 pro Monat |
+| Kürzung pro Jahr, rund | CHF 698 |
+| Kürzung über 20 Rentenjahre, rund | CHF 14'000 |
 
 Das ist eine Näherung zur Veranschaulichung, die tatsächliche Berechnung läuft über die Rentenskala. Es zeigt aber: Ein einziges fehlendes Beitragsjahr kostet über die Rentendauer schnell mehrere tausend Franken. Wer eine Lücke nachzahlen kann, sollte das prüfen.
 

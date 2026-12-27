@@ -6,17 +6,19 @@ kurztitel: Säule 3a
 icon: 🔒
 reihenfolge: 3
 verwandt: etf, gesamtvermoegen, saeule2
-stand: Oktober 2026
+stand: Dezember 2026
 ---
 Die Säule 3a ist das steuerlich begünstigte, freiwillige Sparen für das Alter. Du zahlst jedes Jahr bis zu einem Höchstbetrag ein, ziehst ihn vom steuerbaren Einkommen ab und kommst erst kurz vor der Pensionierung wieder ans Geld.
 
 ## Auf einen Blick
-- Höchstbetrag 2026 für Angestellte mit Pensionskasse: **CHF 7'258**. Selbstständige ohne Pensionskasse dürfen bis zu **20 % ihres Nettoerwerbseinkommens** einzahlen, höchstens **CHF 36'288**.
+- Höchstbetrag 2027 für Angestellte mit Pensionskasse: **CHF 7'373** (2026: CHF 7'258). Selbstständige ohne Pensionskasse dürfen bis zu **20 % ihres Nettoerwerbseinkommens** einzahlen, höchstens **CHF 36'864** (2026: CHF 36'288).
 - Die Einzahlung senkt dein steuerbares Einkommen. Das Guthaben ist während der Laufzeit von der Vermögenssteuer befreit, der spätere Bezug wird separat und meist tiefer besteuert.
 - Das Geld ist gebunden. Bezug ist in der Regel frühestens fünf Jahre vor dem ordentlichen AHV-Alter möglich, Ausnahmen gibt es für Wohneigentum, Selbstständigkeit, endgültigen Wegzug und eine ganze IV-Rente.
 
 ## So funktioniert's
-Mitmachen kann, wer AHV-pflichtiges Erwerbseinkommen hat. Du eröffnest ein 3a-Konto bei einer Bank oder einer Vorsorgestiftung und zahlst darauf ein. Der Betrag muss bis zum **31. Dezember** gutgeschrieben sein, nachträglich einzahlen für ein vergangenes Jahr geht nicht.
+Mitmachen kann, wer AHV-pflichtiges Erwerbseinkommen hat. Du eröffnest ein 3a-Konto bei einer Bank oder einer Vorsorgestiftung und zahlst darauf ein. Der Betrag muss bis zum **31. Dezember** gutgeschrieben sein, damit er für das laufende Jahr zählt.
+
+**Lücken nachzahlen:** Hast du in einem Jahr ab 2025 nicht den vollen Betrag einbezahlt, kannst du das bis zu zehn Jahre später nachholen. Bedingungen: Du hattest in beiden Jahren AHV-pflichtiges Einkommen und hast im Jahr der Nachzahlung zuerst den vollen Höchstbetrag einbezahlt. Pro Jahr kannst du höchstens den Betrag für Angestellte mit Pensionskasse nachzahlen. Jede Jahreslücke lässt sich nur mit einer einzigen Zahlung schliessen. Lücken von vor 2025 zählen nicht.
 
 Es gibt zwei Grundformen. Beim **3a-Sparkonto** erhältst du einen Zins, der meist tief ist, dafür schwankt nichts. Bei der **3a-Wertschriftenlösung** legt die Bank dein Geld in Fonds an, zum Beispiel in einem [ETF](thema:etf). Das bringt auf lange Sicht mehr Ertragschance, aber auch Kursschwankungen. Je weiter die Pensionierung entfernt ist, desto eher kann sich eine Wertschriftenlösung lohnen.
 
@@ -31,14 +33,14 @@ Die Steuerersparnis hängt von deinem Grenzsteuersatz ab, also dem Satz, mit dem
 
 | Grenzsteuersatz | Einzahlung | Steuerersparnis pro Jahr |
 | --- | --- | --- |
-| 15 % | CHF 7'258 | rund CHF 1'089 |
-| 25 % | CHF 7'258 | rund CHF 1'815 |
-| 35 % | CHF 7'258 | rund CHF 2'540 |
+| 15 % | CHF 7'373 | rund CHF 1'106 |
+| 25 % | CHF 7'373 | rund CHF 1'843 |
+| 35 % | CHF 7'373 | rund CHF 2'581 |
 
 Dazu kommt der Ertrag auf dem Guthaben, der in der Laufzeit nicht besteuert wird. Spätere Bezugssteuer und mögliche Kosten der Anlagelösung sind darin nicht eingerechnet. Der Vorteil bleibt trotzdem meist positiv, weil der Bezug zu einem tieferen Satz versteuert wird als das Einkommen, von dem du einzahlst.
 
 ## Häufige Fehler
-- **Zu spät im Jahr einzahlen:** Was erst im Januar gutgeschrieben wird, zählt für das neue Jahr. Plane die Einzahlung bis Mitte Dezember.
+- **Zu spät im Jahr einzahlen:** Was erst im Januar gutgeschrieben wird, zählt für das neue Jahr. Nachzahlen geht, aber nur mit Bedingungen. Plane die Einzahlung bis Mitte Dezember.
 - **Alles auf ein Konto:** Wer sein ganzes Guthaben in einem Jahr bezieht, zahlt wegen der Progression mehr Steuern. Mehrere Konten erlauben gestaffelte Bezüge.
 - **Kosten ignorieren:** Bei Wertschriftenlösungen unterscheiden sich die jährlichen Gebühren deutlich. Vergleiche die Kosten, bevor du dich entscheidest.
 - **Den Notgroschen vergessen:** Das Geld ist gebunden. Baue zuerst einen [Notgroschen](thema:sparkonto) auf.
@@ -54,6 +56,8 @@ Dazu kommt der Ertrag auf dem Guthaben, der in der Laufzeit nicht besteuert wird
 - [ ] Die Bescheinigung für die Steuererklärung ist abgelegt.
 
 ## Quellen
+- [Bundesamt für Sozialversicherungen: Beträge ab 1. Januar 2027](https://www.bsv.admin.ch/dam/de/sd-web/7b0mzel2zpRw/d_neue-Betraege-2027_bf.pdf)
+- [Bundesamt für Sozialversicherungen: Die dritte Säule](https://www.bsv.admin.ch/de/die-dritte-saeule)
 - [Bundesamt für Sozialversicherungen: Altersvorsorge](https://www.bsv.admin.ch/de/altersvorsorge)
 - [Eidgenössische Steuerverwaltung](https://www.estv.admin.ch/)
 - [ahv-iv.ch: Merkblätter und Informationen](https://www.ahv-iv.ch/)

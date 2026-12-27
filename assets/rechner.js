@@ -47,7 +47,7 @@
       return {
         main: ["Nettolohn pro Monat", "CHF " + num(netto, 2), "Das sind " + pc(v.b ? netto / v.b * 100 : 0, 1) + " vom Bruttolohn."],
         rows: [["AHV/IV/EO 5,3 %", "CHF " + num(ahv, 2)], ["Arbeitslosenversicherung 1,1 %", "CHF " + num(alv, 2)], ["Nichtberufsunfall", "CHF " + num(nbu, 2)], ["Krankentaggeld", "CHF " + num(ktg, 2)], ["Pensionskasse", "CHF " + num(v.p, 2)]],
-        note: "Sätze Stand 2026, ohne Quellensteuer. Bis Ende des Jahres, in dem du 17 wirst, fallen AHV/IV/EO und Arbeitslosenversicherung weg."
+        note: "Sätze 2026 und 2027, ohne Quellensteuer. Bis Ende des Jahres, in dem du 17 wirst, fallen AHV/IV/EO und Arbeitslosenversicherung weg."
       };
     }
   }];
@@ -564,7 +564,7 @@
   C.saeule1 = [{
     t: "Rentenkürzung bei fehlenden Beitragsjahren",
     in: [
-      f("r", "Rente pro Monat (ohne Lücke)", 2520, "CHF", { h: "Maximalrente 2026 als Vorgabe" }),
+      f("r", "Rente pro Monat (ohne Lücke)", 2560, "CHF", { h: "Maximalrente 2027 als Vorgabe" }),
       f("j", "Fehlende Beitragsjahre", 1, "Jahre", { max: 44 }),
       f("n", "Dauer des Rentenbezugs", 20, "Jahre", { max: 50 })
     ],
@@ -588,7 +588,7 @@
       f("u", "Umwandlungssatz", 6.8, "%", { d: 2, max: 10 })
     ],
     calc: function (v) {
-      var koord = v.l < 22680 ? 0 : Math.max(3780, Math.min(v.l, 88200) - 26460);
+      var koord = v.l <= 23040 ? 0 : Math.max(3840, Math.min(v.l, 92160) - 26880);
       var g = v.g, sum = 0, age;
       for (age = Math.round(v.a); age < 65; age++) {
         var s = age < 35 ? 0.07 : age < 45 ? 0.10 : age < 55 ? 0.15 : 0.18;
@@ -599,7 +599,7 @@
       return {
         main: ["Altersguthaben mit 65", chf(g), "Daraus ergibt sich bei " + pc(v.u, 2) + " eine Rente von " + chf(g * v.u / 100) + " pro Jahr (" + chf(g * v.u / 1200) + " pro Monat)."],
         rows: [["Koordinierter Lohn", chf(koord)], ["Summe der Altersgutschriften", chf(sum)], ["Gutschrift aktuell", chf(koord * (v.a < 35 ? 0.07 : v.a < 45 ? 0.10 : v.a < 55 ? 0.15 : 0.18))]],
-        note: "Koordinationsabzug 26'460, oberer Grenzbetrag 88'200 (Stand 2026). Nur der obligatorische Teil, bei gleichbleibendem Lohn. Viele Kassen versichern mehr, aber mit tieferen Umwandlungssätzen im überobligatorischen Bereich."
+        note: "Koordinationsabzug 26'880, oberer Grenzbetrag 92'160 (Stand 2027). Nur der obligatorische Teil, bei gleichbleibendem Lohn. Viele Kassen versichern mehr, aber mit tieferen Umwandlungssätzen im überobligatorischen Bereich."
       };
     }
   }];
@@ -607,7 +607,7 @@
   C.saeule3a = [{
     t: "Steuerersparnis und Endwert",
     in: [
-      f("e", "Einzahlung pro Jahr", 7258, "CHF", { h: "Höchstbetrag mit Pensionskasse: CHF 7'258" }),
+      f("e", "Einzahlung pro Jahr", 7373, "CHF", { h: "Höchstbetrag 2027 mit Pensionskasse: CHF 7'373" }),
       f("s", "Grenzsteuersatz", 25, "%", { d: 1, max: 50 }),
       f("n", "Dauer", 30, "Jahre", { max: 50 }),
       f("r", "Rendite pro Jahr", 2, "%", { d: 2, max: 20 })
@@ -625,7 +625,7 @@
   C.saeule3b = [{
     t: "3a oder 3b? Vergleich bei gleichem Nettoaufwand",
     in: [
-      f("e", "Einzahlung 3a pro Jahr", 7258, "CHF"),
+      f("e", "Einzahlung 3a pro Jahr", 7373, "CHF"),
       f("s", "Grenzsteuersatz", 25, "%", { d: 1, max: 50 }),
       f("n", "Dauer", 25, "Jahre", { max: 50 }),
       f("r", "Rendite pro Jahr", 3, "%", { d: 2, max: 20 }),
