@@ -84,8 +84,11 @@ final class AppUITests: XCTestCase {
         let teilen = app.webViews.buttons["Seite teilen"]
         warte(teilen, "Teilen-Knopf fehlt")
         teilen.tap()
-        warte(app.otherElements["ActivityListView"], "Teilen-Blatt öffnet nicht")
-        sleep(1)
+        // Je nach Gerät heisst das Blatt anders, «Kopieren» steht immer darin
+        let blatt = app.descendants(matching: .any).matching(NSPredicate(
+            format: "identifier == 'ActivityListView' OR label IN {'Kopieren', 'Copy'}")).firstMatch
+        let offen = blatt.waitForExistence(timeout: 30)
         bild("8-teilen")
+        XCTAssertTrue(offen, "Teilen-Blatt öffnet nicht: \(app.debugDescription.suffix(3000))")
     }
 }

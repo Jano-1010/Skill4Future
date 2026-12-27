@@ -33,6 +33,9 @@ jobs:
           ID=$(xcrun simctl list devices available -j | jq -r --arg g "${{ matrix.geraet }}" '[.devices | to_entries[] | select(.key | contains("iOS")) | .value[] | select(.name | startswith($g))] | last | .udid')
           xcrun simctl list devices | grep "$ID"
           xcodebuild test -project App.xcodeproj -scheme App -destination "id=$ID" -resultBundlePath "$RUNNER_TEMP/test.xcresult" CODE_SIGNING_ALLOWED=NO -quiet
+      - name: Fehler im Klartext
+        if: failure()
+        run: xcrun xcresulttool get test-results summary --path "$RUNNER_TEMP/test.xcresult" | jq -r '.testFailures[]? | "\(.testName): \(.failureText)"'
       - name: Bilder herausholen
         if: always()
         run: xcrun xcresulttool export attachments --path "$RUNNER_TEMP/test.xcresult" --output-path "$RUNNER_TEMP/bilder"
