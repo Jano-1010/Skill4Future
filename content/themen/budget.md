@@ -6,6 +6,7 @@ kurztitel: Budget
 icon: 🧮
 reihenfolge: 2
 verwandt: lohnabrechnung, sparkonto, schulden, erste-wohnung
+vorlage: monatsbudget
 stand: Dezember 2026
 ---
 Ein Budget ist ein Plan dafür, was dein Geld tun soll. Es verbietet dir nichts, es zeigt dir vorher, was drinliegt. Zehn Minuten pro Monat reichen, wenn das System einmal steht.

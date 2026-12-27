@@ -7,3 +7,9 @@
 .txt__lead{font-size:20px;}
 .txt li{margin-bottom:.6em;}
 .txt__stand{font-size:14px;color:var(--s4f-grau);margin-top:36px!important;}
+
+/* Gratis-Vorlagen */
+.dl{display:flex;gap:24px;align-items:center;justify-content:space-between;border:1px solid var(--s4f-linie);background:var(--s4f-flaeche);border-radius:12px;padding:22px 24px;margin-top:16px;}
+.dl h2{margin:0 0 4px;}.dl p{margin:0;line-height:1.5;}.dl .btn{flex-shrink:0;}
+.dl .dl__more{font-size:15px;color:var(--s4f-grau);margin-top:6px;}
+@media (max-width:560px){.dl{flex-direction:column;align-items:stretch;text-align:left;}.dl .btn{text-align:center;}}

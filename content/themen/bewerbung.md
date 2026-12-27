@@ -6,6 +6,7 @@ kurztitel: Bewerbung
 icon: 📨
 reihenfolge: 2
 verwandt: berufsweg, vorstellungsgespraech, netzwerken
+vorlage: bewerbungs-checkliste
 stand: Dezember 2026
 ---
 Ein Betrieb nimmt sich für den ersten Blick auf ein Dossier wenig Zeit. Gute Unterlagen sind deshalb vollständig, fehlerfrei und zeigen, warum du genau zu dieser Stelle passt.

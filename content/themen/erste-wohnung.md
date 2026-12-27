@@ -6,6 +6,7 @@ kurztitel: Erste Wohnung
 icon: 🔑
 reihenfolge: 4
 verwandt: budget, haftpflicht, hausrat, behoerden, konflikte
+vorlage: umzugsplan
 stand: Dezember 2026
 ---
 Die erste Wohnung kostet mehr als die Miete: Kaution, Möbel, Versicherungen und Nebenkosten kommen dazu. Wer vorher rechnet und den Vertrag versteht, zieht ohne böse Überraschung ein.
