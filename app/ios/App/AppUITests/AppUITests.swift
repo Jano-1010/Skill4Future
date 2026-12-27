@@ -28,11 +28,23 @@ final class AppUITests: XCTestCase {
         app.webViews.links.matching(NSPredicate(format: "label == %@", name)).firstMatch
     }
 
+    /// Wartet, bis die Seite nicht mehr scrollt. Ein Tipp während des Scrollens hält iOS nur an.
+    private func ruhig(_ e: XCUIElement) {
+        var vorher = e.frame
+        for _ in 0..<30 {
+            usleep(400_000)
+            let jetzt = e.frame
+            if jetzt == vorher { return }
+            vorher = jetzt
+        }
+    }
+
     /// Scrollt, bis das Element ganz über der Leiste unten steht. Sonst trifft der Tipp die Leiste.
     private func tippe(_ e: XCUIElement, _ text: String) {
         warte(e, text)
         let grenze = leiste("Start").frame.minY
         for _ in 0..<40 {
+            ruhig(e)
             if e.isHittable && e.frame.maxY < grenze - 8 { break }
             let von = app.coordinate(withNormalizedOffset: CGVector(dx: 0.4, dy: 0.65))
             von.press(forDuration: 0.05, thenDragTo: app.coordinate(withNormalizedOffset: CGVector(dx: 0.4, dy: 0.4)))
@@ -74,7 +86,7 @@ final class AppUITests: XCTestCase {
         let thema = app.webViews.links.matching(NSPredicate(format: "label BEGINSWITH 'Budget'")).firstMatch
         tippe(thema, "Thema Budget fehlt")
         let teilen = app.webViews.buttons["Seite teilen"]
-        warte(teilen, "Teilen-Knopf fehlt")
+        XCTAssertTrue(teilen.waitForExistence(timeout: 30), "Teilen-Knopf fehlt: \(app.debugDescription.prefix(3000))")
         sleep(1)
         bild("6-thema")
 
@@ -92,7 +104,7 @@ final class AppUITests: XCTestCase {
         let thema = app.webViews.links.matching(NSPredicate(format: "label BEGINSWITH 'Budget'")).firstMatch
         tippe(thema, "Thema Budget fehlt")
         let teilen = app.webViews.buttons["Seite teilen"]
-        warte(teilen, "Teilen-Knopf fehlt")
+        XCTAssertTrue(teilen.waitForExistence(timeout: 30), "Teilen-Knopf fehlt: \(app.debugDescription.prefix(3000))")
         teilen.tap()
         // Je nach Gerät heisst das Blatt anders, «Kopieren» steht immer darin
         let blatt = app.descendants(matching: .any).matching(NSPredicate(
