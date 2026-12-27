@@ -3,6 +3,8 @@ import XCTest
 /// Bedient die App wie eine Person und legt von jeder Station ein Bild ab.
 final class AppUITests: XCTestCase {
     let app = XCUIApplication()
+    /// Was der Test Schritt für Schritt gesehen hat, steht bei einem Fehler in der Meldung
+    private var spur: [String] = []
 
     override func setUp() {
         continueAfterFailure = false
@@ -28,6 +30,13 @@ final class AppUITests: XCTestCase {
         app.webViews.links.matching(NSPredicate(format: "label == %@", name)).firstMatch
     }
 
+    private func notiere(_ schritt: String, _ e: XCUIElement? = nil) {
+        let seite = app.webViews.otherElements.matching(NSPredicate(format: "label CONTAINS 'Skill4Future'")).firstMatch
+        let inhalt = seite.exists ? "\(seite.label) y=\(Int(seite.frame.minY))" : "keine Seite"
+        let ziel = e.map { $0.exists ? " | Ziel '\($0.label.prefix(40))' \($0.frame)" : " | Ziel weg" } ?? ""
+        spur.append("\(schritt): \(inhalt)\(ziel)")
+    }
+
     /// Wartet, bis die Seite nicht mehr scrollt. Ein Tipp während des Scrollens hält iOS nur an.
     private func ruhig(_ e: XCUIElement) {
         var vorher = e.frame
@@ -50,7 +59,9 @@ final class AppUITests: XCTestCase {
             von.press(forDuration: 0.05, thenDragTo: app.coordinate(withNormalizedOffset: CGVector(dx: 0.4, dy: 0.4)))
         }
         XCTAssertLessThan(e.frame.maxY, grenze, text + " (liegt unter der Leiste)")
+        notiere("vor dem Tippen, Leiste ab \(Int(grenze))", e)
         e.tap()
+        notiere("nach dem Tippen")
     }
 
     func testLeisteUndSeiten() {
@@ -83,10 +94,11 @@ final class AppUITests: XCTestCase {
     func testThemaTeilenUndDrucken() {
         warte(leiste("Themen"), "Leiste unten fehlt")
         leiste("Themen").tap()
+        notiere("nach Themen")
         let thema = app.webViews.links.matching(NSPredicate(format: "label BEGINSWITH 'Budget'")).firstMatch
         tippe(thema, "Thema Budget fehlt")
         let teilen = app.webViews.buttons["Seite teilen"]
-        XCTAssertTrue(teilen.waitForExistence(timeout: 30), "Teilen-Knopf fehlt: \(app.debugDescription.prefix(3000))")
+        XCTAssertTrue(teilen.waitForExistence(timeout: 30), "Teilen-Knopf fehlt. \(spur.joined(separator: " // "))")
         sleep(1)
         bild("6-thema")
 
@@ -101,10 +113,11 @@ final class AppUITests: XCTestCase {
     func testTeilen() {
         warte(leiste("Themen"), "Leiste unten fehlt")
         leiste("Themen").tap()
+        notiere("nach Themen")
         let thema = app.webViews.links.matching(NSPredicate(format: "label BEGINSWITH 'Budget'")).firstMatch
         tippe(thema, "Thema Budget fehlt")
         let teilen = app.webViews.buttons["Seite teilen"]
-        XCTAssertTrue(teilen.waitForExistence(timeout: 30), "Teilen-Knopf fehlt: \(app.debugDescription.prefix(3000))")
+        XCTAssertTrue(teilen.waitForExistence(timeout: 30), "Teilen-Knopf fehlt. \(spur.joined(separator: " // "))")
         teilen.tap()
         // Je nach Gerät heisst das Blatt anders, «Kopieren» steht immer darin
         let blatt = app.descendants(matching: .any).matching(NSPredicate(
