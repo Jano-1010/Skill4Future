@@ -25,6 +25,19 @@ final class AppUITests: XCTestCase {
         app.webViews.links.matching(NSPredicate(format: "label == %@", name)).firstMatch
     }
 
+    /// Scrollt, bis das Element ganz über der Leiste unten steht. Sonst trifft der Tipp die Leiste.
+    private func tippe(_ e: XCUIElement, _ text: String) {
+        warte(e, text)
+        let grenze = leiste("Start").frame.minY
+        for _ in 0..<40 {
+            if e.isHittable && e.frame.maxY < grenze - 8 { break }
+            let von = app.coordinate(withNormalizedOffset: CGVector(dx: 0.4, dy: 0.65))
+            von.press(forDuration: 0.05, thenDragTo: app.coordinate(withNormalizedOffset: CGVector(dx: 0.4, dy: 0.4)))
+        }
+        XCTAssertLessThan(e.frame.maxY, grenze, text + " (liegt unter der Leiste)")
+        e.tap()
+    }
+
     func testLeisteUndSeiten() {
         warte(leiste("Vorlagen"), "Leiste unten fehlt")
         sleep(2)
@@ -45,8 +58,7 @@ final class AppUITests: XCTestCase {
         warte(leiste("Vorlagen"), "Leiste unten fehlt")
         leiste("Vorlagen").tap()
         let knopf = app.webViews.links.matching(NSPredicate(format: "label CONTAINS 'erunterladen'")).firstMatch
-        warte(knopf, "Download-Knopf fehlt")
-        knopf.tap()
+        tippe(knopf, "Download-Knopf fehlt")
         warte(app.navigationBars.matching(NSPredicate(format: "identifier CONTAINS 'monatsbudget'")).firstMatch,
               "PDF-Ansicht öffnet nicht")
         sleep(2)
@@ -57,17 +69,14 @@ final class AppUITests: XCTestCase {
         warte(leiste("Themen"), "Leiste unten fehlt")
         leiste("Themen").tap()
         let thema = app.webViews.links.matching(NSPredicate(format: "label BEGINSWITH 'Budget'")).firstMatch
-        warte(thema, "Thema Budget fehlt")
-        for _ in 0..<12 where !thema.isHittable { app.swipeUp() }
-        thema.tap()
+        tippe(thema, "Thema Budget fehlt")
         let teilen = app.webViews.buttons["Seite teilen"]
         warte(teilen, "Teilen-Knopf fehlt")
         sleep(1)
         bild("6-thema")
 
         let drucken = app.webViews.buttons["Drucken oder als PDF sichern"]
-        for _ in 0..<25 where !drucken.isHittable { app.swipeUp() }
-        drucken.tap()
+        tippe(drucken, "Druck-Knopf fehlt")
         let druckTitel = app.staticTexts.matching(NSPredicate(format: "label CONTAINS[c] 'druck' OR label CONTAINS[c] 'print'"))
         sleep(4)
         bild("7-drucken")
@@ -78,9 +87,7 @@ final class AppUITests: XCTestCase {
         warte(leiste("Themen"), "Leiste unten fehlt")
         leiste("Themen").tap()
         let thema = app.webViews.links.matching(NSPredicate(format: "label BEGINSWITH 'Budget'")).firstMatch
-        warte(thema, "Thema Budget fehlt")
-        for _ in 0..<12 where !thema.isHittable { app.swipeUp() }
-        thema.tap()
+        tippe(thema, "Thema Budget fehlt")
         let teilen = app.webViews.buttons["Seite teilen"]
         warte(teilen, "Teilen-Knopf fehlt")
         teilen.tap()
