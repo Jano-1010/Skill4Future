@@ -28,6 +28,7 @@ Website: https://jano-1010.github.io/Skill4Future/
 | `content/seiten/*.html` | Startseite, Einstieg, Gratis-Vorlagen, Über uns, Datenschutz (nur der Inhalt) |
 | `content/downloads/*.html` | Quellen der Gratis-PDFs. Nach einer Änderung im Browser öffnen und als PDF nach `downloads/` drucken (A4, ohne Ränder, mit Hintergrundgrafiken) |
 | `downloads/*.pdf` | Gratis-Vorlagen. **Bezahlte Unterlagen nie hier ablegen**, das Repository ist öffentlich |
+| `app/` | iPhone- und iPad-App mit einer Kopie der Website, siehe [app/README.md](app/README.md) |
 | `content/_rahmen.html` | Gemeinsamer Rahmen aller Seiten: Kopf, Menü, Fusszeile, Sicherheitsregeln |
 | `content/_thema.html`, `content/_pfad.html` | Vorlagen für Themen- und Lernpfadseiten |
 | `build.ps1` | Erzeugt alle Seiten und `assets/nodes.js` aus `content/` |

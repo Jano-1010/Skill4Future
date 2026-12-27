@@ -1,0 +1,52 @@
+name: iOS-App
+
+on:
+  pull_request:
+    paths: ["app/**", "assets/**", "**.html", ".github/workflows/ios.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Test ${{ matrix.geraet }}
+    runs-on: xcode-27
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        geraet: [iPhone, iPad]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - run: npm ci && npm run ios
+        working-directory: app
+      - name: App bedienen
+        working-directory: app/ios/App
+        run: |
+          ID=$(xcrun simctl list devices available -j | jq -r --arg g "${{ matrix.geraet }}" '[.devices | to_entries[] | select(.key | contains("iOS")) | .value[] | select(.name | startswith($g))] | last | .udid')
+          xcrun simctl list devices | grep "$ID"
+          xcodebuild test -project App.xcodeproj -scheme App -destination "id=$ID" -resultBundlePath "$RUNNER_TEMP/test.xcresult" CODE_SIGNING_ALLOWED=NO -quiet
+      - name: Bilder herausholen
+        if: always()
+        run: xcrun xcresulttool export attachments --path "$RUNNER_TEMP/test.xcresult" --output-path "$RUNNER_TEMP/bilder"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bilder-${{ matrix.geraet }}
+          path: ${{ runner.temp }}/bilder
+
+  release:
+    name: Store-Version bauen (ohne Signatur)
+    runs-on: xcode-27
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - run: npm ci && npm run ios
+        working-directory: app
+      - run: xcodebuild build -project App.xcodeproj -scheme App -configuration Release -destination "generic/platform=iOS" CODE_SIGNING_ALLOWED=NO -quiet
+        working-directory: app/ios/App
