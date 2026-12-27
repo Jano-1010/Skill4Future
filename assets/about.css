@@ -2,14 +2,6 @@
 .about{overflow-x:clip;}
 .badge{display:inline-block;background:var(--s4f-akzent-hell);color:var(--s4f-akzent-dunkel);font-size:13px;letter-spacing:.14em;text-transform:uppercase;padding:6px 12px;border-radius:99px;}
 .kicker{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--s4f-akzent-dunkel);margin:0 0 10px;}
-.btn{display:inline-block;text-decoration:none;font-weight:600;font-size:16px;padding:13px 22px;border-radius:8px;background:var(--s4f-fill);color:#fff;border:1px solid var(--s4f-fill);transition:background .2s,transform .2s;}
-.btn:hover{background:var(--s4f-fill-hover);color:#fff;transform:translateY(-1px);}
-.btn--ghost{background:transparent;color:var(--s4f-blau);border-color:var(--s4f-blau);}
-.btn--ghost:hover{background:var(--s4f-blau-100);color:var(--s4f-blau);}
-.btn--light{background:#fff;color:#164782;border-color:#fff;}
-.btn--light:hover{background:#EAF0F8;color:#164782;}
-.btn--outline-light{background:transparent;color:#fff;border-color:rgba(255,255,255,.6);}
-.btn--outline-light:hover{background:rgba(255,255,255,.12);color:#fff;}
 
 /* Hero */
 .ab-hero{max-width:1180px;margin:0 auto;padding:64px 32px 56px;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;}

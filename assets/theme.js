@@ -1,14 +1,13 @@
-/* Dunkelmodus: Schalter oben rechts, Wahl wird im Browser gemerkt, sonst gilt die Systemeinstellung */
+/* Dunkelmodus: Es gilt die Systemeinstellung. Die Wahl am Schalter wird nicht gespeichert,
+   sondern beim Klick auf interne Links in der Adresse weitergegeben (?farbe=dunkel). */
 (function () {
   "use strict";
-  var KEY = "s4f:theme";
   var root = document.documentElement;
   var mq = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
 
-  function stored() {
-    try { var v = localStorage.getItem(KEY); return v === "dark" || v === "light" ? v : null; } catch (e) { return null; }
-  }
-  function current() { return stored() || (mq && mq.matches ? "dark" : "light"); }
+  var m = /[?&]farbe=(dunkel|hell)/.exec(location.search);
+  var chosen = m ? (m[1] === "dunkel" ? "dark" : "light") : null;
+  function current() { return chosen || (mq && mq.matches ? "dark" : "light"); }
   function apply(t) {
     root.setAttribute("data-theme", t);
     var sw = document.getElementById("themeSw");
@@ -37,9 +36,8 @@
       '<svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path></svg>' +
       '<span class="theme-sw__knob"></span>';
     b.addEventListener("click", function () {
-      var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
-      try { localStorage.setItem(KEY, next); } catch (e) { /* Speicher nicht verfügbar */ }
-      apply(next);
+      chosen = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      apply(chosen);
     });
     right.appendChild(b);
     right.appendChild(wrap);
@@ -48,8 +46,18 @@
 
   if (document.readyState === "loading") { document.addEventListener("DOMContentLoaded", init); } else { init(); }
 
+  // Gewählte Farbe an interne Links weitergeben
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest ? e.target.closest("a[href]") : null;
+    if (!chosen || !a || a.host !== location.host || a.protocol !== location.protocol) { return; }
+    if (a.getAttribute("href").charAt(0) === "#") { return; }
+    var u = new URL(a.href);
+    u.searchParams.set("farbe", chosen === "dark" ? "dunkel" : "hell");
+    a.href = u.href;
+  }, true);
+
   // Systemeinstellung folgen, solange nichts gewählt wurde
   if (mq && mq.addEventListener) {
-    mq.addEventListener("change", function () { if (!stored()) { apply(current()); } });
+    mq.addEventListener("change", function () { if (!chosen) { apply(current()); } });
   }
 })();

@@ -33,6 +33,111 @@
   // ---------- Rechner pro Thema ----------
   var C = {};
 
+  C.lohnabrechnung = [{
+    t: "Von brutto zu netto",
+    in: [
+      f("b", "Bruttolohn pro Monat", 4500, "CHF"),
+      f("n", "Abzug Nichtberufsunfall", 1.5, "%", { d: 2, max: 10, h: "Steht auf deiner Abrechnung, je nach Betrieb verschieden" }),
+      f("k", "Abzug Krankentaggeld", 0, "%", { d: 2, max: 10, h: "Nicht in jedem Betrieb" }),
+      f("p", "Pensionskasse pro Monat", 150, "CHF", { h: "Steht auf deiner Abrechnung oder dem Vorsorgeausweis" })
+    ],
+    calc: function (v) {
+      var ahv = v.b * 0.053, alv = Math.min(v.b, 148200 / 12) * 0.011, nbu = v.b * v.n / 100, ktg = v.b * v.k / 100;
+      var netto = v.b - ahv - alv - nbu - ktg - v.p;
+      return {
+        main: ["Nettolohn pro Monat", "CHF " + num(netto, 2), "Das sind " + pc(v.b ? netto / v.b * 100 : 0, 1) + " vom Bruttolohn."],
+        rows: [["AHV/IV/EO 5,3 %", "CHF " + num(ahv, 2)], ["Arbeitslosenversicherung 1,1 %", "CHF " + num(alv, 2)], ["Nichtberufsunfall", "CHF " + num(nbu, 2)], ["Krankentaggeld", "CHF " + num(ktg, 2)], ["Pensionskasse", "CHF " + num(v.p, 2)]],
+        note: "Sätze Stand 2026, ohne Quellensteuer. Bis Ende des Jahres, in dem du 17 wirst, fallen AHV/IV/EO und Arbeitslosenversicherung weg."
+      };
+    }
+  }];
+
+  C.budget = [{
+    t: "Mein Monatsbudget",
+    in: [
+      f("l", "Nettolohn pro Monat", 900, "CHF"),
+      f("w", "Wohnen oder Beitrag zu Hause", 200, "CHF"),
+      f("x", "ÖV, Handy, Abos, Krankenkasse", 150, "CHF"),
+      f("e", "Essen", 180, "CHF"),
+      f("j", "Unregelmässiges pro Jahr", 1440, "CHF", { h: "Steuern, Zahnarzt, Kleider, Geschenke, Ferien" }),
+      f("s", "Sparen pro Monat", 100, "CHF")
+    ],
+    calc: function (v) {
+      var rest = v.l - v.w - v.x - v.e - v.j / 12 - v.s;
+      return {
+        main: [rest < 0 ? "Fehlbetrag pro Monat" : "Frei verfügbar pro Monat", chf(Math.abs(rest)), rest < 0 ? "Du gibst mehr aus, als du einnimmst. Beginne bei den Abos und beim Essen." : "Das sind rund " + chf(rest / 4.33) + " pro Woche."],
+        rows: [["Unregelmässiges pro Monat zurücklegen", chf(v.j / 12)], ["Sparquote", pc(v.l ? v.s / v.l * 100 : 0, 0)], ["Gespart nach einem Jahr", chf(v.s * 12)]]
+      };
+    }
+  }];
+
+  C.schulden = [{
+    t: "Was kostet der Kredit wirklich?",
+    in: [
+      f("b", "Kreditbetrag", 10000, "CHF"),
+      f("z", "Effektiver Jahreszins", 10, "%", { d: 2, max: 30 }),
+      f("n", "Laufzeit", 36, "Monate", { min: 1, max: 120 })
+    ],
+    calc: function (v) {
+      var n = Math.round(v.n), i = pow(1 + v.z / 100, 1 / 12) - 1;
+      var rate = i === 0 ? v.b / n : v.b * i / (1 - pow(1 + i, -n));
+      return {
+        main: ["Zinskosten total", chf(rate * n - v.b), "Du zahlst " + n + " Raten von rund " + chf(rate) + "."],
+        rows: [["Kreditbetrag", chf(v.b)], ["Du zahlst insgesamt", chf(rate * n)], ["Bar sparen statt Kredit", num(Math.ceil(v.b / rate)) + " Monate mit derselben Rate"]],
+        note: "Gleichbleibende Monatsraten, ohne Gebühren und Versicherungen."
+      };
+    }
+  }];
+
+  C["erste-wohnung"] = [{
+    t: "Kann ich mir die Wohnung leisten?",
+    in: [
+      f("l", "Nettoeinkommen pro Monat", 3600, "CHF", { h: "In einer WG: alle Einkommen zusammen" }),
+      f("m", "Miete inklusive Nebenkosten", 1200, "CHF"),
+      f("k", "Kaution", 3, "Monatsmieten", { d: 1, max: 3 }),
+      f("e", "Möbel, Umzug, Gebühren", 2900, "CHF"),
+      f("h", "Bereits gespart", 2000, "CHF")
+    ],
+    calc: function (v) {
+      var quote = v.l ? v.m / v.l * 100 : 0, start = v.m * v.k + v.m + v.e;
+      return {
+        main: ["Miete im Verhältnis zum Einkommen", pc(quote, 0), quote <= 25 ? "Das liegt gut drin." : quote <= 33.4 ? "Das geht nach der Drittelregel, ist aber die Obergrenze." : "Das ist mehr als ein Drittel. Suche günstiger oder teile die Wohnung."],
+        rows: [["Höchstmiete nach Drittelregel", chf(v.l / 3)], ["Kaution", chf(v.m * v.k)], ["Startkapital total", chf(start)], ["Noch zu sparen", chf(Math.max(0, start - v.h))]]
+      };
+    }
+  }];
+
+  C.ernaehrung = [{
+    t: "Take-away oder mitbringen?",
+    in: [
+      f("t", "Take-away pro Mahlzeit", 15, "CHF", { d: 2 }),
+      f("s", "Selbst gemacht pro Mahlzeit", 5, "CHF", { d: 2 }),
+      f("n", "Mitgebrachte Mahlzeiten pro Woche", 2, "", { max: 7 })
+    ],
+    calc: function (v) {
+      var w = (v.t - v.s) * v.n;
+      return { main: ["Ersparnis pro Jahr", chf(w * 46), "Gerechnet mit 46 Arbeitswochen."], rows: [["Pro Woche", chf(w)], ["Pro Monat (4 Wochen)", chf(w * 4)]] };
+    }
+  }];
+
+  C.arbeitsvertrag = [{
+    t: "Zwei Lohnangebote vergleichen",
+    in: [
+      f("a", "Angebot A: Monatslohn", 4900, "CHF"), f("am", "Angebot A: Anzahl Monatslöhne", 12, "", { min: 12, max: 14 }),
+      f("ah", "Angebot A: Stunden pro Woche", 42, "Std.", { d: 1, min: 1, max: 50 }), f("af", "Angebot A: Ferienwochen", 4, "Wochen", { min: 4, max: 10 }),
+      f("b", "Angebot B: Monatslohn", 4600, "CHF"), f("bm", "Angebot B: Anzahl Monatslöhne", 13, "", { min: 12, max: 14 }),
+      f("bh", "Angebot B: Stunden pro Woche", 41, "Std.", { d: 1, min: 1, max: 50 }), f("bf", "Angebot B: Ferienwochen", 5, "Wochen", { min: 4, max: 10 })
+    ],
+    calc: function (v) {
+      var ja = v.a * v.am, jb = v.b * v.bm, sa = ja / ((52 - v.af) * v.ah), sb = jb / ((52 - v.bf) * v.bh);
+      return {
+        main: ["Unterschied pro Jahr", chf(Math.abs(ja - jb)), ja === jb ? "Beide Jahreslöhne sind gleich." : "Angebot " + (ja > jb ? "A" : "B") + " hat den höheren Jahreslohn."],
+        table: { head: ["", "Jahreslohn brutto", "Pro Arbeitsstunde"], rows: [["Angebot A", chf(ja), "CHF " + num(sa, 2)], ["Angebot B", chf(jb), "CHF " + num(sb, 2)]] },
+        note: "Feiertage sind nicht berücksichtigt."
+      };
+    }
+  }];
+
   C.sparkonto = [
     {
       t: "Notgroschen berechnen",

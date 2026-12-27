@@ -1,22 +1,23 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de-CH">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Sperrt technisch: keine fremden Server, keine Datenübertragung, keine Formulare -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
 <title>Aktien – Skill4Future</title>
 <meta name="description" content="Mit einer Aktie kaufst du einen kleinen Anteil an einem Unternehmen. Du profitierst, wenn der Kurs steigt und das Unternehmen eine Dividende ausschüttet...">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon-192.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;600;700&family=Source+Sans+3:wght@400;600&display=swap">
-<link rel="stylesheet" href="../assets/site.css?v=3">
-<link rel="stylesheet" href="../assets/page.css?v=3">
-<script src="../assets/theme.js?v=3"></script>
+<link rel="stylesheet" href="../assets/site.css?v=5">
+<link rel="stylesheet" href="../assets/page.css?v=5">
+<script src="../assets/theme.js?v=5"></script>
 </head>
 <body data-id="aktien">
 
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
 <header class="site-header">
   <div class="site-header__in">
     <a class="brand" href="../index.html">
@@ -26,18 +27,20 @@
     <div class="menu-wrap">
       <button class="burger" id="menuBtn" type="button" aria-label="Menü" aria-expanded="false" aria-controls="menuPanel"><i></i><i></i><i></i></button>
       <div class="menu" id="menuPanel" hidden>
-        <a class="m-login" href="#">Login</a>
-        <a class="m-reg" href="#">Registrieren</a>
+        <a class="m-login" href="../einstieg.html">Einstieg finden</a>
+        <a class="m-link" href="../index.html#lernpfade">Lernpfade</a>
+        <a class="m-link" href="../index.html#bereiche">Bereiche</a>
+        <a class="m-link" href="../index.html#alle">Alle Themen</a>
         <a class="m-link" href="../ueber-uns.html">Über uns</a>
-        <a class="m-link" href="#">Kontakt</a>
-        <a class="m-link" href="#">Mein Profil</a>
-        <a class="m-link" href="#">Einstellungen</a>
+        <a class="m-link" href="../datenschutz.html">Datenschutz</a>
       </div>
     </div>
   </div>
 </header>
 
+<div id="inhalt" tabindex="-1">
 <main>
+  <div class="pfad-leiste" id="pfadLeiste" hidden></div>
   <div class="topic-hero">
     <div class="topic-hero__in">
       <nav class="crumbs" aria-label="Pfad">
@@ -75,14 +78,15 @@
 </section>
 <section class="sec checks" id="checkliste"><h2>Checkliste</h2>
 <p class="progress" aria-live="polite"></p>
-<ul class="checklist"><li><label><input type="checkbox" data-i="0"><span>Ich habe einen Notgroschen und lege nur Geld an, das ich lange nicht brauche.</span></label></li><li><label><input type="checkbox" data-i="1"><span>Ich verstehe, wie die Firma ihr Geld verdient.</span></label></li><li><label><input type="checkbox" data-i="2"><span>Ich halte viele Titel oder nutze breit gestreute Fonds.</span></label></li><li><label><input type="checkbox" data-i="3"><span>Ich kenne die Kosten pro Kauf und Verkauf.</span></label></li><li><label><input type="checkbox" data-i="4"><span>Ich deklariere Dividenden und Wertschriften in der Steuererklärung.</span></label></li></ul>
+<ul class="checklist"><li><label><input type="checkbox" autocomplete="off"><span>Ich habe einen Notgroschen und lege nur Geld an, das ich lange nicht brauche.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich verstehe, wie die Firma ihr Geld verdient.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich halte viele Titel oder nutze breit gestreute Fonds.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich kenne die Kosten pro Kauf und Verkauf.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich deklariere Dividenden und Wertschriften in der Steuererklärung.</span></label></li></ul>
+<button type="button" class="print-btn" id="printBtn">Drucken oder als PDF sichern</button><p class="hinweis">Deine Haken werden nicht gespeichert. Drucke die Seite aus, wenn du sie behalten willst.</p>
 </section>
 <section class="sec sources" id="quellen"><h2>Quellen</h2>
 <ul><li><a class="ext" href="https://www.six-group.com/de/home.html" target="_blank" rel="noopener noreferrer">SIX: Schweizer Börse</a></li><li><a class="ext" href="https://www.estv2.admin.ch/stp/ds/d-eidgenoessische-verrechnungssteuer-de.pdf" target="_blank" rel="noopener noreferrer">Eidgenössische Steuerverwaltung: Verrechnungssteuer</a></li><li><a class="ext" href="https://www.zh.ch/de/steuern-finanzen/steuern/steuern-natuerliche-personen/wertschriften-verrechnungssteuer.html" target="_blank" rel="noopener noreferrer">Kanton Zürich: Verrechnungssteuer und Wertschriften</a></li></ul>
 </section>
 
         <section class="related"><h2>Verwandte Themen</h2><div class="rel-grid"><a class="rel" href="etf.html"><small>Investition</small><span>ETFs &amp; Fonds</span></a><a class="rel" href="diversifikation.html"><small>Allokation</small><span>Diversifikation</span></a><a class="rel" href="risikoprofil.html"><small>Investition</small><span>Risikoprofil</span></a></div></section>
-        <nav class="pn-wrap" aria-label="Weitere Themen in diesem Bereich"><a class="pn prev" href="etf.html"><small>ZurÃ¼ck</small>ETFs &amp; Fonds</a><a class="pn next" href="obligationen.html"><small>Weiter</small>Obligationen</a></nav>
+        <nav class="pn-wrap" aria-label="Weitere Themen in diesem Bereich"><a class="pn prev" href="etf.html"><small>Zurück</small>ETFs &amp; Fonds</a><a class="pn next" href="obligationen.html"><small>Weiter</small>Obligationen</a></nav>
       </article>
       <aside class="toc" aria-label="Inhalt dieser Seite">
         <p>Auf dieser Seite</p>
@@ -91,16 +95,19 @@
     </div>
   </div>
 </main>
+</div>
 
 <footer class="site-footer">
   <div class="site-footer__in">
     <a class="fname" href="../index.html">Skill4Future</a>
-    <span>Allgemeine Information, keine Anlage-, Steuer- oder Rechtsberatung. Stand: Oktober 2026.</span>
+    <span>Allgemeine Information, keine Anlage-, Steuer- oder Rechtsberatung.</span>
+    <a href="../datenschutz.html">Datenschutz: Wir speichern nichts</a>
   </div>
 </footer>
 
-<script src="../assets/menu.js?v=3"></script>
-<script src="../assets/page.js?v=3"></script>
-<script src="../assets/rechner.js?v=3"></script>
+<script src="../assets/menu.js?v=5"></script>
+<script src="../assets/nodes.js?v=5"></script>
+<script src="../assets/page.js?v=5"></script>
+<script src="../assets/rechner.js?v=5"></script>
 </body>
 </html>

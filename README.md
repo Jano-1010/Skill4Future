@@ -1,35 +1,40 @@
 # Skill4Future
 Kompetenzen fürs Leben.
 
-## Wissensnetz: Versicherung, Vorsorge, Investition, Vermögensallokation (Schweiz)
-
-Die Startseite zeigt ein Netz mit vier Bereichen. Ein Klick auf einen Bereich zeigt dessen Themen wieder als Netz, ein Klick auf ein Thema öffnet die eigene Seite dazu. Insgesamt gibt es 28 Themenseiten mit festem Aufbau: Auf einen Blick, So funktioniert's, Rechenbeispiel, Häufige Fehler, interaktive Checkliste und Quellen.
+Gratis Lernplattform für junge Menschen (ca. 15–25) in der Schweiz am Übergang von der Schule in Beruf und Erwachsenenleben. «Was dir die Schule nicht beigebracht hat.»
 
 Website: https://jano-1010.github.io/Skill4Future/
+
+## Grundsätze
+
+- **Reine Lernbasis:** kein Login, kein Shop, keine Preise. Verkauf und Angebote laufen getrennt, ausserhalb dieses Repositorys.
+- **Keine Datenspeicherung:** keine Cookies, kein `localStorage`, kein Tracking, keine fremden Server (auch Schriften liegen lokal). Die Content-Security-Policy in `content/_rahmen.html` blockiert Verbindungen nach aussen und Formulare. Wer später etwas Externes einbindet, muss sie bewusst lockern und `datenschutz.html` anpassen.
+- **Nur Bildung:** keine Anlage-, Steuer- oder Rechtsberatung.
+
+## Aufbau der Plattform
+
+1. **Einstieg:** Check mit 12 Aussagen und Punktzahl (`einstieg.html`) oder direkte Wahl der Situation
+2. **Lernpfade:** 7 Situationen, zum Beispiel «Mein erster Lohn» oder «Versicherungs-Cockpit». Der Pfad steht nur in der Adresse (`?pfad=...`).
+3. **Vier Bereiche:** Geld (mit 5 Untergruppen), Ich, Alltag, Beruf
+4. **47 Themenseiten:** Auf einen Blick, So funktioniert's, Beispiel, Häufige Fehler, Checkliste, Quellen. Die 19 Themen vom Dezember 2026 haben zusätzlich Übung und Kurztest.
 
 ### Aufbau des Repositorys
 
 | Pfad | Inhalt |
 | --- | --- |
-| `index.html` | Startseite mit Kreuz, Bereichsauswahl und Themenübersicht |
-| `themen/*.html` | Erzeugte Themenseiten, nicht von Hand bearbeiten |
-| `assets/nodes.js` | Erzeugte Datenliste für Startseite und Themenübersicht, nicht von Hand bearbeiten |
-| `assets/site.css`, `assets/menu.js` | Gemeinsames Design (Farben, Schriften, Kopf- und Fusszeile, Burger-Menü) |
-| `assets/index.css`, `assets/index.js` | Startseite: Kreuz, Hintergrundnetz, Bereichsabschnitt |
-| `assets/page.css`, `assets/page.js` | Themenseiten: Gestaltung und abhakbare Checkliste |
-| `assets/theme.js` | Dunkelmodus-Schalter oben rechts (Wahl wird im Browser gemerkt, sonst gilt die Systemeinstellung); Farben für Dunkel stehen in `assets/site.css` unter `html[data-theme="dark"]` |
-| `ueber-uns.html`, `assets/about.css`, `assets/about.js` | Über-uns-Seite (von Hand gepflegt, nicht generiert); im Burger-Menü verlinkt |
-| `assets/rechner.js` | Interaktive Rechner im Abschnitt „Beispiel“ jeder Themenseite (pro Thema-ID definiert, Startwerte entsprechen dem Beispiel) |
-| `assets/logo-round.png`, `assets/favicon-*.png`, `assets/apple-touch-icon.png` | Rundes Logo mit transparentem Rand (Seite, Browser-Tab, Handy-Startbildschirm) |
-| `content/bereiche.json` | Die vier Bereiche und der Einleitungstext der Startseite |
 | `content/themen/*.md` | **Die Inhalte**, ein Markdown-Dokument pro Thema |
-| `content/_vorlage.html` | HTML-Vorlage der Themenseiten |
-| `build.ps1` | Erzeugt `themen/*.html` und `assets/nodes.js` aus `content/` |
+| `content/lernpfade.json` | Lernpfade und Aussagen des Einstiegs-Checks |
+| `content/bereiche.json` | Hauptbereiche und Untergruppen |
+| `content/seiten/*.html` | Startseite, Einstieg, Über uns, Datenschutz (nur der Inhalt) |
+| `content/_rahmen.html` | Gemeinsamer Rahmen aller Seiten: Kopf, Menü, Fusszeile, Sicherheitsregeln |
+| `content/_thema.html`, `content/_pfad.html` | Vorlagen für Themen- und Lernpfadseiten |
+| `build.ps1` | Erzeugt alle Seiten und `assets/nodes.js` aus `content/` |
+| `*.html`, `themen/`, `pfade/`, `assets/nodes.js` | **Erzeugt, nicht von Hand bearbeiten** |
+| `assets/*.css`, `assets/*.js` | Gestaltung und Funktionen (`rechner.js`: Rechner pro Thema-ID) |
+| `assets/fonts/` | Schriften, lokal eingebunden (SIL Open Font License) |
 
 ### Design
 Das Design stammt aus dem Claude-Design-Handoff (Logo-Blau `#164782`, Akzent Himmelblau `#4FA3E0`, Schriften League Spartan und Source Sans 3). Die Farben stehen als Variablen oben in `assets/site.css`. Himmelblau wird nie als Textfarbe auf Weiss verwendet, dafür gilt `#1F5F8F`.
-
-Die Menüpunkte im Burger-Menü (Login, Registrieren, Über uns, Kontakt, Mein Profil, Einstellungen) sind Platzhalter ohne Zielseite.
 
 ### Inhalte ändern oder ergänzen
 
@@ -39,13 +44,14 @@ Die Menüpunkte im Burger-Menü (Login, Registrieren, Über uns, Kontakt, Mein P
 ```
 ---
 id: saeule3a
-bereich: vorsorge          # versicherung, vorsorge, investition oder allokation
+bereich: vorsorge          # budget, versicherung, vorsorge, investition, allokation,
+                           # persoenlichkeit, alltag oder beruf
 titel: Säule 3a – gebundene Vorsorge
 kurztitel: Säule 3a        # Beschriftung im Netz
 icon: 🔒
 reihenfolge: 3             # Position im Bereich
 verwandt: etf, saeule2     # IDs verwandter Themen
-video:                     # optional, YouTube-Link
+video:                     # optional, YouTube-Link (wird als Link gezeigt, nicht eingebettet)
 stand: Oktober 2026
 ---
 Einleitungsabsatz (Kurz erklärt).
@@ -65,7 +71,17 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 
 4. Änderungen committen und pushen. GitHub Pages veröffentlicht automatisch.
 
-Überschriften, die mit "Auf einen Blick", "Beispiel", "Checkliste" oder "Quellen" beginnen, erhalten ihre besondere Darstellung. Tabellen werden mit `| a | b |` geschrieben, Checklisten mit `- [ ] Punkt`.
+Überschriften, die mit "Auf einen Blick", "Beispiel", "Übung", "Kurztest", "Checkliste" oder "Quellen" beginnen, erhalten ihre besondere Darstellung. Tabellen werden mit `| a | b |` geschrieben, Checklisten mit `- [ ] Punkt`.
+
+Ein Kurztest sieht so aus (`+` richtig, `-` falsch, `=` Begründung):
+
+```
+## Kurztest
+? Welche Zahl nimmst du für dein Budget?
++ Den Nettolohn
+- Den Bruttolohn
+= Nur der Nettolohn landet auf deinem Konto.
+```
 
 ### Hinweise zu den Inhalten
 Die Texte sind allgemeine Information und keine Anlage-, Steuer- oder Rechtsberatung. Zahlen wie Franchise, Säule-3a-Höchstbetrag oder BVG-Grenzen ändern sich in der Regel jährlich. Prüfe sie vor einer Veröffentlichung gegen die verlinkten Quellen und passe das Feld `stand` an.

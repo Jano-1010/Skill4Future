@@ -1,22 +1,23 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de-CH">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Skill4Future</title>
-<meta name="description" content="Skill4Future: Wissensnetz zu Versicherung, Vorsorge, Investition und Vermögensallokation in der Schweiz.">
+<!-- Sperrt technisch: keine fremden Server, keine Datenübertragung, keine Formulare -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Skill4Future – Kompetenzen fürs Leben</title>
+<meta name="description" content="Gratis Lernplattform für junge Menschen in der Schweiz: Geld, Persönlichkeit, Alltag und Beruf. Ohne Konto, ohne Datenspeicherung.">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;600;700&family=Source+Sans+3:wght@400;600&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=3">
-<link rel="stylesheet" href="assets/index.css?v=3">
-<script src="assets/theme.js?v=3"></script>
+<link rel="stylesheet" href="assets/site.css?v=5">
+<link rel="stylesheet" href="assets/index.css?v=5">
+<script src="assets/theme.js?v=5"></script>
 </head>
-<body>
+<body data-id="index">
 
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
 <header class="site-header">
   <div class="site-header__in">
     <a class="brand" href="index.html">
@@ -26,21 +27,41 @@
     <div class="menu-wrap">
       <button class="burger" id="menuBtn" type="button" aria-label="Menü" aria-expanded="false" aria-controls="menuPanel"><i></i><i></i><i></i></button>
       <div class="menu" id="menuPanel" hidden>
-        <a class="m-login" href="#">Login</a>
-        <a class="m-reg" href="#">Registrieren</a>
+        <a class="m-login" href="einstieg.html">Einstieg finden</a>
+        <a class="m-link" href="index.html#lernpfade">Lernpfade</a>
+        <a class="m-link" href="index.html#bereiche">Bereiche</a>
+        <a class="m-link" href="index.html#alle">Alle Themen</a>
         <a class="m-link" href="ueber-uns.html">Über uns</a>
-        <a class="m-link" href="#">Kontakt</a>
-        <a class="m-link" href="#">Mein Profil</a>
-        <a class="m-link" href="#">Einstellungen</a>
+        <a class="m-link" href="datenschutz.html">Datenschutz</a>
       </div>
     </div>
   </div>
 </header>
 
+<div id="inhalt" tabindex="-1">
 <main class="page-main">
-  <section class="hero">
+  <section class="start">
     <span class="badge">Kompetenzen fürs Leben</span>
-    <p class="lead">Dein persönliches Wissensnetz für Versicherung, Vorsorge, Investition und Vermögensallokation in der Schweiz.</p>
+    <h1>Was dir die Schule nicht beigebracht hat.</h1>
+    <p class="lead">Lohn, Wohnung, Bewerbung, Stress, Versicherungen: Skill4Future erklärt dir, was du im echten Leben in der Schweiz brauchst. Gratis, ohne Konto und ohne dass wir etwas über dich speichern.</p>
+    <div class="start__cta">
+      <a class="btn" href="einstieg.html">Einstieg finden (2 Minuten)</a>
+      <a class="btn btn--ghost" href="#alle">Alle Themen ansehen</a>
+    </div>
+  </section>
+
+  <section id="lernpfade" class="paths">
+    <div class="paths__in">
+      <span class="kicker">Lernpfade</span>
+      <h2>Wo stehst du gerade?</h2>
+      <p class="paths__lead">Wähle deine Situation. Du bekommst die passenden Themen in der richtigen Reihenfolge.</p>
+      <div class="paths__grid" id="pathGrid"><a class="path" href="pfade/leben-im-griff.html"><span class="path__ic" aria-hidden="true">🧭</span><strong>Ich will Ordnung in mein Leben bringen</strong><span class="path__t">Dein Leben im Griff · 6 Schritte</span></a><a class="path" href="pfade/lehrstelle.html"><span class="path__ic" aria-hidden="true">💼</span><strong>Ich suche eine Lehrstelle oder Stelle</strong><span class="path__t">Lehrstelle finden · 6 Schritte</span></a><a class="path" href="pfade/erster-lohn.html"><span class="path__ic" aria-hidden="true">🧾</span><strong>Ich verdiene zum ersten Mal Geld</strong><span class="path__t">Mein erster Lohn · 6 Schritte</span></a><a class="path" href="pfade/volljaehrig.html"><span class="path__ic" aria-hidden="true">🔑</span><strong>Ich werde oder bin gerade 18</strong><span class="path__t">18 – und jetzt? · 6 Schritte</span></a><a class="path" href="pfade/erste-wohnung.html"><span class="path__ic" aria-hidden="true">🏠</span><strong>Ich will von zu Hause ausziehen</strong><span class="path__t">Erste eigene Wohnung · 7 Schritte</span></a><a class="path" href="pfade/versicherungs-cockpit.html"><span class="path__ic" aria-hidden="true">🛡️</span><strong>Ich habe keinen Überblick über meine Versicherungen</strong><span class="path__t">Versicherungs-Cockpit · 8 Schritte</span></a><a class="path" href="pfade/investieren.html"><span class="path__ic" aria-hidden="true">📈</span><strong>Ich will mein Geld anlegen</strong><span class="path__t">Anfangen zu investieren · 7 Schritte</span></a></div>
+    </div>
+  </section>
+
+  <section class="hero" aria-labelledby="netzTitel">
+    <h2 class="hero__title" id="netzTitel">Vier Bereiche, ein Netz</h2>
+    <p class="lead">Lieber selbst stöbern? Hier findest du alles nach Bereich.</p>
     <div class="cross-wrap">
       <div class="cross" id="cross">
         <svg class="net" id="net" viewBox="-35 -35 170 170" aria-hidden="true"></svg>
@@ -71,7 +92,7 @@
         </div>
         <div class="tabs" id="tabs" role="group" aria-label="Bereich wählen"></div>
       </div>
-      <div class="topics" id="topics"></div>
+      <div id="topics"></div>
     </div>
   </section>
 
@@ -80,16 +101,18 @@
     <div class="all__grid" id="allGrid"></div>
   </section>
 </main>
+</div>
 
 <footer class="site-footer">
   <div class="site-footer__in">
-    <span class="fname">Skill4Future</span>
+    <a class="fname" href="index.html">Skill4Future</a>
     <span>Allgemeine Information, keine Anlage-, Steuer- oder Rechtsberatung.</span>
+    <a href="datenschutz.html">Datenschutz: Wir speichern nichts</a>
   </div>
 </footer>
 
-<script src="assets/nodes.js?v=3"></script>
-<script src="assets/menu.js?v=3"></script>
-<script src="assets/index.js?v=3"></script>
+<script src="assets/menu.js?v=5"></script>
+<script src="assets/nodes.js?v=5"></script>
+<script src="assets/index.js?v=5"></script>
 </body>
 </html>

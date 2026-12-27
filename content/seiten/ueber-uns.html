@@ -1,0 +1,156 @@
+---
+titel: Über uns – Skill4Future
+beschreibung: Warum es Skill4Future gibt: Kompetenzen fürs Leben für junge Menschen in der Schweiz.
+css: about
+js: about
+---
+<main class="about">
+
+  <!-- Hero mit Kompass -->
+  <section class="ab-hero">
+    <div class="ab-hero__text">
+      <span class="badge">Über uns</span>
+      <h1>Das Leben ist kein Schulfach.<br><em>Lernen kannst du es trotzdem.</em></h1>
+      <p class="ab-lead">In der Schule lernst du Gleichungen, aber nicht, wie du einen Mietvertrag prüfst, einen Konflikt löst oder eine Lohnabrechnung liest. Skill4Future füllt diese Lücke: praxisnah, verständlich und auf Augenhöhe.</p>
+      <div class="ab-cta">
+        <a class="btn" href="einstieg.html">Einstieg finden</a>
+        <a class="btn btn--ghost" href="#warum">Warum wir das machen</a>
+      </div>
+    </div>
+    <div class="ab-hero__art" aria-hidden="true">
+      <svg viewBox="0 0 200 200" class="compass">
+        <circle cx="100" cy="100" r="92" class="c-bg"></circle>
+        <circle cx="100" cy="100" r="70" class="c-ring" fill="none"></circle>
+        <circle cx="100" cy="100" r="48" class="c-ring" fill="none" stroke-dasharray="2 4"></circle>
+        <g class="needle"><path d="M100 18 L108 100 L100 92 L92 100 Z" class="n-up"></path><path d="M100 182 L108 100 L100 108 L92 100 Z" class="n-down"></path></g>
+        <circle cx="100" cy="100" r="6" class="c-hub"></circle>
+        <g class="dots"><circle cx="100" cy="8" r="5"></circle><circle cx="192" cy="100" r="5"></circle><circle cx="100" cy="192" r="5"></circle><circle cx="8" cy="100" r="5"></circle></g>
+      </svg>
+      <span class="pt pt--n">Geld</span>
+      <span class="pt pt--e">Ich</span>
+      <span class="pt pt--s">Alltag</span>
+      <span class="pt pt--w">Beruf</span>
+    </div>
+  </section>
+
+  <!-- Zahlen -->
+  <section class="ab-stats" aria-label="Skill4Future in Zahlen">
+    <div class="ab-stats__in">
+      <div class="stat"><strong data-count="4">4</strong><span>Bereiche</span></div>
+      <div class="stat"><strong data-count="{{ANZAHL_THEMEN}}">{{ANZAHL_THEMEN}}</strong><span>Themenseiten</span></div>
+      <div class="stat"><strong data-count="{{ANZAHL_PFADE}}">{{ANZAHL_PFADE}}</strong><span>Lernpfade für echte Situationen</span></div>
+      <div class="stat"><strong>0</strong><span>Daten, die wir über dich speichern</span></div>
+    </div>
+  </section>
+
+  <!-- Warum -->
+  <section class="ab-section" id="warum">
+    <div class="ab-section__in ab-split">
+      <div>
+        <p class="kicker">Warum es uns gibt</p>
+        <h2>Die wichtigsten Entscheide triffst du, bevor du sie verstehst.</h2>
+      </div>
+      <div class="ab-prose">
+        <p>Lehrstelle wählen, Krankenkasse abschliessen, von zu Hause ausziehen, den ersten Vertrag unterschreiben: Das passiert meist zwischen 15 und 25, und selten hat dir jemand erklärt, worauf es ankommt.</p>
+        <p>Jede Seite beginnt darum mit einer einfachen Frage: <strong>Was bedeutet das für mein Leben?</strong> Danach kannst du üben, nachrechnen und abhaken, was erledigt ist.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Prinzipien -->
+  <section class="ab-section ab-section--tint">
+    <div class="ab-section__in">
+      <p class="kicker">Unser Kompass</p>
+      <h2>Vier Grundsätze, die jede Seite prägen</h2>
+      <div class="ab-grid">
+        <article class="pr">
+          <span class="pr__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"></path><circle cx="12" cy="12" r="4"></circle></svg></span>
+          <h3>Klar statt kompliziert</h3>
+          <p>Ein Begriff pro Gedanke. Wenn wir ihn nicht in einem Satz erklären können, überarbeiten wir die Seite.</p>
+        </article>
+        <article class="pr">
+          <span class="pr__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"></rect><path d="M8 7h8M8 12h2M12 12h2M16 12h0M8 16h2M12 16h2M16 16h0"></path></svg></span>
+          <h3>Ausprobieren statt glauben</h3>
+          <p>Rechner bei den Geldthemen, Übungen und Kurztests bei den neuen Themen. Du machst selbst etwas, statt nur zu lesen.</p>
+        </article>
+        <article class="pr">
+          <span class="pr__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.2 7.8 8 9 4.8-1.2 8-4.5 8-9V6z"></path><path d="m9 12 2 2 4-4"></path></svg></span>
+          <h3>Unabhängig</h3>
+          <p>Hier wird dir keine Versicherung, kein Fonds und keine Vorsorgelösung empfohlen. Es gibt keine Werbung und kein Tracking.</p>
+        </article>
+        <article class="pr">
+          <span class="pr__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"></path></svg></span>
+          <h3>Ehrlich bei Grenzen</h3>
+          <p>Zahlen ändern sich jedes Jahr, und deine Lage ist einzigartig. Darum stehen Stand und Quellen auf jeder Seite.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lebensreise -->
+  <section class="ab-section">
+    <div class="ab-section__in">
+      <p class="kicker">Für jede Lebensphase</p>
+      <h2>Deine Reise, unsere Stationen</h2>
+      <ol class="journey">
+        <li style="--d:0">
+          <span class="j-age">14–16</span>
+          <h3>Beruf wählen</h3>
+          <p>Stärken kennen, schnuppern, bewerben und im Gespräch überzeugen.</p>
+          <a href="pfade/lehrstelle.html">Lehrstelle finden</a>
+        </li>
+        <li style="--d:1">
+          <span class="j-age">16–18</span>
+          <h3>Erster Lohn</h3>
+          <p>Lohnabrechnung verstehen, Budget machen und Notgroschen aufbauen.</p>
+          <a href="pfade/erster-lohn.html">Mein erster Lohn</a>
+        </li>
+        <li style="--d:2">
+          <span class="j-age">18</span>
+          <h3>Volljährig</h3>
+          <p>Verträge, Steuern, Krankenkasse und Behörden selbst regeln.</p>
+          <a href="pfade/volljaehrig.html">18 – und jetzt?</a>
+        </li>
+        <li style="--d:3">
+          <span class="j-age">18–25</span>
+          <h3>Eigene Wohnung</h3>
+          <p>Miete rechnen, Vertrag prüfen und gut zusammenleben.</p>
+          <a href="pfade/erste-wohnung.html">Erste eigene Wohnung</a>
+        </li>
+        <li style="--d:4">
+          <span class="j-age">Danach</span>
+          <h3>Vermögen aufbauen</h3>
+          <p>Reserve bilden, Risiko verstehen und langfristig anlegen.</p>
+          <a href="pfade/investieren.html">Anfangen zu investieren</a>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- So arbeiten wir -->
+  <section class="ab-section ab-section--tint">
+    <div class="ab-section__in">
+      <p class="kicker">So ist jede Seite aufgebaut</p>
+      <h2>Verstehen, rechnen, prüfen, handeln</h2>
+      <div class="steps">
+        <div class="step"><b>1</b><h3>Auf einen Blick</h3><p>Das Wichtigste in drei Stichpunkten.</p></div>
+        <div class="step"><b>2</b><h3>Beispiel</h3><p>Konkret durchgespielt, bei Geldthemen mit Rechner.</p></div>
+        <div class="step"><b>3</b><h3>Häufige Fehler</h3><p>Was andere falsch machen, musst du nicht wiederholen.</p></div>
+        <div class="step"><b>4</b><h3>Checkliste</h3><p>Hake ab, was erledigt ist, und drucke die Liste aus. Gespeichert wird nichts.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Abschluss -->
+  <section class="ab-end">
+    <div class="ab-end__in">
+      <h2>Der beste Moment zum Anfangen war gestern. Der zweitbeste ist jetzt.</h2>
+      <p>Mach den kurzen Einstiegs-Check oder such dir den Bereich aus, der dich gerade am meisten beschäftigt.</p>
+      <div class="ab-cta ab-cta--center">
+        <a class="btn btn--light" href="einstieg.html">Einstieg finden</a>
+        <a class="btn btn--outline-light" href="index.html#bereiche">Alle Bereiche ansehen</a>
+      </div>
+    </div>
+  </section>
+
+</main>

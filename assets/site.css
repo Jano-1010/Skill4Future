@@ -1,4 +1,6 @@
 /* Skill4Future: gemeinsame Gestaltung (Farben, Schriften, Kopf- und Fusszeile) */
+@font-face{font-family:'League Spartan';src:url('fonts/league-spartan.woff2') format('woff2');font-weight:100 900;font-display:swap;}
+@font-face{font-family:'Source Sans 3';src:url('fonts/source-sans-3.woff2') format('woff2');font-weight:200 900;font-display:swap;}
 :root{
   --s4f-blau:#164782;
   --s4f-blau-100:#EAF0F8;
@@ -83,10 +85,24 @@ html:not([data-theme="dark"]) .theme-sw .i-sun{stroke:var(--s4f-fill);}
 .menu a{text-decoration:none;font-size:15px;}
 .menu .m-login{background:var(--s4f-fill);color:#fff;padding:11px 14px;border-radius:6px;font-weight:600;text-align:center;margin-bottom:6px;}
 .menu .m-login:hover{background:var(--s4f-fill-hover);color:#fff;}
-.menu .m-reg{color:var(--s4f-blau);padding:10px 14px;border-radius:6px;text-align:center;border:1px solid var(--s4f-blau);margin-bottom:8px;}
-.menu .m-reg:hover{background:var(--s4f-blau-100);}
 .menu .m-link{color:var(--s4f-text);padding:10px 14px;border-top:1px solid var(--s4f-linie);}
 .menu .m-link:hover{color:var(--s4f-blau);background:var(--s4f-papier);}
+
+.skip{position:absolute;left:-999px;top:0;z-index:50;background:var(--s4f-fill);color:#fff;padding:10px 16px;}
+.skip:focus{left:8px;top:8px;}
+#inhalt:focus{outline:0;}
+
+/* Knöpfe */
+.btn{display:inline-block;text-decoration:none;font-weight:600;font-size:16px;padding:13px 22px;border-radius:8px;background:var(--s4f-fill);color:#fff;border:1px solid var(--s4f-fill);transition:background .2s,transform .2s;}
+.btn:hover{background:var(--s4f-fill-hover);color:#fff;transform:translateY(-1px);}
+.btn--ghost{background:transparent;color:var(--s4f-blau);border-color:var(--s4f-blau);}
+.btn--ghost:hover{background:var(--s4f-blau-100);color:var(--s4f-blau);}
+.btn--light{background:#fff;color:#164782;border-color:#fff;}
+.btn--light:hover{background:#EAF0F8;color:#164782;}
+.btn--outline-light{background:transparent;color:#fff;border-color:rgba(255,255,255,.6);}
+.btn--outline-light:hover{background:rgba(255,255,255,.12);color:#fff;}
+.btn{cursor:pointer;font-family:var(--font-body);line-height:1.3;}
+.btn:focus-visible{outline:2px solid var(--s4f-akzent);outline-offset:3px;}
 
 /* Fusszeile */
 .site-footer{background:var(--s4f-fuss);color:var(--s4f-fuss-text);}
