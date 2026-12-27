@@ -40,13 +40,6 @@ jobs:
       - name: Bilder herausholen
         if: always()
         run: xcrun xcresulttool export attachments --path "$RUNNER_TEMP/test.xcresult" --output-path "$RUNNER_TEMP/bilder"
-      - name: Bilder ins Protokoll (vorübergehend)
-        if: always()
-        run: |
-          cd "$RUNNER_TEMP/bilder" && ls
-          jq -r '.[].attachments[] | [.exportedFileName, .suggestedHumanReadableName] | @tsv' manifest.json | while IFS=$'\t' read -r f n; do
-            case "$f" in *.png|*.jpg|*.jpeg|*.heic) sips -Z 900 -s format jpeg -s formatOptions 45 "$f" --out k.jpg >/dev/null; echo "BILD $n $(base64 -i k.jpg | tr -d '\n')";; esac
-          done
       - uses: actions/upload-artifact@v4
         if: always()
         with:
