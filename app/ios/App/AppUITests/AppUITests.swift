@@ -8,6 +8,9 @@ final class AppUITests: XCTestCase {
         continueAfterFailure = false
         app.launchArguments = ["-AppleLanguages", "(de-CH)", "-AppleLocale", "de_CH"]
         app.launch()
+        // Testrechner sind manchmal sehr langsam, darum hat der Start mehr Zeit als alles andere
+        XCTAssertTrue(leiste("Start").waitForExistence(timeout: 90),
+                      "App startet nicht: \(app.debugDescription.suffix(2000))")
     }
 
     private func bild(_ name: String) {
