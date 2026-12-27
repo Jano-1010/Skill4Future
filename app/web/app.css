@@ -12,5 +12,6 @@ a,button,img{-webkit-touch-callout:none;}
 .app-teilen{all:unset;box-sizing:border-box;width:44px;height:44px;display:flex;align-items:center;justify-content:center;color:var(--s4f-blau);cursor:pointer;}
 .app-teilen svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
 .app-teilen:focus-visible,.app-leiste a:focus-visible{outline:2px solid var(--s4f-akzent);outline-offset:-3px;}
-@media (max-width:380px){.site-header .brand span{font-size:17px;}.site-header .head-r{gap:6px;}}
+@media (max-width:430px){.site-header .brand{gap:8px;}.site-header .brand img{width:36px;height:36px;}.site-header .brand span{font-size:17px;}.site-header .head-r{gap:6px;}}
+@media (max-width:350px){.site-header .brand span{display:none;}}
 @media print{.app-leiste,.app-teilen{display:none!important;}body{padding-bottom:0;}.site-header{padding-top:0;}}
