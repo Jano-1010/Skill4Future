@@ -3,6 +3,10 @@
 .txt .badge{display:inline-block;background:var(--s4f-akzent-hell);color:var(--s4f-akzent-dunkel);font-size:13px;letter-spacing:.14em;text-transform:uppercase;padding:4px 12px;border-radius:99px;}
 .txt h1{font-family:var(--font-heading);font-weight:600;font-size:clamp(32px,5vw,48px);line-height:1.05;color:var(--s4f-blau);margin:18px 0 16px;}
 .txt h2{font-family:var(--font-heading);font-weight:600;font-size:26px;color:var(--s4f-blau);margin:36px 0 10px;}
+.txt h2[id]{font-size:32px;line-height:1.15;margin-top:56px;padding-top:28px;border-top:1px solid var(--s4f-linie);scroll-margin-top:90px;}
+.txt h3{font-family:var(--font-heading);font-weight:600;font-size:21px;line-height:1.25;color:var(--s4f-blau);margin:28px 0 6px;}
+.txt__nav{list-style:none;margin:24px 0 0;padding:16px 20px;border-radius:12px;background:var(--s4f-blau-100);}
+.txt__nav li:last-child{margin-bottom:0;}
 .txt p{margin:0 0 1em;}
 .txt__lead{font-size:20px;}
 .txt li{margin-bottom:.6em;}
