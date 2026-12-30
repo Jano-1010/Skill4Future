@@ -57,6 +57,11 @@ Viele Apps sind darauf ausgelegt, dass du länger bleibst, als du wolltest. Digi
 - Du bist über zwei Stunden pro Tag online
 - Andere nutzen das Handy weniger
 = Entscheidend sind die Folgen für dein Leben, nicht eine einzelne Zahl.
+? Du sparst 45 Minuten Handyzeit pro Tag. Wie viel ist das in einer Woche?
++ Gut 5 Stunden
+- Rund 2 Stunden
+- Rund 10 Stunden
+= 45 Minuten mal 7 ergibt 5 Stunden und 15 Minuten.
 
 ## Checkliste
 - [ ] Ich kenne meine durchschnittliche Bildschirmzeit.

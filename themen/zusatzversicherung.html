@@ -11,9 +11,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon-192.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/site.css?v=5">
-<link rel="stylesheet" href="../assets/page.css?v=5">
-<script src="../assets/theme.js?v=5"></script>
+<link rel="stylesheet" href="../assets/site.css?v=6">
+<link rel="stylesheet" href="../assets/page.css?v=6">
+<script src="../assets/theme.js?v=6"></script>
 </head>
 <body data-id="zusatzversicherung">
 
@@ -24,18 +24,11 @@
       <img src="../assets/logo-round.png" alt="" width="44" height="44">
       <span>Skill4Future</span>
     </a>
-    <div class="menu-wrap">
-      <button class="burger" id="menuBtn" type="button" aria-label="Menü" aria-expanded="false" aria-controls="menuPanel"><i></i><i></i><i></i></button>
-      <div class="menu" id="menuPanel" hidden>
-        <a class="m-login" href="../einstieg.html">Einstieg finden</a>
-        <a class="m-link" href="../index.html#lernpfade">Lernpfade</a>
-        <a class="m-link" href="../index.html#bereiche">Bereiche</a>
-        <a class="m-link" href="../index.html#alle">Alle Themen</a>
-        <a class="m-link" href="../downloads.html">Gratis-Vorlagen</a>
-        <a class="m-link" href="../ueber-uns.html">Über uns</a>
-        <a class="m-link" href="../datenschutz.html">Datenschutz</a>
-      </div>
-    </div>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="../index.html#alle" aria-current="true">Lernen</a>
+      <a href="../test.html">Testen</a>
+      <a href="../downloads.html">Vorlagen</a>
+    </nav>
   </div>
 </header>
 
@@ -45,13 +38,12 @@
   <div class="topic-hero">
     <div class="topic-hero__in">
       <nav class="crumbs" aria-label="Pfad">
-        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../index.html#versicherung">Versicherung</a><span aria-hidden="true">/</span><span class="current">Zusatzvers.</span>
+        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../lernen/versicherungen.html">Versicherungen</a><span aria-hidden="true">/</span><span class="current">Zusatzvers.</span>
       </nav>
-      <a class="badge" href="../index.html#versicherung">Versicherung</a>
       <h1>Zusatzversicherung</h1>
       <div class="lead"><p>Zusatzversicherungen sind freiwillig und decken, was die Grundversicherung nicht oder nur teilweise übernimmt: zum Beispiel Zahnbehandlungen, Brillen, Alternativmedizin oder ein Spitalaufenthalt in der Halbprivat- oder Privatabteilung. Du musst keine abschliessen.</p>
 </div>
-      <p class="meta">Lesezeit ca. 3 Min. · Stand Oktober 2026</p>
+      <p class="meta">Lesezeit ca. 4 Min. · Stand Oktober 2026</p>
     </div>
   </div>
 
@@ -76,6 +68,11 @@
 <section class="sec" id="haeufige-fehler"><h2>Häufige Fehler</h2>
 <ul><li><strong>Gesundheitsfragen nicht korrekt beantworten:</strong> Das gefährdet den Versicherungsschutz.</li><li><strong>Zusatz kündigen, bevor die neue Police steht:</strong> Danach gibt es unter Umständen keine zweite Chance.</li><li><strong>Wartefristen übersehen:</strong> Bei vielen Zahnversicherungen zahlt der Versicherer erst nach einiger Zeit.</li><li><strong>Zu viele Bausteine:</strong> Prüfe jeden Baustein einzeln auf seinen Nutzen.</li><li><strong>Prämienanstieg im Alter ignorieren:</strong> Viele Zusatzprämien steigen mit dem Alter. Schau in den Allgemeinen Versicherungsbedingungen (AVB), wie sich die Prämie entwickelt.</li></ul>
 </section>
+<section class="sec quizsec" id="kurztest"><h2>Kurztest</h2>
+<div class="quiz" role="group"><p class="quiz__q">Muss dich jede Krankenkasse in die Zusatzversicherung aufnehmen?</p><button type="button" class="quiz__a" data-ok="0">Ja, das ist Gesetz</button><button type="button" class="quiz__a" data-ok="1">Nein, sie darf Fragen zur Gesundheit stellen und ablehnen</button><button type="button" class="quiz__a" data-ok="0">Ja, aber nur unter 30</button><p class="quiz__why" aria-live="polite" hidden>Aufnehmen muss sie dich nur in der Grundversicherung.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Du willst die Zusatzversicherung wechseln. Wann kündigst du die alte?</p><button type="button" class="quiz__a" data-ok="0">Zuerst, dann suchst du eine neue</button><button type="button" class="quiz__a" data-ok="0">Am besten sofort per Telefon</button><button type="button" class="quiz__a" data-ok="1">Erst wenn die neue sicher zugesagt ist</button><p class="quiz__why" aria-live="polite" hidden>Sonst stehst du vielleicht ohne Schutz da.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Eine Zahnversicherung kostet CHF 30 pro Monat. Du brauchst nur eine Kontrolle für CHF 200. Lohnt sie sich in diesem Jahr?</p><button type="button" class="quiz__a" data-ok="1">Nein, die Prämie kostet CHF 360</button><button type="button" class="quiz__a" data-ok="0">Ja, du sparst CHF 170</button><button type="button" class="quiz__a" data-ok="0">Ja, weil Zahnärzte teuer sind</button><p class="quiz__why" aria-live="polite" hidden>30 mal 12 sind CHF 360, mehr als die ganze Kontrolle.</p></div>
+</section>
 <section class="sec checks" id="checkliste"><h2>Checkliste</h2>
 <p class="progress" aria-live="polite"></p>
 <ul class="checklist"><li><label><input type="checkbox" autocomplete="off"><span>Ich weiss, welche Zusatzversicherungen ich habe und was sie kosten.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich habe Leistungsgrenzen, Wartefristen und Selbstbehalte in der Police geprüft.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich habe die Prämie mit meinem realistischen Nutzen verglichen.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich kenne die Kündigungsfrist meiner Zusatzversicherung.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich kündige nur, wenn die neue Police schriftlich zugesagt ist.</span></label></li></ul>
@@ -85,12 +82,12 @@
 <ul><li><a class="ext" href="https://www.bag.admin.ch/de/krankenversicherung" target="_blank" rel="noopener noreferrer">Bundesamt für Gesundheit: Krankenversicherung</a></li><li><a class="ext" href="https://www.fedlex.admin.ch/eli/cc/24/719_719_719/de" target="_blank" rel="noopener noreferrer">Versicherungsvertragsgesetz (VVG) auf Fedlex</a></li><li><a class="ext" href="https://www.finma.ch/de/ueberwachung/versicherungen/" target="_blank" rel="noopener noreferrer">Finanzmarktaufsicht FINMA: Versicherungen</a></li></ul>
 </section>
 
-        <section class="related"><h2>Verwandte Themen</h2><div class="rel-grid"><a class="rel" href="kvg-grundversicherung.html"><small>Versicherung</small><span>Krankenkasse</span></a><a class="rel" href="reise.html"><small>Versicherung</small><span>Reise</span></a></div></section>
+        <div class="testbox"><p><strong>Sitzt das Wissen?</strong>Zehn Fragen zum Gebiet «Versicherungen».</p><a class="btn" href="../test.html?bereich=versicherungen">Test machen</a></div>
         <nav class="pn-wrap" aria-label="Weitere Themen in diesem Bereich"><a class="pn prev" href="kvg-grundversicherung.html"><small>Zurück</small>Krankenkasse</a><a class="pn next" href="haftpflicht.html"><small>Weiter</small>Haftpflicht</a></nav>
       </article>
       <aside class="toc" aria-label="Inhalt dieser Seite">
         <p>Auf dieser Seite</p>
-        <ol><li><a href="#auf-einen-blick">Auf einen Blick</a></li><li><a href="#so-funktioniert-s">So funktioniert's</a></li><li><a href="#beispiel-rechnet-sich-die-zahnzusatzversicherung">Beispiel: Rechnet sich die Zahnzusatzversicherung?</a></li><li><a href="#haeufige-fehler">Häufige Fehler</a></li><li><a href="#checkliste">Checkliste</a></li><li><a href="#quellen">Quellen</a></li></ol>
+        <ol><li><a href="#auf-einen-blick">Auf einen Blick</a></li><li><a href="#so-funktioniert-s">So funktioniert's</a></li><li><a href="#beispiel-rechnet-sich-die-zahnzusatzversicherung">Beispiel: Rechnet sich die Zahnzusatzversicherung?</a></li><li><a href="#haeufige-fehler">Häufige Fehler</a></li><li><a href="#kurztest">Kurztest</a></li><li><a href="#checkliste">Checkliste</a></li><li><a href="#quellen">Quellen</a></li></ol>
       </aside>
     </div>
   </div>
@@ -101,13 +98,12 @@
   <div class="site-footer__in">
     <a class="fname" href="../index.html">Skill4Future</a>
     <span>Allgemeine Information, keine Anlage-, Steuer- oder Rechtsberatung.</span>
-    <a href="../datenschutz.html">Datenschutz: Wir speichern nichts</a>
+    <span class="fl"><a href="../ueber-uns.html">Über uns</a> <a href="../datenschutz.html">Datenschutz</a></span>
   </div>
 </footer>
 
-<script src="../assets/menu.js?v=5"></script>
-<script src="../assets/nodes.js?v=5"></script>
-<script src="../assets/page.js?v=5"></script>
-<script src="../assets/rechner.js?v=5"></script>
+<script src="../assets/nodes.js?v=6"></script>
+<script src="../assets/page.js?v=6"></script>
+<script src="../assets/rechner.js?v=6"></script>
 </body>
 </html>

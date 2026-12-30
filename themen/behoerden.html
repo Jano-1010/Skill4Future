@@ -11,9 +11,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon-192.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/site.css?v=5">
-<link rel="stylesheet" href="../assets/page.css?v=5">
-<script src="../assets/theme.js?v=5"></script>
+<link rel="stylesheet" href="../assets/site.css?v=6">
+<link rel="stylesheet" href="../assets/page.css?v=6">
+<script src="../assets/theme.js?v=6"></script>
 </head>
 <body data-id="behoerden">
 
@@ -24,18 +24,11 @@
       <img src="../assets/logo-round.png" alt="" width="44" height="44">
       <span>Skill4Future</span>
     </a>
-    <div class="menu-wrap">
-      <button class="burger" id="menuBtn" type="button" aria-label="Menü" aria-expanded="false" aria-controls="menuPanel"><i></i><i></i><i></i></button>
-      <div class="menu" id="menuPanel" hidden>
-        <a class="m-login" href="../einstieg.html">Einstieg finden</a>
-        <a class="m-link" href="../index.html#lernpfade">Lernpfade</a>
-        <a class="m-link" href="../index.html#bereiche">Bereiche</a>
-        <a class="m-link" href="../index.html#alle">Alle Themen</a>
-        <a class="m-link" href="../downloads.html">Gratis-Vorlagen</a>
-        <a class="m-link" href="../ueber-uns.html">Über uns</a>
-        <a class="m-link" href="../datenschutz.html">Datenschutz</a>
-      </div>
-    </div>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="../index.html#alle" aria-current="true">Lernen</a>
+      <a href="../test.html">Testen</a>
+      <a href="../downloads.html">Vorlagen</a>
+    </nav>
   </div>
 </header>
 
@@ -45,9 +38,8 @@
   <div class="topic-hero">
     <div class="topic-hero__in">
       <nav class="crumbs" aria-label="Pfad">
-        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../index.html#alltag">Alltag</a><span aria-hidden="true">/</span><span class="current">18 &amp; Behörden</span>
+        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../lernen/alltag.html">Alltag</a><span aria-hidden="true">/</span><span class="current">18 &amp; Behörden</span>
       </nav>
-      <a class="badge" href="../index.html#alltag">Soziale und praktische Kompetenzen</a>
       <h1>Volljährig: Rechte, Pflichten und Behörden</h1>
       <div class="lead"><p>Mit 18 darfst du alles selbst unterschreiben und stehst auch selbst dafür gerade. Diese Seite zeigt, was sich ändert, welche Post wichtig ist und wo du Behördliches erledigst.</p>
 </div>
@@ -82,6 +74,7 @@
 <section class="sec quizsec" id="kurztest"><h2>Kurztest</h2>
 <div class="quiz" role="group"><p class="quiz__q">Du holst einen eingeschriebenen Brief nicht ab. Was passiert?</p><button type="button" class="quiz__a" data-ok="0">Der Brief verfällt, die Sache ist erledigt</button><button type="button" class="quiz__a" data-ok="1">Er gilt trotzdem als zugestellt und die Frist läuft</button><button type="button" class="quiz__a" data-ok="0">Die Behörde muss dich anrufen</button><p class="quiz__why" aria-live="polite" hidden>Nach Ablauf der Abholfrist gilt er in der Regel als zugestellt.</p></div>
 <div class="quiz" role="group"><p class="quiz__q">Du bestellst online Schuhe, sie gefallen dir nicht. Gibt es ein gesetzliches Rückgaberecht?</p><button type="button" class="quiz__a" data-ok="0">Ja, immer 14 Tage</button><button type="button" class="quiz__a" data-ok="1">Nein, es kommt auf die Bedingungen des Shops an</button><button type="button" class="quiz__a" data-ok="0">Ja, 30 Tage</button><p class="quiz__why" aria-live="polite" hidden>Anders als in der EU gibt es in der Schweiz kein allgemeines Widerrufsrecht im Onlinehandel.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Du ziehst in eine andere Gemeinde. Wie lange hast du in der Regel Zeit für die Anmeldung?</p><button type="button" class="quiz__a" data-ok="1">14 Tage</button><button type="button" class="quiz__a" data-ok="0">3 Monate</button><button type="button" class="quiz__a" data-ok="0">Bis zur nächsten Steuererklärung</button><p class="quiz__why" aria-live="polite" hidden>Bei der alten Gemeinde meldest du dich ab. Vieles geht online über eUmzug.</p></div>
 </section>
 <section class="sec checks" id="checkliste"><h2>Checkliste</h2>
 <p class="progress" aria-live="polite"></p>
@@ -92,7 +85,7 @@
 <ul><li><a class="ext" href="https://www.ch.ch/de/" target="_blank" rel="noopener noreferrer">ch.ch: Informationen der Schweizer Behörden</a></li><li><a class="ext" href="https://www.ch.ch/de/wohnen/umzug/ab-und-anmelden-bei-der-wohngemeinde/" target="_blank" rel="noopener noreferrer">ch.ch: An- und Abmelden bei der Gemeinde</a></li><li><a class="ext" href="https://www.ahv-iv.ch/" target="_blank" rel="noopener noreferrer">ahv-iv.ch: Beitragspflicht</a></li></ul>
 </section>
 
-        <section class="related"><h2>Verwandte Themen</h2><div class="rel-grid"><a class="rel" href="steuererklaerung.html"><small>Lohn &amp; Budget</small><span>Steuererklärung</span></a><a class="rel" href="kvg-grundversicherung.html"><small>Versicherung</small><span>Krankenkasse</span></a><a class="rel" href="saeule1.html"><small>Vorsorge</small><span>Säule 1 – AHV</span></a><a class="rel" href="erste-wohnung.html"><small>Alltag</small><span>Erste Wohnung</span></a></div></section>
+        <div class="testbox"><p><strong>Sitzt das Wissen?</strong>Zehn Fragen zum Gebiet «Alltag».</p><a class="btn" href="../test.html?bereich=alltag">Test machen</a></div>
         <nav class="pn-wrap" aria-label="Weitere Themen in diesem Bereich"><a class="pn prev" href="erste-wohnung.html"><small>Zurück</small>Erste Wohnung</a><a class="pn next" href="ernaehrung.html"><small>Weiter</small>Ernährung</a></nav>
       </article>
       <aside class="toc" aria-label="Inhalt dieser Seite">
@@ -108,13 +101,12 @@
   <div class="site-footer__in">
     <a class="fname" href="../index.html">Skill4Future</a>
     <span>Allgemeine Information, keine Anlage-, Steuer- oder Rechtsberatung.</span>
-    <a href="../datenschutz.html">Datenschutz: Wir speichern nichts</a>
+    <span class="fl"><a href="../ueber-uns.html">Über uns</a> <a href="../datenschutz.html">Datenschutz</a></span>
   </div>
 </footer>
 
-<script src="../assets/menu.js?v=5"></script>
-<script src="../assets/nodes.js?v=5"></script>
-<script src="../assets/page.js?v=5"></script>
-<script src="../assets/rechner.js?v=5"></script>
+<script src="../assets/nodes.js?v=6"></script>
+<script src="../assets/page.js?v=6"></script>
+<script src="../assets/rechner.js?v=6"></script>
 </body>
 </html>

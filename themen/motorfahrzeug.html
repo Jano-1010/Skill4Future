@@ -11,9 +11,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon-192.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/site.css?v=5">
-<link rel="stylesheet" href="../assets/page.css?v=5">
-<script src="../assets/theme.js?v=5"></script>
+<link rel="stylesheet" href="../assets/site.css?v=6">
+<link rel="stylesheet" href="../assets/page.css?v=6">
+<script src="../assets/theme.js?v=6"></script>
 </head>
 <body data-id="motorfahrzeug">
 
@@ -24,18 +24,11 @@
       <img src="../assets/logo-round.png" alt="" width="44" height="44">
       <span>Skill4Future</span>
     </a>
-    <div class="menu-wrap">
-      <button class="burger" id="menuBtn" type="button" aria-label="Menü" aria-expanded="false" aria-controls="menuPanel"><i></i><i></i><i></i></button>
-      <div class="menu" id="menuPanel" hidden>
-        <a class="m-login" href="../einstieg.html">Einstieg finden</a>
-        <a class="m-link" href="../index.html#lernpfade">Lernpfade</a>
-        <a class="m-link" href="../index.html#bereiche">Bereiche</a>
-        <a class="m-link" href="../index.html#alle">Alle Themen</a>
-        <a class="m-link" href="../downloads.html">Gratis-Vorlagen</a>
-        <a class="m-link" href="../ueber-uns.html">Über uns</a>
-        <a class="m-link" href="../datenschutz.html">Datenschutz</a>
-      </div>
-    </div>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="../index.html#alle" aria-current="true">Lernen</a>
+      <a href="../test.html">Testen</a>
+      <a href="../downloads.html">Vorlagen</a>
+    </nav>
   </div>
 </header>
 
@@ -45,9 +38,8 @@
   <div class="topic-hero">
     <div class="topic-hero__in">
       <nav class="crumbs" aria-label="Pfad">
-        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../index.html#versicherung">Versicherung</a><span aria-hidden="true">/</span><span class="current">Motorfahrzeug</span>
+        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../lernen/versicherungen.html">Versicherungen</a><span aria-hidden="true">/</span><span class="current">Motorfahrzeug</span>
       </nav>
-      <a class="badge" href="../index.html#versicherung">Versicherung</a>
       <h1>Motorfahrzeugversicherung</h1>
       <div class="lead"><p>Wer ein Auto, ein Motorrad oder einen Roller im Strassenverkehr verwendet, braucht eine Haftpflichtversicherung. Sie ist gesetzlich vorgeschrieben. Die Kaskoversicherung dagegen ist freiwillig und schützt dein eigenes Fahrzeug.</p>
 </div>
@@ -77,6 +69,11 @@
 <section class="sec" id="haeufige-fehler"><h2>Häufige Fehler</h2>
 <ul><li><strong>Nur die Prämie vergleichen:</strong> Achte auch auf Selbstbehalt, Kasko-Art und Zusatzleistungen wie Pannenhilfe.</li><li><strong>Vollkasko für sehr alte Fahrzeuge:</strong> Die Prämie kann den Fahrzeugwert in wenigen Jahren übersteigen.</li><li><strong>Fahrleistung falsch angeben:</strong> Das kann im Schadenfall zu Kürzungen führen.</li><li><strong>Bonus nicht gesichert:</strong> Frag nach einem Bonusschutz, damit ein Schaden nicht sofort zu einer deutlich höheren Prämie führt.</li><li><strong>Wechsel melden vergessen:</strong> Neues Fahrzeug, Umzug und Mitfahrende junge Fahrer sind Änderungen, die der Versicherer wissen muss.</li></ul>
 </section>
+<section class="sec quizsec" id="kurztest"><h2>Kurztest</h2>
+<div class="quiz" role="group"><p class="quiz__q">Welche Autoversicherung ist gesetzlich vorgeschrieben?</p><button type="button" class="quiz__a" data-ok="1">Die Haftpflicht</button><button type="button" class="quiz__a" data-ok="0">Die Teilkasko</button><button type="button" class="quiz__a" data-ok="0">Die Vollkasko</button><p class="quiz__why" aria-live="polite" hidden>Ohne Haftpflicht bekommst du keine Kontrollschilder.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Du fährst selbst verschuldet in einen Pfosten. Wer zahlt den Schaden an deinem Auto?</p><button type="button" class="quiz__a" data-ok="0">Die Haftpflicht</button><button type="button" class="quiz__a" data-ok="0">Die Teilkasko</button><button type="button" class="quiz__a" data-ok="1">Die Vollkasko, abzüglich Selbstbehalt</button><p class="quiz__why" aria-live="polite" hidden>Haftpflicht deckt Schäden bei anderen, Teilkasko zum Beispiel Diebstahl oder Hagel.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Ein altes Auto ist noch CHF 1'500 wert. Was gilt für die Vollkasko?</p><button type="button" class="quiz__a" data-ok="0">Sie ist jetzt besonders wichtig</button><button type="button" class="quiz__a" data-ok="1">Sie lohnt sich oft nicht mehr</button><button type="button" class="quiz__a" data-ok="0">Sie wird automatisch gratis</button><p class="quiz__why" aria-live="polite" hidden>Die Prämie kann den Wert des Autos in wenigen Jahren übersteigen.</p></div>
+</section>
 <section class="sec checks" id="checkliste"><h2>Checkliste</h2>
 <p class="progress" aria-live="polite"></p>
 <ul class="checklist"><li><label><input type="checkbox" autocomplete="off"><span>Mein Fahrzeug hat eine gültige Haftpflichtversicherung.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich weiss, ob mein Fahrzeug Teilkasko oder Vollkasko braucht.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Mein Selbstbehalt passt zu meiner Reserve.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Die angegebene Fahrleistung stimmt.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich kenne meinen Bonusstand und weiss, wie ich ihn schütze.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Bei E-Bike, Roller und E-Trottinett habe ich die Versicherungspflicht geprüft.</span></label></li></ul>
@@ -86,12 +83,12 @@
 <ul><li><a class="ext" href="https://www.fedlex.admin.ch/eli/cc/1958/1676_1682_1672/de" target="_blank" rel="noopener noreferrer">Strassenverkehrsgesetz (SVG) auf Fedlex</a></li><li><a class="ext" href="https://www.astra.admin.ch/" target="_blank" rel="noopener noreferrer">Bundesamt für Strassen ASTRA</a></li><li><a class="ext" href="https://www.tcs.ch/" target="_blank" rel="noopener noreferrer">Touring Club Schweiz TCS</a></li></ul>
 </section>
 
-        <section class="related"><h2>Verwandte Themen</h2><div class="rel-grid"><a class="rel" href="haftpflicht.html"><small>Versicherung</small><span>Haftpflicht</span></a><a class="rel" href="rechtsschutz.html"><small>Versicherung</small><span>Rechtsschutz</span></a></div></section>
+        <div class="testbox"><p><strong>Sitzt das Wissen?</strong>Zehn Fragen zum Gebiet «Versicherungen».</p><a class="btn" href="../test.html?bereich=versicherungen">Test machen</a></div>
         <nav class="pn-wrap" aria-label="Weitere Themen in diesem Bereich"><a class="pn prev" href="reise.html"><small>Zurück</small>Reise</a><span></span></nav>
       </article>
       <aside class="toc" aria-label="Inhalt dieser Seite">
         <p>Auf dieser Seite</p>
-        <ol><li><a href="#auf-einen-blick">Auf einen Blick</a></li><li><a href="#so-funktioniert-s">So funktioniert's</a></li><li><a href="#beispiel-haftpflicht-und-kasko-im-vergleich">Beispiel: Haftpflicht und Kasko im Vergleich</a></li><li><a href="#haeufige-fehler">Häufige Fehler</a></li><li><a href="#checkliste">Checkliste</a></li><li><a href="#quellen">Quellen</a></li></ol>
+        <ol><li><a href="#auf-einen-blick">Auf einen Blick</a></li><li><a href="#so-funktioniert-s">So funktioniert's</a></li><li><a href="#beispiel-haftpflicht-und-kasko-im-vergleich">Beispiel: Haftpflicht und Kasko im Vergleich</a></li><li><a href="#haeufige-fehler">Häufige Fehler</a></li><li><a href="#kurztest">Kurztest</a></li><li><a href="#checkliste">Checkliste</a></li><li><a href="#quellen">Quellen</a></li></ol>
       </aside>
     </div>
   </div>
@@ -102,13 +99,12 @@
   <div class="site-footer__in">
     <a class="fname" href="../index.html">Skill4Future</a>
     <span>Allgemeine Information, keine Anlage-, Steuer- oder Rechtsberatung.</span>
-    <a href="../datenschutz.html">Datenschutz: Wir speichern nichts</a>
+    <span class="fl"><a href="../ueber-uns.html">Über uns</a> <a href="../datenschutz.html">Datenschutz</a></span>
   </div>
 </footer>
 
-<script src="../assets/menu.js?v=5"></script>
-<script src="../assets/nodes.js?v=5"></script>
-<script src="../assets/page.js?v=5"></script>
-<script src="../assets/rechner.js?v=5"></script>
+<script src="../assets/nodes.js?v=6"></script>
+<script src="../assets/page.js?v=6"></script>
+<script src="../assets/rechner.js?v=6"></script>
 </body>
 </html>

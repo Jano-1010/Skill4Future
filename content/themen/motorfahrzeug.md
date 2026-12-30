@@ -44,6 +44,23 @@ Der Schaden am eigenen Fahrzeug ist ohne Vollkasko dein Problem. Ob sich die Meh
 - **Bonus nicht gesichert:** Frag nach einem Bonusschutz, damit ein Schaden nicht sofort zu einer deutlich höheren Prämie führt.
 - **Wechsel melden vergessen:** Neues Fahrzeug, Umzug und Mitfahrende junge Fahrer sind Änderungen, die der Versicherer wissen muss.
 
+## Kurztest
+? Welche Autoversicherung ist gesetzlich vorgeschrieben?
++ Die Haftpflicht
+- Die Teilkasko
+- Die Vollkasko
+= Ohne Haftpflicht bekommst du keine Kontrollschilder.
+? Du fährst selbst verschuldet in einen Pfosten. Wer zahlt den Schaden an deinem Auto?
+- Die Haftpflicht
+- Die Teilkasko
++ Die Vollkasko, abzüglich Selbstbehalt
+= Haftpflicht deckt Schäden bei anderen, Teilkasko zum Beispiel Diebstahl oder Hagel.
+? Ein altes Auto ist noch CHF 1'500 wert. Was gilt für die Vollkasko?
+- Sie ist jetzt besonders wichtig
++ Sie lohnt sich oft nicht mehr
+- Sie wird automatisch gratis
+= Die Prämie kann den Wert des Autos in wenigen Jahren übersteigen.
+
 ## Checkliste
 - [ ] Mein Fahrzeug hat eine gültige Haftpflichtversicherung.
 - [ ] Ich weiss, ob mein Fahrzeug Teilkasko oder Vollkasko braucht.

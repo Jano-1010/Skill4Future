@@ -57,6 +57,23 @@ Die Rente ergibt sich aus 280'000 × 5,8 % = CHF 16'240. Das sind nur gut CHF 1'
 - **Den Ausweis nicht aufbewahren:** Du brauchst ihn für die Planung von Einkauf und Wohneigentum.
 - **Fragen nicht stellen:** Deine Pensionskasse oder der Arbeitgeber erklärt dir Begriffe, die du nicht verstehst.
 
+## Kurztest
+? Von wem erhältst du den Vorsorgeausweis?
+- Vom Steueramt
++ Von deiner Pensionskasse
+- Von der Krankenkasse
+= Er kommt mindestens einmal pro Jahr.
+? Dein Guthaben beträgt CHF 300'000, der Umwandlungssatz 6 %. Wie hoch ist die Rente pro Jahr?
+- CHF 6'000
+- CHF 50'000
++ CHF 18'000
+= 300'000 mal 6 % ergibt CHF 18'000 pro Jahr, also CHF 1'500 pro Monat.
+? Was zeigt die Einkaufssumme?
++ Wie viel du freiwillig einzahlen kannst
+- Wie viel du für Einkäufe abheben darfst
+- Wie viel die Kasse gekostet hat
+= Damit schliesst du Lücken in der Pensionskasse.
+
 ## Checkliste
 - [ ] Ich habe meinen aktuellen Vorsorgeausweis gefunden.
 - [ ] Ich kenne mein Altersguthaben und die prognostizierte Rente.

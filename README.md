@@ -7,16 +7,20 @@ Website: https://jano-1010.github.io/Skill4Future/
 
 ## Grundsätze
 
-- **Reine Lernbasis:** kein Login, kein Shop, keine Preise. Verkauf und Angebote laufen getrennt, ausserhalb dieses Repositorys.
+- **Reine Lernbasis:** kein Login, kein Shop, keine Preise. Alle Inhalte sind gratis.
 - **Keine Datenspeicherung:** keine Cookies, kein `localStorage`, kein Tracking, keine fremden Server (auch Schriften liegen lokal). Die Content-Security-Policy in `content/_rahmen.html` blockiert Verbindungen nach aussen und Formulare. Wer später etwas Externes einbindet, muss sie bewusst lockern und `datenschutz.html` anpassen.
 - **Nur Bildung:** keine Anlage-, Steuer- oder Rechtsberatung.
 
 ## Aufbau der Plattform
 
-1. **Einstieg:** Check mit 12 Aussagen und Punktzahl (`einstieg.html`) oder direkte Wahl der Situation
-2. **Lernpfade:** 7 Situationen, zum Beispiel «Mein erster Lohn» oder «Versicherungs-Cockpit». Der Pfad steht nur in der Adresse (`?pfad=...`).
-3. **Vier Bereiche:** Geld (mit 5 Untergruppen), Ich, Alltag, Beruf
-4. **47 Themenseiten:** Auf einen Blick, So funktioniert's, Beispiel, Häufige Fehler, Checkliste, Quellen. Die 19 Themen vom Dezember 2026 haben zusätzlich Übung und Kurztest.
+Die Navigation hat drei Punkte: **Lernen, Testen, Vorlagen**.
+
+1. **Lernen:** Startseite mit 7 Lernbereichen, zuerst die vier Geldthemen. Jeder Bereich hat eine Seite unter `lernen/` mit der Liste seiner Themen.
+2. **47 Themenseiten:** Auf einen Blick, So funktioniert's, Beispiel, Häufige Fehler, Kurztest mit drei Fragen, Checkliste, Quellen
+3. **Testen** (`test.html`): zehn zufällige Fragen aus einem Lernbereich oder gemischt, mit Erklärung zu jeder Antwort. Die Fragen stammen aus den Kurztests der Themen. `test.html?bereich=vorsorge` startet direkt.
+4. **Vorlagen:** Gratis-PDFs zum Ausdrucken
+
+Zusätzlich gibt es den Einstiegs-Check (`einstieg.html`, verlinkt beim Test) und 7 Lernpfade (`pfade/`, verlinkt unter «Über uns»).
 
 ### Aufbau des Repositorys
 
@@ -24,14 +28,14 @@ Website: https://jano-1010.github.io/Skill4Future/
 | --- | --- |
 | `content/themen/*.md` | **Die Inhalte**, ein Markdown-Dokument pro Thema |
 | `content/lernpfade.json` | Lernpfade und Aussagen des Einstiegs-Checks |
-| `content/bereiche.json` | Hauptbereiche und Untergruppen |
-| `content/seiten/*.html` | Startseite, Einstieg, Gratis-Vorlagen, Über uns, Datenschutz (nur der Inhalt) |
+| `content/bereiche.json` | Lernbereiche der Startseite (`lernbereiche`) und Zuordnung der Themen (`bereiche`) |
+| `content/seiten/*.html` | Startseite, Test, Einstieg, Vorlagen, Über uns, Datenschutz (nur der Inhalt) |
 | `content/downloads/*.html` | Quellen der Gratis-PDFs. Nach einer Änderung im Browser öffnen und als PDF nach `downloads/` drucken (A4, ohne Ränder, mit Hintergrundgrafiken) |
-| `downloads/*.pdf` | Gratis-Vorlagen. **Bezahlte Unterlagen nie hier ablegen**, das Repository ist öffentlich |
+| `downloads/*.pdf` | Gratis-Vorlagen. Das Repository ist öffentlich |
 | `content/_rahmen.html` | Gemeinsamer Rahmen aller Seiten: Kopf, Menü, Fusszeile, Sicherheitsregeln |
-| `content/_thema.html`, `content/_pfad.html` | Vorlagen für Themen- und Lernpfadseiten |
-| `build.ps1` | Erzeugt alle Seiten und `assets/nodes.js` aus `content/` |
-| `*.html`, `themen/`, `pfade/`, `assets/nodes.js` | **Erzeugt, nicht von Hand bearbeiten** |
+| `content/_thema.html`, `content/_bereich.html`, `content/_pfad.html` | Vorlagen für Themen-, Bereichs- und Lernpfadseiten |
+| `build.ps1` | Erzeugt alle Seiten sowie `assets/nodes.js` und `assets/fragen.js` aus `content/` |
+| `*.html`, `lernen/`, `themen/`, `pfade/`, `assets/nodes.js`, `assets/fragen.js` | **Erzeugt, nicht von Hand bearbeiten** |
 | `assets/*.css`, `assets/*.js` | Gestaltung und Funktionen (`rechner.js`: Rechner pro Thema-ID) |
 | `assets/fonts/` | Schriften, lokal eingebunden (SIL Open Font License) |
 
@@ -49,7 +53,7 @@ id: saeule3a
 bereich: vorsorge          # budget, versicherung, vorsorge, investition, allokation,
                            # persoenlichkeit, alltag oder beruf
 titel: Säule 3a – gebundene Vorsorge
-kurztitel: Säule 3a        # Beschriftung im Netz
+kurztitel: Säule 3a        # Kurze Beschriftung
 icon: 🔒
 reihenfolge: 3             # Position im Bereich
 verwandt: etf, saeule2     # IDs verwandter Themen
@@ -76,7 +80,7 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 
 Überschriften, die mit "Auf einen Blick", "Beispiel", "Übung", "Kurztest", "Checkliste" oder "Quellen" beginnen, erhalten ihre besondere Darstellung. Tabellen werden mit `| a | b |` geschrieben, Checklisten mit `- [ ] Punkt`.
 
-Ein Kurztest sieht so aus (`+` richtig, `-` falsch, `=` Begründung):
+Jedes Thema braucht einen Kurztest mit genau drei Fragen, sonst bricht der Build ab. So sieht eine Frage aus (`+` richtig, `-` falsch, `=` Begründung):
 
 ```
 ## Kurztest

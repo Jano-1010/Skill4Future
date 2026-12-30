@@ -169,3 +169,5 @@ td{font-variant-numeric:tabular-nums;}
 }
 .sec .vorlage{margin:16px 0 0;font-weight:600;}
 @media print{.vorlage{display:none;}}
+
+.content{overflow-wrap:break-word;hyphens:auto;}

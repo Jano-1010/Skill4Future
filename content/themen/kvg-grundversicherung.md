@@ -46,6 +46,23 @@ Im ungünstigsten Jahr zahlst du also höchstens CHF 1'000 (Franchise 300) oder 
 - **Doppelte Unfalldeckung:** Wer mindestens acht Stunden pro Woche angestellt ist, ist über den Arbeitgeber gegen Unfall versichert und kann die Unfalldeckung bei der Kasse abwählen, siehe [Unfallversicherung](thema:unfall-uvg).
 - **Prämienverbilligung nicht beantragt:** Viele Berechtigte verzichten unnötig darauf.
 
+## Kurztest
+? Welche Krankenkasse bietet in der Grundversicherung die besten Leistungen?
+- Die teuerste
+- Die grösste
++ Alle gleich, die Leistungen sind gesetzlich festgelegt
+= Unterschiedlich sind Prämie, Franchise und Modell. Darum lohnt sich der Vergleich.
+? Bis wann muss die Kündigung bei der Kasse sein, wenn du auf den 1. Januar wechseln willst?
+- 31. Dezember
++ 30. November
+- 31. Oktober
+= Der Brief muss bis dann angekommen sein. Der Poststempel zählt nicht.
+? Du wählst die Franchise von CHF 2'500. Was brauchst du unbedingt?
++ Eine Reserve für ein schlechtes Jahr
+- Eine Zusatzversicherung
+- Die Erlaubnis deiner Ärztin
+= Im ungünstigsten Fall zahlst du CHF 3'200 selbst, dazu allenfalls Spitalbeiträge.
+
 ## Checkliste
 - [ ] Ich kenne meine aktuelle Franchise, mein Modell und meine Prämie.
 - [ ] Ich habe die neuen Prämien (Mitteilung bis Ende Oktober) im Prämienrechner verglichen.

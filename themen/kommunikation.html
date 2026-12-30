@@ -11,9 +11,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon-192.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/site.css?v=5">
-<link rel="stylesheet" href="../assets/page.css?v=5">
-<script src="../assets/theme.js?v=5"></script>
+<link rel="stylesheet" href="../assets/site.css?v=6">
+<link rel="stylesheet" href="../assets/page.css?v=6">
+<script src="../assets/theme.js?v=6"></script>
 </head>
 <body data-id="kommunikation">
 
@@ -24,18 +24,11 @@
       <img src="../assets/logo-round.png" alt="" width="44" height="44">
       <span>Skill4Future</span>
     </a>
-    <div class="menu-wrap">
-      <button class="burger" id="menuBtn" type="button" aria-label="Menü" aria-expanded="false" aria-controls="menuPanel"><i></i><i></i><i></i></button>
-      <div class="menu" id="menuPanel" hidden>
-        <a class="m-login" href="../einstieg.html">Einstieg finden</a>
-        <a class="m-link" href="../index.html#lernpfade">Lernpfade</a>
-        <a class="m-link" href="../index.html#bereiche">Bereiche</a>
-        <a class="m-link" href="../index.html#alle">Alle Themen</a>
-        <a class="m-link" href="../downloads.html">Gratis-Vorlagen</a>
-        <a class="m-link" href="../ueber-uns.html">Über uns</a>
-        <a class="m-link" href="../datenschutz.html">Datenschutz</a>
-      </div>
-    </div>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="../index.html#alle" aria-current="true">Lernen</a>
+      <a href="../test.html">Testen</a>
+      <a href="../downloads.html">Vorlagen</a>
+    </nav>
   </div>
 </header>
 
@@ -45,9 +38,8 @@
   <div class="topic-hero">
     <div class="topic-hero__in">
       <nav class="crumbs" aria-label="Pfad">
-        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../index.html#alltag">Alltag</a><span aria-hidden="true">/</span><span class="current">Kommunikation</span>
+        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../lernen/alltag.html">Alltag</a><span aria-hidden="true">/</span><span class="current">Kommunikation</span>
       </nav>
-      <a class="badge" href="../index.html#alltag">Soziale und praktische Kompetenzen</a>
       <h1>Kommunikation: verstehen und verstanden werden</h1>
       <div class="lead"><p>Die meisten Missverständnisse entstehen nicht aus bösem Willen, sondern weil gesagt und verstanden zwei verschiedene Dinge sind. Mit wenigen Gewohnheiten wirst du klarer und hörst besser zu.</p>
 </div>
@@ -81,6 +73,7 @@
 <section class="sec quizsec" id="kurztest"><h2>Kurztest</h2>
 <div class="quiz" role="group"><p class="quiz__q">Welcher Satz ist eine Ich-Botschaft?</p><button type="button" class="quiz__a" data-ok="0">Ich finde, du bist faul</button><button type="button" class="quiz__a" data-ok="1">Ich bin gestresst, wenn der Abfall drei Tage stehen bleibt</button><button type="button" class="quiz__a" data-ok="0">Ich weiss genau, dass du das extra machst</button><p class="quiz__why" aria-live="polite" hidden>Eine Ich-Botschaft beschreibt deine Wahrnehmung und Wirkung. «Ich finde, du bist …» bleibt ein Urteil.</p></div>
 <div class="quiz" role="group"><p class="quiz__q">Eine Nachricht im Chat klingt für dich beleidigend. Was tust du zuerst?</p><button type="button" class="quiz__a" data-ok="0">In gleicher Tonlage antworten</button><button type="button" class="quiz__a" data-ok="0">Die Person blockieren</button><button type="button" class="quiz__a" data-ok="1">Nachfragen, wie es gemeint war, am besten mündlich</button><p class="quiz__why" aria-live="polite" hidden>Im Text fehlt der Tonfall. Nachfragen kostet wenig und verhindert viel.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Jemand bittet dich um etwas, das du nicht schaffst. Wie sagst du am besten Nein?</p><button type="button" class="quiz__a" data-ok="0">Mit einer langen Entschuldigung</button><button type="button" class="quiz__a" data-ok="0">Gar nicht, du meldest dich einfach nicht</button><button type="button" class="quiz__a" data-ok="1">Kurz und freundlich: «Das schaffe ich diese Woche nicht»</button><p class="quiz__why" aria-live="polite" hidden>Ein klares Nein ist fair. Die andere Person kann dann neu planen.</p></div>
 </section>
 <section class="sec checks" id="checkliste"><h2>Checkliste</h2>
 <p class="progress" aria-live="polite"></p>
@@ -91,7 +84,7 @@
 <ul><li><a class="ext" href="https://www.feel-ok.ch/" target="_blank" rel="noopener noreferrer">feel-ok.ch: Beziehungen und Kommunikation</a></li><li><a class="ext" href="https://www.147.ch/" target="_blank" rel="noopener noreferrer">Pro Juventute: Beratung 147</a></li></ul>
 </section>
 
-        <section class="related"><h2>Verwandte Themen</h2><div class="rel-grid"><a class="rel" href="konflikte.html"><small>Alltag</small><span>Konflikte lösen</span></a><a class="rel" href="vorstellungsgespraech.html"><small>Beruf</small><span>Vorstellungsgespräch</span></a><a class="rel" href="netzwerken.html"><small>Beruf</small><span>Netzwerken</span></a></div></section>
+        <div class="testbox"><p><strong>Sitzt das Wissen?</strong>Zehn Fragen zum Gebiet «Alltag».</p><a class="btn" href="../test.html?bereich=alltag">Test machen</a></div>
         <nav class="pn-wrap" aria-label="Weitere Themen in diesem Bereich"><span></span><a class="pn next" href="konflikte.html"><small>Weiter</small>Konflikte lösen</a></nav>
       </article>
       <aside class="toc" aria-label="Inhalt dieser Seite">
@@ -107,13 +100,12 @@
   <div class="site-footer__in">
     <a class="fname" href="../index.html">Skill4Future</a>
     <span>Allgemeine Information, keine Anlage-, Steuer- oder Rechtsberatung.</span>
-    <a href="../datenschutz.html">Datenschutz: Wir speichern nichts</a>
+    <span class="fl"><a href="../ueber-uns.html">Über uns</a> <a href="../datenschutz.html">Datenschutz</a></span>
   </div>
 </footer>
 
-<script src="../assets/menu.js?v=5"></script>
-<script src="../assets/nodes.js?v=5"></script>
-<script src="../assets/page.js?v=5"></script>
-<script src="../assets/rechner.js?v=5"></script>
+<script src="../assets/nodes.js?v=6"></script>
+<script src="../assets/page.js?v=6"></script>
+<script src="../assets/rechner.js?v=6"></script>
 </body>
 </html>

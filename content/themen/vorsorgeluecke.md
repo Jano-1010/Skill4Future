@@ -51,6 +51,23 @@ Wenn du das Geld 20 Jahre lang aus eigenem Vermögen entnehmen willst, brauchst 
 - **Alles auf Steuern ausrichten:** Eine Einzahlung bringt nur dann etwas, wenn du das Geld später auch brauchst.
 - **Lücke nie berechnen:** Ohne Zahl bleibt die Vorsorge ein Bauchgefühl.
 
+## Kurztest
+? Was ist eine Vorsorgelücke?
++ Der Unterschied zwischen Bedarf im Alter und den Renten
+- Ein Monat ohne Lohn
+- Eine fehlende Unterschrift im Vertrag
+= Bedarf minus AHV minus Pensionskasse ergibt die Lücke.
+? Du brauchst im Alter CHF 48'000 pro Jahr. Die Renten ergeben CHF 42'000. Wie gross ist die Lücke pro Monat?
+- CHF 6'000
++ CHF 500
+- CHF 50
+= CHF 6'000 pro Jahr geteilt durch 12 ergibt CHF 500.
+? Was führt häufig zu einer Lücke?
+- Ein Wechsel der Bank
+- Ein Umzug im gleichen Kanton
++ Längere Zeit Teilzeit oder kein Lohn
+= Dann wird weniger einbezahlt. Das lässt sich ausgleichen, wenn du es früh merkst.
+
 ## Checkliste
 - [ ] Ich habe einen aktuellen AHV-Auszug und einen aktuellen Vorsorgeausweis.
 - [ ] Ich habe meinen Bedarf im Alter grob geschätzt.

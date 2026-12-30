@@ -60,6 +60,11 @@ Du entscheidest nicht über dein ganzes Leben, sondern über den nächsten Schri
 - Der Lohn im ersten Lehrjahr
 + In mehreren Betrieben schnuppern
 = Beim Schnuppern erlebst du Alltag, Team und Aufgaben selbst.
+? Du findest keine passende Lehrstelle. Was ist sinnvoll?
+- Irgendeinen Vertrag unterschreiben
++ Ein Brückenangebot oder eine Vorlehre prüfen
+- Ein Jahr abwarten, ohne etwas zu tun
+= Solche Zwischenschritte sind normale Wege in den Beruf.
 
 ## Checkliste
 - [ ] Ich kenne meine Interessen und Stärken.

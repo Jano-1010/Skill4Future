@@ -11,10 +11,10 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/site.css?v=5">
-<link rel="stylesheet" href="assets/index.css?v=5">
-<link rel="stylesheet" href="assets/einstieg.css?v=5">
-<script src="assets/theme.js?v=5"></script>
+<link rel="stylesheet" href="assets/site.css?v=6">
+<link rel="stylesheet" href="assets/index.css?v=6">
+<link rel="stylesheet" href="assets/einstieg.css?v=6">
+<script src="assets/theme.js?v=6"></script>
 </head>
 <body data-id="einstieg">
 
@@ -25,18 +25,11 @@
       <img src="assets/logo-round.png" alt="" width="44" height="44">
       <span>Skill4Future</span>
     </a>
-    <div class="menu-wrap">
-      <button class="burger" id="menuBtn" type="button" aria-label="Menü" aria-expanded="false" aria-controls="menuPanel"><i></i><i></i><i></i></button>
-      <div class="menu" id="menuPanel" hidden>
-        <a class="m-login" href="einstieg.html">Einstieg finden</a>
-        <a class="m-link" href="index.html#lernpfade">Lernpfade</a>
-        <a class="m-link" href="index.html#bereiche">Bereiche</a>
-        <a class="m-link" href="index.html#alle">Alle Themen</a>
-        <a class="m-link" href="downloads.html">Gratis-Vorlagen</a>
-        <a class="m-link" href="ueber-uns.html">Über uns</a>
-        <a class="m-link" href="datenschutz.html">Datenschutz</a>
-      </div>
-    </div>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="index.html#alle">Lernen</a>
+      <a href="test.html">Testen</a>
+      <a href="downloads.html">Vorlagen</a>
+    </nav>
   </div>
 </header>
 
@@ -48,7 +41,7 @@
     <p class="lead">Zwölf Aussagen, zwei Minuten. Antworte ehrlich, es gibt keine falschen Antworten. Deine Antworten bleiben auf dieser Seite und sind weg, sobald du sie schliesst.</p>
   </section>
   <section class="ein__box" id="check" aria-live="polite">
-    <noscript><p>Der Check braucht JavaScript. Du kannst stattdessen direkt einen Lernpfad auf der Startseite wählen.</p></noscript>
+    <noscript><p>Der Check braucht JavaScript. Du kannst stattdessen direkt eine Situation unten wählen.</p></noscript>
   </section>
   <section class="ein__alt">
     <h2>Du weisst schon, worum es geht?</h2>
@@ -62,12 +55,11 @@
   <div class="site-footer__in">
     <a class="fname" href="index.html">Skill4Future</a>
     <span>Allgemeine Information, keine Anlage-, Steuer- oder Rechtsberatung.</span>
-    <a href="datenschutz.html">Datenschutz: Wir speichern nichts</a>
+    <span class="fl"><a href="ueber-uns.html">Über uns</a> <a href="datenschutz.html">Datenschutz</a></span>
   </div>
 </footer>
 
-<script src="assets/menu.js?v=5"></script>
-<script src="assets/nodes.js?v=5"></script>
-<script src="assets/einstieg.js?v=5"></script>
+<script src="assets/nodes.js?v=6"></script>
+<script src="assets/einstieg.js?v=6"></script>
 </body>
 </html>

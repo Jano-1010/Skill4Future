@@ -45,6 +45,23 @@ Rund **85 %** sind gebunden oder in der Immobilie, nur CHF 90'000 oder 15 % sind
 - **Hypothek vergessen:** Ohne Abzug der Schulden wirkt das Vermögen zu gross.
 - **Nie aktualisieren:** Werte und Lebenslage ändern sich.
 
+## Kurztest
+? Was gehört alles zu deinem Vermögen?
+- Nur das Geld auf dem Konto
+- Konto und Wertschriften, sonst nichts
++ Auch Pensionskasse, Säule 3a und Wohneigentum
+= Erst das ganze Bild zeigt, wo deine Risiken liegen.
+? Ein Haus ist CHF 800'000 wert, die Hypothek beträgt CHF 600'000. Wie viel zählt zum Vermögen?
+- CHF 800'000
++ CHF 200'000
+- CHF 600'000
+= Wert minus Schulden ergibt das Eigenkapital im Haus.
+? Was heisst «gebundenes» Vermögen?
++ Du kommst erst spät oder unter Bedingungen daran
+- Es kann nicht an Wert verlieren
+- Es gehört der Bank
+= Dazu gehören Pensionskasse und Säule 3a.
+
 ## Checkliste
 - [ ] Ich habe eine Liste aller Vermögenswerte und Schulden.
 - [ ] Ich weiss, was davon frei verfügbar und was gebunden ist.

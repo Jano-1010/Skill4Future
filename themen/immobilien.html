@@ -11,9 +11,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon-192.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/site.css?v=5">
-<link rel="stylesheet" href="../assets/page.css?v=5">
-<script src="../assets/theme.js?v=5"></script>
+<link rel="stylesheet" href="../assets/site.css?v=6">
+<link rel="stylesheet" href="../assets/page.css?v=6">
+<script src="../assets/theme.js?v=6"></script>
 </head>
 <body data-id="immobilien">
 
@@ -24,18 +24,11 @@
       <img src="../assets/logo-round.png" alt="" width="44" height="44">
       <span>Skill4Future</span>
     </a>
-    <div class="menu-wrap">
-      <button class="burger" id="menuBtn" type="button" aria-label="Menü" aria-expanded="false" aria-controls="menuPanel"><i></i><i></i><i></i></button>
-      <div class="menu" id="menuPanel" hidden>
-        <a class="m-login" href="../einstieg.html">Einstieg finden</a>
-        <a class="m-link" href="../index.html#lernpfade">Lernpfade</a>
-        <a class="m-link" href="../index.html#bereiche">Bereiche</a>
-        <a class="m-link" href="../index.html#alle">Alle Themen</a>
-        <a class="m-link" href="../downloads.html">Gratis-Vorlagen</a>
-        <a class="m-link" href="../ueber-uns.html">Über uns</a>
-        <a class="m-link" href="../datenschutz.html">Datenschutz</a>
-      </div>
-    </div>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="../index.html#alle" aria-current="true">Lernen</a>
+      <a href="../test.html">Testen</a>
+      <a href="../downloads.html">Vorlagen</a>
+    </nav>
   </div>
 </header>
 
@@ -45,9 +38,8 @@
   <div class="topic-hero">
     <div class="topic-hero__in">
       <nav class="crumbs" aria-label="Pfad">
-        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../index.html#investition">Investition</a><span aria-hidden="true">/</span><span class="current">Immobilien</span>
+        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../lernen/geld-anlegen.html">Sparen und anlegen</a><span aria-hidden="true">/</span><span class="current">Immobilien</span>
       </nav>
-      <a class="badge" href="../index.html#investition">Investition</a>
       <h1>Immobilien</h1>
       <div class="lead"><p>Für viele Menschen in der Schweiz ist das eigene Zuhause die grösste Investition im Leben. Daneben gibt es indirekte Anlagen wie Immobilienfonds und Immobilienaktien. Immobilien binden viel Kapital und brauchen eine gute Planung.</p>
 </div>
@@ -77,6 +69,11 @@
 <section class="sec" id="haeufige-fehler"><h2>Häufige Fehler</h2>
 <ul><li><strong>Nur mit dem heutigen Zins rechnen:</strong> Steigen die Zinsen, kann die Rate unbezahlbar werden. Plane mit einem Puffer.</li><li><strong>Eigenkapital komplett aus der Pensionskasse:</strong> Das ist bei der Bank nicht ausreichend und schwächt deine Altersvorsorge.</li><li><strong>Unterhalt vergessen:</strong> Dach, Heizung und Fassade kosten regelmässig Geld.</li><li><strong>Klumpenrisiko:</strong> Wer fast sein ganzes Vermögen im Haus hat, hängt am Immobilienmarkt.</li><li><strong>Amortisation übersehen:</strong> Die zweite Hypothek muss zurückgezahlt werden.</li></ul>
 </section>
+<section class="sec quizsec" id="kurztest"><h2>Kurztest</h2>
+<div class="quiz" role="group"><p class="quiz__q">Wie viel Eigenkapital verlangen Banken mindestens für ein Eigenheim?</p><button type="button" class="quiz__a" data-ok="0">5 %</button><button type="button" class="quiz__a" data-ok="0">10 %</button><button type="button" class="quiz__a" data-ok="1">20 %</button><p class="quiz__why" aria-live="polite" hidden>Mindestens 10 % des Kaufpreises dürfen nicht aus der Pensionskasse kommen.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Wie hoch dürfen die gerechneten Wohnkosten höchstens sein?</p><button type="button" class="quiz__a" data-ok="1">Ein Drittel des Bruttoeinkommens</button><button type="button" class="quiz__a" data-ok="0">Die Hälfte des Bruttoeinkommens</button><button type="button" class="quiz__a" data-ok="0">Zwei Drittel des Nettoeinkommens</button><p class="quiz__why" aria-live="polite" hidden>Diese Prüfung heisst Tragbarkeit.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Warum rechnet die Bank mit rund 5 % Zins, auch wenn der echte Zins tiefer ist?</p><button type="button" class="quiz__a" data-ok="0">Weil sie 5 % verlangt</button><button type="button" class="quiz__a" data-ok="1">Damit du die Wohnung auch bei höheren Zinsen bezahlen kannst</button><button type="button" class="quiz__a" data-ok="0">Weil das Steueramt es vorschreibt</button><p class="quiz__why" aria-live="polite" hidden>Der Puffer schützt dich vor steigenden Zinsen.</p></div>
+</section>
 <section class="sec checks" id="checkliste"><h2>Checkliste</h2>
 <p class="progress" aria-live="polite"></p>
 <ul class="checklist"><li><label><input type="checkbox" autocomplete="off"><span>Ich kenne mein Bruttoeinkommen und meine Fixkosten.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich habe die Tragbarkeit mit 5 % Zins gerechnet.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich habe mindestens 10 % Eigenkapital ohne Pensionskasse.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich habe den Einsatz von Vorsorgegeldern geprüft und die Folgen verstanden.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich habe Nebenkosten und Unterhalt eingeplant.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich kenne die Folgen der Eigenmietwert-Abschaffung für meinen Fall.</span></label></li></ul>
@@ -86,12 +83,12 @@
 <ul><li><a class="ext" href="https://www.srf.ch/news/abstimmung-abschaffung-eigenmietwert-vom-28-09-2025" target="_blank" rel="noopener noreferrer">SRF: Abstimmung zur Abschaffung des Eigenmietwerts vom 28. September 2025</a></li><li><a class="ext" href="https://www.comparis.ch/hypotheken/immobilienfinanzierung/tragbarkeit-belehnung" target="_blank" rel="noopener noreferrer">Comparis: Tragbarkeit und Belehnung</a></li><li><a class="ext" href="https://www.swissbanking.ch/de" target="_blank" rel="noopener noreferrer">Schweizerische Bankiervereinigung</a></li></ul>
 </section>
 
-        <section class="related"><h2>Verwandte Themen</h2><div class="rel-grid"><a class="rel" href="saeule3a.html"><small>Vorsorge</small><span>Säule 3a</span></a><a class="rel" href="saeule2.html"><small>Vorsorge</small><span>Säule 2 – PK</span></a><a class="rel" href="gesamtvermoegen.html"><small>Allokation</small><span>Gesamtvermögen</span></a></div></section>
+        <div class="testbox"><p><strong>Sitzt das Wissen?</strong>Zehn Fragen zum Gebiet «Sparen und anlegen».</p><a class="btn" href="../test.html?bereich=geld-anlegen">Test machen</a></div>
         <nav class="pn-wrap" aria-label="Weitere Themen in diesem Bereich"><a class="pn prev" href="obligationen.html"><small>Zurück</small>Obligationen</a><a class="pn next" href="krypto.html"><small>Weiter</small>Krypto</a></nav>
       </article>
       <aside class="toc" aria-label="Inhalt dieser Seite">
         <p>Auf dieser Seite</p>
-        <ol><li><a href="#auf-einen-blick">Auf einen Blick</a></li><li><a href="#so-funktioniert-s">So funktioniert's</a></li><li><a href="#beispiel-kann-ich-mir-das-leisten">Beispiel: Kann ich mir das leisten?</a></li><li><a href="#haeufige-fehler">Häufige Fehler</a></li><li><a href="#checkliste">Checkliste</a></li><li><a href="#quellen">Quellen</a></li></ol>
+        <ol><li><a href="#auf-einen-blick">Auf einen Blick</a></li><li><a href="#so-funktioniert-s">So funktioniert's</a></li><li><a href="#beispiel-kann-ich-mir-das-leisten">Beispiel: Kann ich mir das leisten?</a></li><li><a href="#haeufige-fehler">Häufige Fehler</a></li><li><a href="#kurztest">Kurztest</a></li><li><a href="#checkliste">Checkliste</a></li><li><a href="#quellen">Quellen</a></li></ol>
       </aside>
     </div>
   </div>
@@ -102,13 +99,12 @@
   <div class="site-footer__in">
     <a class="fname" href="../index.html">Skill4Future</a>
     <span>Allgemeine Information, keine Anlage-, Steuer- oder Rechtsberatung.</span>
-    <a href="../datenschutz.html">Datenschutz: Wir speichern nichts</a>
+    <span class="fl"><a href="../ueber-uns.html">Über uns</a> <a href="../datenschutz.html">Datenschutz</a></span>
   </div>
 </footer>
 
-<script src="../assets/menu.js?v=5"></script>
-<script src="../assets/nodes.js?v=5"></script>
-<script src="../assets/page.js?v=5"></script>
-<script src="../assets/rechner.js?v=5"></script>
+<script src="../assets/nodes.js?v=6"></script>
+<script src="../assets/page.js?v=6"></script>
+<script src="../assets/rechner.js?v=6"></script>
 </body>
 </html>

@@ -7,13 +7,13 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Skill4Future – Kompetenzen fürs Leben</title>
-<meta name="description" content="Gratis Lernplattform für junge Menschen in der Schweiz: Geld, Persönlichkeit, Alltag und Beruf. Ohne Konto, ohne Datenspeicherung.">
+<meta name="description" content="Gratis lernen und selber testen: Geld, Versicherungen, Vorsorge, Alltag und Beruf in der Schweiz. Ohne Konto, ohne Datenspeicherung.">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/site.css?v=5">
-<link rel="stylesheet" href="assets/index.css?v=5">
-<script src="assets/theme.js?v=5"></script>
+<link rel="stylesheet" href="assets/site.css?v=6">
+<link rel="stylesheet" href="assets/index.css?v=6">
+<script src="assets/theme.js?v=6"></script>
 </head>
 <body data-id="index">
 
@@ -24,84 +24,35 @@
       <img src="assets/logo-round.png" alt="" width="44" height="44">
       <span>Skill4Future</span>
     </a>
-    <div class="menu-wrap">
-      <button class="burger" id="menuBtn" type="button" aria-label="Menü" aria-expanded="false" aria-controls="menuPanel"><i></i><i></i><i></i></button>
-      <div class="menu" id="menuPanel" hidden>
-        <a class="m-login" href="einstieg.html">Einstieg finden</a>
-        <a class="m-link" href="index.html#lernpfade">Lernpfade</a>
-        <a class="m-link" href="index.html#bereiche">Bereiche</a>
-        <a class="m-link" href="index.html#alle">Alle Themen</a>
-        <a class="m-link" href="downloads.html">Gratis-Vorlagen</a>
-        <a class="m-link" href="ueber-uns.html">Über uns</a>
-        <a class="m-link" href="datenschutz.html">Datenschutz</a>
-      </div>
-    </div>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="index.html#alle">Lernen</a>
+      <a href="test.html">Testen</a>
+      <a href="downloads.html">Vorlagen</a>
+    </nav>
   </div>
 </header>
 
 <div id="inhalt" tabindex="-1">
-<main class="page-main">
+<main>
   <section class="start">
-    <span class="badge">Kompetenzen fürs Leben</span>
     <h1>Was dir die Schule nicht beigebracht hat.</h1>
-    <p class="lead">Lohn, Wohnung, Bewerbung, Stress, Versicherungen: Skill4Future erklärt dir, was du im echten Leben in der Schweiz brauchst. Gratis, ohne Konto und ohne dass wir etwas über dich speichern.</p>
+    <p class="lead">Lerne in wenigen Minuten, wie du mit Geld umgehst und deinen Alltag meisterst. Danach testest du dich selbst. Alles ist gratis, ohne Anmeldung.</p>
     <div class="start__cta">
-      <a class="btn" href="einstieg.html">Einstieg finden (2 Minuten)</a>
-      <a class="btn btn--ghost" href="#alle">Alle Themen ansehen</a>
-    </div>
-    <p class="start__dl"><a href="downloads.html">Gratis-Vorlagen: Budget, Bewerbung, Umzug</a></p>
-  </section>
-
-  <section id="lernpfade" class="paths">
-    <div class="paths__in">
-      <span class="kicker">Lernpfade</span>
-      <h2>Wo stehst du gerade?</h2>
-      <p class="paths__lead">Wähle deine Situation. Du bekommst die passenden Themen in der richtigen Reihenfolge.</p>
-      <div class="paths__grid" id="pathGrid"><a class="path" href="pfade/leben-im-griff.html"><span class="path__ic" aria-hidden="true">🧭</span><strong>Ich will Ordnung in mein Leben bringen</strong><span class="path__t">Dein Leben im Griff · 6 Schritte</span></a><a class="path" href="pfade/lehrstelle.html"><span class="path__ic" aria-hidden="true">💼</span><strong>Ich suche eine Lehrstelle oder Stelle</strong><span class="path__t">Lehrstelle finden · 6 Schritte</span></a><a class="path" href="pfade/erster-lohn.html"><span class="path__ic" aria-hidden="true">🧾</span><strong>Ich verdiene zum ersten Mal Geld</strong><span class="path__t">Mein erster Lohn · 6 Schritte</span></a><a class="path" href="pfade/volljaehrig.html"><span class="path__ic" aria-hidden="true">🔑</span><strong>Ich werde oder bin gerade 18</strong><span class="path__t">18 – und jetzt? · 6 Schritte</span></a><a class="path" href="pfade/erste-wohnung.html"><span class="path__ic" aria-hidden="true">🏠</span><strong>Ich will von zu Hause ausziehen</strong><span class="path__t">Erste eigene Wohnung · 7 Schritte</span></a><a class="path" href="pfade/versicherungs-cockpit.html"><span class="path__ic" aria-hidden="true">🛡️</span><strong>Ich habe keinen Überblick über meine Versicherungen</strong><span class="path__t">Versicherungs-Cockpit · 8 Schritte</span></a><a class="path" href="pfade/investieren.html"><span class="path__ic" aria-hidden="true">📈</span><strong>Ich will mein Geld anlegen</strong><span class="path__t">Anfangen zu investieren · 7 Schritte</span></a></div>
+      <a class="btn" href="#alle">Lernen</a>
+      <a class="btn btn--ghost" href="test.html">Test machen</a>
     </div>
   </section>
-
-  <section class="hero" aria-labelledby="netzTitel">
-    <h2 class="hero__title" id="netzTitel">Vier Bereiche, ein Netz</h2>
-    <p class="lead">Lieber selbst stöbern? Hier findest du alles nach Bereich.</p>
-    <div class="cross-wrap">
-      <div class="cross" id="cross">
-        <svg class="net" id="net" viewBox="-35 -35 170 170" aria-hidden="true"></svg>
-        <svg class="rings" viewBox="0 0 100 100" aria-hidden="true">
-          <circle cx="50" cy="50" r="44" class="c-bg" fill="#EAF0F8" opacity=".55"></circle>
-          <circle cx="50" cy="50" r="30" class="c-bg" fill="#EAF0F8"></circle>
-          <circle cx="50" cy="50" r="37" fill="none" class="c-ring" stroke="#CBD9EC" stroke-width=".25"></circle>
-          <line x1="50" y1="16" x2="50" y2="84" class="c-axis" stroke="#9DB6D9" stroke-width=".5" stroke-linecap="round"></line>
-          <line x1="16" y1="50" x2="84" y2="50" class="c-axis" stroke="#9DB6D9" stroke-width=".5" stroke-linecap="round"></line>
-          <circle cx="50" cy="31" r=".9" fill="#4FA3E0"></circle>
-          <circle cx="50" cy="69" r=".9" fill="#4FA3E0"></circle>
-          <circle cx="31" cy="50" r=".9" fill="#4FA3E0"></circle>
-          <circle cx="69" cy="50" r=".9" fill="#4FA3E0"></circle>
-        </svg>
-        <div class="logo-c"><img src="assets/logo-round.png" alt="Skill4Future"></div>
-      </div>
-    </div>
-    <span class="hint">Klicke auf einen Bereich, um einzutauchen.</span>
-  </section>
-
-  <section id="bereiche" class="areas">
-    <div class="areas__in">
-      <div class="areas__head">
-        <div class="areas__intro">
-          <span class="kicker" id="kicker"></span>
-          <h2 id="areaName"></h2>
-          <p class="areas__lead" id="areaLead"></p>
-        </div>
-        <div class="tabs" id="tabs" role="group" aria-label="Bereich wählen"></div>
-      </div>
-      <div id="topics"></div>
-    </div>
-  </section>
-
-  <section id="alle" class="all">
-    <h2>Alle Themen auf einen Blick</h2>
-    <div class="all__grid" id="allGrid"></div>
-  </section>
+  <div class="home" id="alle">
+    <section id="geld" aria-labelledby="h-geld">
+      <h2 id="h-geld">Mit Geld umgehen</h2>
+      <ul class="cards"><li><a class="card" href="lernen/geld-im-alltag.html"><span class="card__ic" aria-hidden="true">🧾</span><strong>Geld im Alltag</strong><span>Lohnabrechnung lesen, Budget machen, Schulden vermeiden, Steuern ausfüllen.</span><small>4 Themen</small></a></li><li><a class="card" href="lernen/versicherungen.html"><span class="card__ic" aria-hidden="true">🛡️</span><strong>Versicherungen</strong><span>Was du brauchst, was du weglassen kannst und wer im Schadenfall zahlt.</span><small>8 Themen</small></a></li><li><a class="card" href="lernen/vorsorge.html"><span class="card__ic" aria-hidden="true">🏛️</span><strong>Vorsorge</strong><span>AHV, Pensionskasse und Säule 3a: So funktioniert das Geld fürs Alter.</span><small>6 Themen</small></a></li><li><a class="card" href="lernen/geld-anlegen.html"><span class="card__ic" aria-hidden="true">📈</span><strong>Sparen und anlegen</strong><span>Vom Notgroschen bis zu Aktien und ETFs, mit Chancen und Risiken.</span><small>14 Themen</small></a></li></ul>
+    </section>
+    <section id="leben" aria-labelledby="h-leben">
+      <h2 id="h-leben">Leben und Beruf</h2>
+      <ul class="cards cards--3"><li><a class="card" href="lernen/persoenlichkeit.html"><span class="card__ic" aria-hidden="true">🧠</span><strong>Persönlichkeit</strong><span>Stärken kennen, Ziele erreichen und mit Stress umgehen.</span><small>4 Themen</small></a></li><li><a class="card" href="lernen/alltag.html"><span class="card__ic" aria-hidden="true">🏠</span><strong>Alltag</strong><span>Wohnen, essen, organisieren, miteinander reden und Behördliches erledigen.</span><small>6 Themen</small></a></li><li><a class="card" href="lernen/beruf.html"><span class="card__ic" aria-hidden="true">💼</span><strong>Beruf</strong><span>Den passenden Weg finden, dich bewerben und den Vertrag verstehen.</span><small>5 Themen</small></a></li></ul>
+    </section>
+    <p class="home__dl">Zum Ausdrucken: <a href="downloads.html">Vorlagen für Budget, Bewerbung und Umzug</a></p>
+  </div>
 </main>
 </div>
 
@@ -109,12 +60,9 @@
   <div class="site-footer__in">
     <a class="fname" href="index.html">Skill4Future</a>
     <span>Allgemeine Information, keine Anlage-, Steuer- oder Rechtsberatung.</span>
-    <a href="datenschutz.html">Datenschutz: Wir speichern nichts</a>
+    <span class="fl"><a href="ueber-uns.html">Über uns</a> <a href="datenschutz.html">Datenschutz</a></span>
   </div>
 </footer>
 
-<script src="assets/menu.js?v=5"></script>
-<script src="assets/nodes.js?v=5"></script>
-<script src="assets/index.js?v=5"></script>
 </body>
 </html>

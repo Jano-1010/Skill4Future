@@ -60,6 +60,11 @@ Konflikte gehören überall dazu, wo Menschen zusammen leben oder arbeiten. Frü
 + Nicht frieren oder Ruhe haben
 - Recht haben
 = Kennt ihr das Bedürfnis, gibt es mehr Lösungen als «auf» oder «zu».
+? Du wirst bedroht oder gemobbt. Was ist richtig?
++ Hilfe holen und es nicht allein klären
+- Zurückschlagen
+- Schweigen und hoffen, dass es aufhört
+= Wende dich an eine Vertrauensperson, etwa eine Lehrperson oder die Schulsozialarbeit.
 
 ## Checkliste
 - [ ] Ich spreche Ärger an, bevor er sich staut.

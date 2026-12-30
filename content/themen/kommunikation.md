@@ -56,6 +56,11 @@ Die meisten Missverständnisse entstehen nicht aus bösem Willen, sondern weil g
 - Die Person blockieren
 + Nachfragen, wie es gemeint war, am besten mündlich
 = Im Text fehlt der Tonfall. Nachfragen kostet wenig und verhindert viel.
+? Jemand bittet dich um etwas, das du nicht schaffst. Wie sagst du am besten Nein?
+- Mit einer langen Entschuldigung
+- Gar nicht, du meldest dich einfach nicht
++ Kurz und freundlich: «Das schaffe ich diese Woche nicht»
+= Ein klares Nein ist fair. Die andere Person kann dann neu planen.
 
 ## Checkliste
 - [ ] Ich lasse andere ausreden.

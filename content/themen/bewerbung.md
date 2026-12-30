@@ -59,6 +59,11 @@ Ein Betrieb nimmt sich für den ersten Blick auf ein Dossier wenig Zeit. Gute Un
 + Als ein PDF mit klarem Dateinamen
 - Als Link zu deinem Cloud-Ordner
 = Ein einziges PDF lässt sich einfach öffnen, weiterleiten und drucken.
+? Du hast zwei Wochen nichts vom Betrieb gehört. Was machst du?
+- Die Bewerbung nochmals schicken
+- Die Stelle aufgeben
++ Freundlich anrufen und nachfragen
+= Nach rund zwei Wochen darfst du nachfragen. Das zeigt Interesse.
 
 ## Checkliste
 - [ ] Motivationsschreiben höchstens eine Seite und an eine Person gerichtet.

@@ -60,6 +60,11 @@ Mit 18 darfst du alles selbst unterschreiben und stehst auch selbst dafür gerad
 + Nein, es kommt auf die Bedingungen des Shops an
 - Ja, 30 Tage
 = Anders als in der EU gibt es in der Schweiz kein allgemeines Widerrufsrecht im Onlinehandel.
+? Du ziehst in eine andere Gemeinde. Wie lange hast du in der Regel Zeit für die Anmeldung?
++ 14 Tage
+- 3 Monate
+- Bis zur nächsten Steuererklärung
+= Bei der alten Gemeinde meldest du dich ab. Vieles geht online über eUmzug.
 
 ## Checkliste
 - [ ] Ich kenne meine AHV-Nummer.

@@ -11,9 +11,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon-192.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/site.css?v=5">
-<link rel="stylesheet" href="../assets/page.css?v=5">
-<script src="../assets/theme.js?v=5"></script>
+<link rel="stylesheet" href="../assets/site.css?v=6">
+<link rel="stylesheet" href="../assets/page.css?v=6">
+<script src="../assets/theme.js?v=6"></script>
 </head>
 <body data-id="ernaehrung">
 
@@ -24,18 +24,11 @@
       <img src="../assets/logo-round.png" alt="" width="44" height="44">
       <span>Skill4Future</span>
     </a>
-    <div class="menu-wrap">
-      <button class="burger" id="menuBtn" type="button" aria-label="Menü" aria-expanded="false" aria-controls="menuPanel"><i></i><i></i><i></i></button>
-      <div class="menu" id="menuPanel" hidden>
-        <a class="m-login" href="../einstieg.html">Einstieg finden</a>
-        <a class="m-link" href="../index.html#lernpfade">Lernpfade</a>
-        <a class="m-link" href="../index.html#bereiche">Bereiche</a>
-        <a class="m-link" href="../index.html#alle">Alle Themen</a>
-        <a class="m-link" href="../downloads.html">Gratis-Vorlagen</a>
-        <a class="m-link" href="../ueber-uns.html">Über uns</a>
-        <a class="m-link" href="../datenschutz.html">Datenschutz</a>
-      </div>
-    </div>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="../index.html#alle" aria-current="true">Lernen</a>
+      <a href="../test.html">Testen</a>
+      <a href="../downloads.html">Vorlagen</a>
+    </nav>
   </div>
 </header>
 
@@ -45,9 +38,8 @@
   <div class="topic-hero">
     <div class="topic-hero__in">
       <nav class="crumbs" aria-label="Pfad">
-        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../index.html#alltag">Alltag</a><span aria-hidden="true">/</span><span class="current">Ernährung</span>
+        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../lernen/alltag.html">Alltag</a><span aria-hidden="true">/</span><span class="current">Ernährung</span>
       </nav>
-      <a class="badge" href="../index.html#alltag">Soziale und praktische Kompetenzen</a>
       <h1>Ernährung und Einkauf</h1>
       <div class="lead"><p>Gut essen muss weder teuer noch kompliziert sein. Mit einem einfachen Wochenplan, einer Einkaufsliste und ein paar Grundgerichten sparst du Geld und isst nebenbei ausgewogener.</p>
 </div>
@@ -84,6 +76,7 @@
 <section class="sec quizsec" id="kurztest"><h2>Kurztest</h2>
 <div class="quiz" role="group"><p class="quiz__q">Das Joghurt ist seit zwei Tagen über «mindestens haltbar bis». Was tust du?</p><button type="button" class="quiz__a" data-ok="0">Sofort wegwerfen</button><button type="button" class="quiz__a" data-ok="1">Anschauen, riechen, probieren</button><button type="button" class="quiz__a" data-ok="0">Im Tiefkühler retten</button><p class="quiz__why" aria-live="polite" hidden>Dieses Datum ist eine Qualitätsgarantie, kein Verfall.</p></div>
 <div class="quiz" role="group"><p class="quiz__q">Wie vergleichst du zwei Packungen verschiedener Grösse?</p><button type="button" class="quiz__a" data-ok="0">Nach dem Packungspreis</button><button type="button" class="quiz__a" data-ok="1">Nach dem Preis pro Kilo oder Liter</button><button type="button" class="quiz__a" data-ok="0">Nach dem Aktionskleber</button><p class="quiz__why" aria-live="polite" hidden>Nur der Grundpreis macht die Packungen vergleichbar.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Take-away kostet CHF 15, das eigene Mittagessen CHF 5. Wie viel sparst du an 20 Arbeitstagen?</p><button type="button" class="quiz__a" data-ok="0">CHF 100</button><button type="button" class="quiz__a" data-ok="1">CHF 200</button><button type="button" class="quiz__a" data-ok="0">CHF 300</button><p class="quiz__why" aria-live="polite" hidden>CHF 10 Unterschied mal 20 Tage ergibt CHF 200 pro Monat.</p></div>
 </section>
 <section class="sec checks" id="checkliste"><h2>Checkliste</h2>
 <p class="progress" aria-live="polite"></p>
@@ -94,7 +87,7 @@
 <ul><li><a class="ext" href="https://www.sge-ssn.ch/" target="_blank" rel="noopener noreferrer">Schweizerische Gesellschaft für Ernährung</a></li><li><a class="ext" href="https://www.foodwaste.ch/" target="_blank" rel="noopener noreferrer">foodwaste.ch: Haltbarkeit und Resten</a></li></ul>
 </section>
 
-        <section class="related"><h2>Verwandte Themen</h2><div class="rel-grid"><a class="rel" href="budget.html"><small>Lohn &amp; Budget</small><span>Budget</span></a><a class="rel" href="stress.html"><small>Ich</small><span>Druck &amp; Stress</span></a><a class="rel" href="organisation.html"><small>Alltag</small><span>Organisation</span></a></div></section>
+        <div class="testbox"><p><strong>Sitzt das Wissen?</strong>Zehn Fragen zum Gebiet «Alltag».</p><a class="btn" href="../test.html?bereich=alltag">Test machen</a></div>
         <nav class="pn-wrap" aria-label="Weitere Themen in diesem Bereich"><a class="pn prev" href="behoerden.html"><small>Zurück</small>18 &amp; Behörden</a><span></span></nav>
       </article>
       <aside class="toc" aria-label="Inhalt dieser Seite">
@@ -110,13 +103,12 @@
   <div class="site-footer__in">
     <a class="fname" href="../index.html">Skill4Future</a>
     <span>Allgemeine Information, keine Anlage-, Steuer- oder Rechtsberatung.</span>
-    <a href="../datenschutz.html">Datenschutz: Wir speichern nichts</a>
+    <span class="fl"><a href="../ueber-uns.html">Über uns</a> <a href="../datenschutz.html">Datenschutz</a></span>
   </div>
 </footer>
 
-<script src="../assets/menu.js?v=5"></script>
-<script src="../assets/nodes.js?v=5"></script>
-<script src="../assets/page.js?v=5"></script>
-<script src="../assets/rechner.js?v=5"></script>
+<script src="../assets/nodes.js?v=6"></script>
+<script src="../assets/page.js?v=6"></script>
+<script src="../assets/rechner.js?v=6"></script>
 </body>
 </html>

@@ -53,6 +53,23 @@ Die Klassen reagieren unterschiedlich auf Ereignisse. Das ist der Grund, warum e
 - **Nur auf die letzte Rendite schauen:** Eine Klasse, die gerade gut läuft, kann bald zurückfallen.
 - **Zu viel Liquidität langfristig:** Teuerung schmälert die Kaufkraft.
 
+## Kurztest
+? Du brauchst das Geld in einem Jahr für die Ferien. Wo ist es am besten aufgehoben?
+- In Aktien
++ Auf dem Sparkonto
+- In Gold
+= Was du bald brauchst, darf nicht schwanken. Liquidität ist sofort verfügbar.
+? Was gilt in der Regel für eine höhere Ertragschance?
++ Sie bringt mehr Schwankung mit sich
+- Sie ist garantiert
+- Sie kostet nie Gebühren
+= Mehr Chance und mehr Risiko gehören zusammen.
+? Welchen laufenden Ertrag wirft Gold ab?
+- Einen festen Zins
+- Eine Dividende
++ Keinen
+= Gold bringt weder Zins noch Dividende. Du verdienst nur, wenn der Preis steigt.
+
 ## Checkliste
 - [ ] Ich kenne die fünf wichtigsten Anlageklassen.
 - [ ] Ich weiss, welche Klasse zu welchem Ziel passt.

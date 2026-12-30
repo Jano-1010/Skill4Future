@@ -61,6 +61,11 @@ Frage: «Wie gehst du mit Schwierigkeiten um?»
 + Ich stelle eine vorbereitete Frage, zum Beispiel zur Betreuung
 - Wie viele Wochen Ferien habe ich?
 = Eigene Fragen zeigen Interesse. Ferien und Lohn klärst du später im Vertrag.
+? Wann bist du am besten beim Betrieb?
+- Genau auf die Minute
+- Eine Stunde vorher
++ Zehn Minuten vor dem Termin
+= So hast du Zeit zum Ankommen. Verspätest du dich, rufst du an.
 
 ## Checkliste
 - [ ] Ich habe drei Beispiele vorbereitet.

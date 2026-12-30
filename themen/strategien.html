@@ -11,9 +11,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon-192.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/site.css?v=5">
-<link rel="stylesheet" href="../assets/page.css?v=5">
-<script src="../assets/theme.js?v=5"></script>
+<link rel="stylesheet" href="../assets/site.css?v=6">
+<link rel="stylesheet" href="../assets/page.css?v=6">
+<script src="../assets/theme.js?v=6"></script>
 </head>
 <body data-id="strategien">
 
@@ -24,18 +24,11 @@
       <img src="../assets/logo-round.png" alt="" width="44" height="44">
       <span>Skill4Future</span>
     </a>
-    <div class="menu-wrap">
-      <button class="burger" id="menuBtn" type="button" aria-label="Menü" aria-expanded="false" aria-controls="menuPanel"><i></i><i></i><i></i></button>
-      <div class="menu" id="menuPanel" hidden>
-        <a class="m-login" href="../einstieg.html">Einstieg finden</a>
-        <a class="m-link" href="../index.html#lernpfade">Lernpfade</a>
-        <a class="m-link" href="../index.html#bereiche">Bereiche</a>
-        <a class="m-link" href="../index.html#alle">Alle Themen</a>
-        <a class="m-link" href="../downloads.html">Gratis-Vorlagen</a>
-        <a class="m-link" href="../ueber-uns.html">Über uns</a>
-        <a class="m-link" href="../datenschutz.html">Datenschutz</a>
-      </div>
-    </div>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="../index.html#alle" aria-current="true">Lernen</a>
+      <a href="../test.html">Testen</a>
+      <a href="../downloads.html">Vorlagen</a>
+    </nav>
   </div>
 </header>
 
@@ -45,13 +38,12 @@
   <div class="topic-hero">
     <div class="topic-hero__in">
       <nav class="crumbs" aria-label="Pfad">
-        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../index.html#allokation">Allokation</a><span aria-hidden="true">/</span><span class="current">Strategien</span>
+        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../lernen/geld-anlegen.html">Sparen und anlegen</a><span aria-hidden="true">/</span><span class="current">Strategien</span>
       </nav>
-      <a class="badge" href="../index.html#allokation">Vermögensallokation</a>
       <h1>Anlagestrategien von konservativ bis dynamisch</h1>
       <div class="lead"><p>Anlagestrategien unterscheiden sich vor allem im Anteil der Aktien. Eine konservative Strategie setzt auf Liquidität und Obligationen, eine dynamische auf einen hohen Aktienanteil. Welche passt, hängt von deinem Anlagehorizont und deiner Risikofähigkeit ab.</p>
 </div>
-      <p class="meta">Lesezeit ca. 3 Min. · Stand Oktober 2026</p>
+      <p class="meta">Lesezeit ca. 4 Min. · Stand Oktober 2026</p>
     </div>
   </div>
 
@@ -77,6 +69,11 @@
 <section class="sec" id="haeufige-fehler"><h2>Häufige Fehler</h2>
 <ul><li><strong>Nach Verlusten die Strategie wechseln:</strong> Wer im Tief auf sicher umstellt, verpasst die Erholung.</li><li><strong>Zu defensiv bei langem Horizont:</strong> Teuerung schmälert die Kaufkraft sicherer Anlagen.</li><li><strong>Zu offensiv bei kurzem Horizont:</strong> Wer das Geld bald braucht, kann Verluste nicht aussitzen.</li><li><strong>Strategiefonds nur wegen des Namens wählen:</strong> Prüfe Aktienanteil, Kosten und Zusammensetzung.</li><li><strong>Die Strategie nie anpassen:</strong> Mit dem Alter und der Lebenslage ändert sich, was passt.</li></ul>
 </section>
+<section class="sec quizsec" id="kurztest"><h2>Kurztest</h2>
+<div class="quiz" role="group"><p class="quiz__q">Was bestimmt am stärksten, wie riskant eine Anlagestrategie ist?</p><button type="button" class="quiz__a" data-ok="0">Der Name der Strategie</button><button type="button" class="quiz__a" data-ok="0">Die Farbe der Broschüre</button><button type="button" class="quiz__a" data-ok="1">Der Anteil an Aktien</button><p class="quiz__why" aria-live="polite" hidden>Mehr Aktien heisst mehr Chance und mehr Schwankung.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Für wen passt eine dynamische Strategie am ehesten?</p><button type="button" class="quiz__a" data-ok="1">Für jemanden mit langem Horizont und solider Reserve</button><button type="button" class="quiz__a" data-ok="0">Für jemanden, der nächstes Jahr ein Auto kauft</button><button type="button" class="quiz__a" data-ok="0">Für jemanden ohne Notgroschen</button><p class="quiz__why" aria-live="polite" hidden>Mit viel Zeit können sich Kurse erholen.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Die Hälfte ist in Aktien, die 30 % verlieren. Die andere Hälfte bleibt gleich. Wie viel verlierst du insgesamt?</p><button type="button" class="quiz__a" data-ok="0">30 %</button><button type="button" class="quiz__a" data-ok="1">15 %</button><button type="button" class="quiz__a" data-ok="0">5 %</button><p class="quiz__why" aria-live="polite" hidden>Die Hälfte von 30 % sind 15 %.</p></div>
+</section>
 <section class="sec checks" id="checkliste"><h2>Checkliste</h2>
 <p class="progress" aria-live="polite"></p>
 <ul class="checklist"><li><label><input type="checkbox" autocomplete="off"><span>Ich kenne meinen Anlagehorizont und mein Risikoprofil.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich habe eine Zielaufteilung mit Aktienanteil festgelegt.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich kenne die Kosten meiner Anlagen.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich weiss, wie ich auf einen Rückgang von 20 bis 30 % reagieren würde.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich plane, die Aufteilung mit dem Alter anzupassen.</span></label></li></ul>
@@ -86,12 +83,12 @@
 <ul><li><a class="ext" href="https://www.swissbanking.ch/de" target="_blank" rel="noopener noreferrer">Schweizerische Bankiervereinigung</a></li><li><a class="ext" href="https://www.finma.ch/de/" target="_blank" rel="noopener noreferrer">FINMA: Anlegerschutz</a></li><li><a class="ext" href="https://www.six-group.com/de/home.html" target="_blank" rel="noopener noreferrer">SIX: Schweizer Börse</a></li></ul>
 </section>
 
-        <section class="related"><h2>Verwandte Themen</h2><div class="rel-grid"><a class="rel" href="risikoprofil.html"><small>Investition</small><span>Risikoprofil</span></a><a class="rel" href="obligationen.html"><small>Investition</small><span>Obligationen</span></a><a class="rel" href="rebalancing.html"><small>Allokation</small><span>Rebalancing</span></a></div></section>
+        <div class="testbox"><p><strong>Sitzt das Wissen?</strong>Zehn Fragen zum Gebiet «Sparen und anlegen».</p><a class="btn" href="../test.html?bereich=geld-anlegen">Test machen</a></div>
         <nav class="pn-wrap" aria-label="Weitere Themen in diesem Bereich"><a class="pn prev" href="diversifikation.html"><small>Zurück</small>Diversifikation</a><a class="pn next" href="rebalancing.html"><small>Weiter</small>Rebalancing</a></nav>
       </article>
       <aside class="toc" aria-label="Inhalt dieser Seite">
         <p>Auf dieser Seite</p>
-        <ol><li><a href="#auf-einen-blick">Auf einen Blick</a></li><li><a href="#so-funktioniert-s">So funktioniert's</a></li><li><a href="#beispiel-wie-schlaegt-sich-jede-strategie-in-einem-schlechten-jahr">Beispiel: Wie schlägt sich jede Strategie in einem schlechten Jahr?</a></li><li><a href="#haeufige-fehler">Häufige Fehler</a></li><li><a href="#checkliste">Checkliste</a></li><li><a href="#quellen">Quellen</a></li></ol>
+        <ol><li><a href="#auf-einen-blick">Auf einen Blick</a></li><li><a href="#so-funktioniert-s">So funktioniert's</a></li><li><a href="#beispiel-wie-schlaegt-sich-jede-strategie-in-einem-schlechten-jahr">Beispiel: Wie schlägt sich jede Strategie in einem schlechten Jahr?</a></li><li><a href="#haeufige-fehler">Häufige Fehler</a></li><li><a href="#kurztest">Kurztest</a></li><li><a href="#checkliste">Checkliste</a></li><li><a href="#quellen">Quellen</a></li></ol>
       </aside>
     </div>
   </div>
@@ -102,13 +99,12 @@
   <div class="site-footer__in">
     <a class="fname" href="../index.html">Skill4Future</a>
     <span>Allgemeine Information, keine Anlage-, Steuer- oder Rechtsberatung.</span>
-    <a href="../datenschutz.html">Datenschutz: Wir speichern nichts</a>
+    <span class="fl"><a href="../ueber-uns.html">Über uns</a> <a href="../datenschutz.html">Datenschutz</a></span>
   </div>
 </footer>
 
-<script src="../assets/menu.js?v=5"></script>
-<script src="../assets/nodes.js?v=5"></script>
-<script src="../assets/page.js?v=5"></script>
-<script src="../assets/rechner.js?v=5"></script>
+<script src="../assets/nodes.js?v=6"></script>
+<script src="../assets/page.js?v=6"></script>
+<script src="../assets/rechner.js?v=6"></script>
 </body>
 </html>

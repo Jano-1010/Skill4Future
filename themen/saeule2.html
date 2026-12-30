@@ -11,9 +11,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon-192.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/site.css?v=5">
-<link rel="stylesheet" href="../assets/page.css?v=5">
-<script src="../assets/theme.js?v=5"></script>
+<link rel="stylesheet" href="../assets/site.css?v=6">
+<link rel="stylesheet" href="../assets/page.css?v=6">
+<script src="../assets/theme.js?v=6"></script>
 </head>
 <body data-id="saeule2">
 
@@ -24,18 +24,11 @@
       <img src="../assets/logo-round.png" alt="" width="44" height="44">
       <span>Skill4Future</span>
     </a>
-    <div class="menu-wrap">
-      <button class="burger" id="menuBtn" type="button" aria-label="Menü" aria-expanded="false" aria-controls="menuPanel"><i></i><i></i><i></i></button>
-      <div class="menu" id="menuPanel" hidden>
-        <a class="m-login" href="../einstieg.html">Einstieg finden</a>
-        <a class="m-link" href="../index.html#lernpfade">Lernpfade</a>
-        <a class="m-link" href="../index.html#bereiche">Bereiche</a>
-        <a class="m-link" href="../index.html#alle">Alle Themen</a>
-        <a class="m-link" href="../downloads.html">Gratis-Vorlagen</a>
-        <a class="m-link" href="../ueber-uns.html">Über uns</a>
-        <a class="m-link" href="../datenschutz.html">Datenschutz</a>
-      </div>
-    </div>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="../index.html#alle" aria-current="true">Lernen</a>
+      <a href="../test.html">Testen</a>
+      <a href="../downloads.html">Vorlagen</a>
+    </nav>
   </div>
 </header>
 
@@ -45,9 +38,8 @@
   <div class="topic-hero">
     <div class="topic-hero__in">
       <nav class="crumbs" aria-label="Pfad">
-        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../index.html#vorsorge">Vorsorge</a><span aria-hidden="true">/</span><span class="current">Säule 2 – PK</span>
+        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../lernen/vorsorge.html">Vorsorge</a><span aria-hidden="true">/</span><span class="current">Säule 2 – PK</span>
       </nav>
-      <a class="badge" href="../index.html#vorsorge">Vorsorge</a>
       <h1>Säule 2 – Pensionskasse (BVG)</h1>
       <div class="lead"><p>Die zweite Säule ist die berufliche Vorsorge, die Pensionskasse. Zusammen mit der AHV soll sie im Alter die gewohnte Lebenshaltung ermöglichen. Du sparst über deinen Arbeitgeber ein Alterskapital an und bist gleichzeitig gegen Invalidität und Tod abgesichert.</p>
 </div>
@@ -78,6 +70,11 @@
 <section class="sec" id="haeufige-fehler"><h2>Häufige Fehler</h2>
 <ul><li><strong>Freizügigkeitsguthaben vergessen:</strong> Bei Auszeit oder Stellenwechsel nicht liegen lassen. Melde die neue Anschrift und prüfe, wo dein Geld liegt.</li><li><strong>Einkauf ohne Planung:</strong> Wegen der Dreijahressperre beim Kapitalbezug lohnt sich eine Planung vor der Pensionierung.</li><li><strong>Teilzeit unterschätzen:</strong> Wegen des Koordinationsabzugs ist bei tiefen Pensen oft nur wenig versichert.</li><li><strong>Kapitalbezug ohne Plan:</strong> Wer Kapital bezieht, muss selbst mit dem Geld haushalten.</li><li><strong>Vorbezug für Wohneigentum unüberlegt:</strong> Er reduziert Rente sowie Invaliditäts- und Todesfallleistungen.</li></ul>
 </section>
+<section class="sec quizsec" id="kurztest"><h2>Kurztest</h2>
+<div class="quiz" role="group"><p class="quiz__q">Was ist die zweite Säule?</p><button type="button" class="quiz__a" data-ok="0">Das private Sparkonto</button><button type="button" class="quiz__a" data-ok="1">Die Pensionskasse über den Arbeitgeber</button><button type="button" class="quiz__a" data-ok="0">Die staatliche AHV</button><p class="quiz__why" aria-live="polite" hidden>Zusammen mit der AHV soll sie im Alter deinen gewohnten Lebensstandard ermöglichen.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Du wechselst die Stelle. Was passiert mit deinem Guthaben in der Pensionskasse?</p><button type="button" class="quiz__a" data-ok="0">Es verfällt</button><button type="button" class="quiz__a" data-ok="0">Der alte Arbeitgeber behält es</button><button type="button" class="quiz__a" data-ok="1">Es geht an die neue Pensionskasse</button><p class="quiz__why" aria-live="polite" hidden>Hast du noch keine neue Stelle, kommt es auf ein Freizügigkeitskonto.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Wer zahlt die Beiträge für die Pensionskasse?</p><button type="button" class="quiz__a" data-ok="1">Arbeitgeber und Angestellte, der Arbeitgeber mindestens die Hälfte</button><button type="button" class="quiz__a" data-ok="0">Nur die Angestellten</button><button type="button" class="quiz__a" data-ok="0">Nur der Staat</button><p class="quiz__why" aria-live="polite" hidden>Dein Anteil steht als Abzug auf der Lohnabrechnung.</p></div>
+</section>
 <section class="sec checks" id="checkliste"><h2>Checkliste</h2>
 <p class="progress" aria-live="polite"></p>
 <ul class="checklist"><li><label><input type="checkbox" autocomplete="off"><span>Ich weiss, ob ich in einer Pensionskasse versichert bin.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich habe meinen aktuellen Vorsorgeausweis gelesen.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich kenne den Umwandlungssatz meiner Kasse.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich habe geprüft, ob ein Einkauf für mich sinnvoll ist.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Bei Stellenwechsel oder Auszeit weiss ich, wo mein Guthaben liegt.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich kenne die Folgen eines Wohneigentums-Vorbezugs.</span></label></li></ul>
@@ -87,12 +84,12 @@
 <ul><li><a class="ext" href="https://www.bsv.admin.ch/dam/de/sd-web/7b0mzel2zpRw/d_neue-Betraege-2027_bf.pdf" target="_blank" rel="noopener noreferrer">Bundesamt für Sozialversicherungen: Beträge ab 1. Januar 2027</a></li><li><a class="ext" href="https://www.admin.ch/de/newnsb/8DF8zxcfvu7l" target="_blank" rel="noopener noreferrer">Bundesrat: Mindestzinssatz ab 2027</a></li><li><a class="ext" href="https://www.fedlex.admin.ch/eli/cc/1983/797_797_797/de" target="_blank" rel="noopener noreferrer">Bundesgesetz über die berufliche Vorsorge (BVG) auf Fedlex</a></li><li><a class="ext" href="https://www.bsv.admin.ch/de/altersvorsorge" target="_blank" rel="noopener noreferrer">Bundesamt für Sozialversicherungen: Altersvorsorge</a></li></ul>
 </section>
 
-        <section class="related"><h2>Verwandte Themen</h2><div class="rel-grid"><a class="rel" href="saeule1.html"><small>Vorsorge</small><span>Säule 1 – AHV</span></a><a class="rel" href="vorsorgeausweis.html"><small>Vorsorge</small><span>Vorsorgeausweis</span></a><a class="rel" href="saeule3a.html"><small>Vorsorge</small><span>Säule 3a</span></a></div></section>
+        <div class="testbox"><p><strong>Sitzt das Wissen?</strong>Zehn Fragen zum Gebiet «Vorsorge».</p><a class="btn" href="../test.html?bereich=vorsorge">Test machen</a></div>
         <nav class="pn-wrap" aria-label="Weitere Themen in diesem Bereich"><a class="pn prev" href="saeule1.html"><small>Zurück</small>Säule 1 – AHV</a><a class="pn next" href="saeule3a.html"><small>Weiter</small>Säule 3a</a></nav>
       </article>
       <aside class="toc" aria-label="Inhalt dieser Seite">
         <p>Auf dieser Seite</p>
-        <ol><li><a href="#auf-einen-blick">Auf einen Blick</a></li><li><a href="#so-funktioniert-s">So funktioniert's</a></li><li><a href="#beispiel-wie-waechst-dein-guthaben">Beispiel: Wie wächst dein Guthaben?</a></li><li><a href="#haeufige-fehler">Häufige Fehler</a></li><li><a href="#checkliste">Checkliste</a></li><li><a href="#quellen">Quellen</a></li></ol>
+        <ol><li><a href="#auf-einen-blick">Auf einen Blick</a></li><li><a href="#so-funktioniert-s">So funktioniert's</a></li><li><a href="#beispiel-wie-waechst-dein-guthaben">Beispiel: Wie wächst dein Guthaben?</a></li><li><a href="#haeufige-fehler">Häufige Fehler</a></li><li><a href="#kurztest">Kurztest</a></li><li><a href="#checkliste">Checkliste</a></li><li><a href="#quellen">Quellen</a></li></ol>
       </aside>
     </div>
   </div>
@@ -103,13 +100,12 @@
   <div class="site-footer__in">
     <a class="fname" href="../index.html">Skill4Future</a>
     <span>Allgemeine Information, keine Anlage-, Steuer- oder Rechtsberatung.</span>
-    <a href="../datenschutz.html">Datenschutz: Wir speichern nichts</a>
+    <span class="fl"><a href="../ueber-uns.html">Über uns</a> <a href="../datenschutz.html">Datenschutz</a></span>
   </div>
 </footer>
 
-<script src="../assets/menu.js?v=5"></script>
-<script src="../assets/nodes.js?v=5"></script>
-<script src="../assets/page.js?v=5"></script>
-<script src="../assets/rechner.js?v=5"></script>
+<script src="../assets/nodes.js?v=6"></script>
+<script src="../assets/page.js?v=6"></script>
+<script src="../assets/rechner.js?v=6"></script>
 </body>
 </html>

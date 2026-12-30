@@ -49,6 +49,23 @@ Das ist eine Näherung zur Veranschaulichung, die tatsächliche Berechnung läuf
 - **Frühpensionierung unterschätzen:** Ein Vorbezug kürzt die Rente lebenslang.
 - **Die AHV überschätzen:** Sie deckt den Existenzbedarf, nicht den gewohnten Lebensstandard. Mehr dazu unter [Vorsorgelücken](thema:vorsorgeluecke).
 
+## Kurztest
+? Ab wann zahlen Lernende AHV-Beiträge?
+- Ab dem ersten Lehrtag
++ Ab dem 1. Januar nach dem 17. Geburtstag
+- Ab dem 25. Geburtstag
+= Wer nicht arbeitet, zahlt ab dem 1. Januar nach dem 20. Geburtstag.
+? Wie viele Beitragsjahre brauchst du für die volle AHV-Rente?
+- 30
+- 40
++ 44
+= Jedes fehlende Jahr kürzt die Rente lebenslang.
+? Wer bezahlt die AHV-Renten von heute?
++ Vor allem die Menschen, die heute arbeiten
+- Jede Person aus ihrem eigenen Sparkonto
+- Die Krankenkassen
+= Das heisst Umlageverfahren.
+
 ## Checkliste
 - [ ] Ich habe einen aktuellen IK-Auszug bei der Ausgleichskasse bestellt.
 - [ ] Ich habe geprüft, ob Beitragsjahre fehlen und ob ich sie nachzahlen kann.

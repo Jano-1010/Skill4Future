@@ -47,6 +47,23 @@ Bei gleichbleibendem Lohn kommen über die 40 Jahre rund **CHF 215'600** zusamme
 - **Kapitalbezug ohne Plan:** Wer Kapital bezieht, muss selbst mit dem Geld haushalten.
 - **Vorbezug für Wohneigentum unüberlegt:** Er reduziert Rente sowie Invaliditäts- und Todesfallleistungen.
 
+## Kurztest
+? Was ist die zweite Säule?
+- Das private Sparkonto
++ Die Pensionskasse über den Arbeitgeber
+- Die staatliche AHV
+= Zusammen mit der AHV soll sie im Alter deinen gewohnten Lebensstandard ermöglichen.
+? Du wechselst die Stelle. Was passiert mit deinem Guthaben in der Pensionskasse?
+- Es verfällt
+- Der alte Arbeitgeber behält es
++ Es geht an die neue Pensionskasse
+= Hast du noch keine neue Stelle, kommt es auf ein Freizügigkeitskonto.
+? Wer zahlt die Beiträge für die Pensionskasse?
++ Arbeitgeber und Angestellte, der Arbeitgeber mindestens die Hälfte
+- Nur die Angestellten
+- Nur der Staat
+= Dein Anteil steht als Abzug auf der Lohnabrechnung.
+
 ## Checkliste
 - [ ] Ich weiss, ob ich in einer Pensionskasse versichert bin.
 - [ ] Ich habe meinen aktuellen Vorsorgeausweis gelesen.

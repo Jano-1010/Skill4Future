@@ -42,6 +42,23 @@ Verdienst du mehr als CHF 148'200, ist der darüber liegende Teil nicht versiche
 - **Taggeld nicht beachten:** Das Taggeld beträgt 80 %, nicht 100 %. Plane diese Lücke bei knappen Budgets.
 - **Wagnisse unterschätzen:** Bei besonders gefährlichen Tätigkeiten kann der Versicherer Geldleistungen kürzen oder verweigern.
 
+## Kurztest
+? Ab wie vielen Stunden pro Woche bist du auch für Unfälle in der Freizeit über den Arbeitgeber versichert?
+- Ab 2 Stunden
++ Ab 8 Stunden
+- Ab 42 Stunden
+= Die Stunden gelten beim gleichen Arbeitgeber.
+? Du arbeitest 100 %. Was kannst du bei der Krankenkasse sparen?
++ Die Unfalldeckung
+- Die ganze Grundversicherung
+- Den Selbstbehalt
+= Du bist über den Arbeitgeber versichert und würdest sonst doppelt zahlen.
+? Du kündigst und gehst drei Monate auf Reisen. Wie lange läuft der Unfallschutz noch?
+- Drei Monate
+- Er endet am letzten Arbeitstag
++ 31 Tage
+= Mit einer Abredeversicherung kannst du ihn verlängern. Schliesse sie vor Ablauf der 31 Tage ab.
+
 ## Checkliste
 - [ ] Ich weiss, wie viele Stunden pro Woche ich beim gleichen Arbeitgeber arbeite.
 - [ ] Bei weniger als 8 Stunden ist die Unfalldeckung in meiner Krankenkasse eingeschlossen.

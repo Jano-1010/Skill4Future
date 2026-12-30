@@ -11,9 +11,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon-192.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/site.css?v=5">
-<link rel="stylesheet" href="../assets/page.css?v=5">
-<script src="../assets/theme.js?v=5"></script>
+<link rel="stylesheet" href="../assets/site.css?v=6">
+<link rel="stylesheet" href="../assets/page.css?v=6">
+<script src="../assets/theme.js?v=6"></script>
 </head>
 <body data-id="unfall-uvg">
 
@@ -24,18 +24,11 @@
       <img src="../assets/logo-round.png" alt="" width="44" height="44">
       <span>Skill4Future</span>
     </a>
-    <div class="menu-wrap">
-      <button class="burger" id="menuBtn" type="button" aria-label="Menü" aria-expanded="false" aria-controls="menuPanel"><i></i><i></i><i></i></button>
-      <div class="menu" id="menuPanel" hidden>
-        <a class="m-login" href="../einstieg.html">Einstieg finden</a>
-        <a class="m-link" href="../index.html#lernpfade">Lernpfade</a>
-        <a class="m-link" href="../index.html#bereiche">Bereiche</a>
-        <a class="m-link" href="../index.html#alle">Alle Themen</a>
-        <a class="m-link" href="../downloads.html">Gratis-Vorlagen</a>
-        <a class="m-link" href="../ueber-uns.html">Über uns</a>
-        <a class="m-link" href="../datenschutz.html">Datenschutz</a>
-      </div>
-    </div>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="../index.html#alle" aria-current="true">Lernen</a>
+      <a href="../test.html">Testen</a>
+      <a href="../downloads.html">Vorlagen</a>
+    </nav>
   </div>
 </header>
 
@@ -45,9 +38,8 @@
   <div class="topic-hero">
     <div class="topic-hero__in">
       <nav class="crumbs" aria-label="Pfad">
-        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../index.html#versicherung">Versicherung</a><span aria-hidden="true">/</span><span class="current">Unfall (UVG)</span>
+        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../lernen/versicherungen.html">Versicherungen</a><span aria-hidden="true">/</span><span class="current">Unfall (UVG)</span>
       </nav>
-      <a class="badge" href="../index.html#versicherung">Versicherung</a>
       <h1>Unfallversicherung (UVG/NBU)</h1>
       <div class="lead"><p>Wer in der Schweiz angestellt ist, ist über den Arbeitgeber gegen Unfälle versichert. Das Unfallversicherungsgesetz (UVG) unterscheidet Berufsunfälle (BU) und Nichtberufsunfälle (NBU), das sind Unfälle in der Freizeit. Ob du bei Freizeitunfällen versichert bist, hängt von deinem Arbeitspensum ab.</p>
 </div>
@@ -77,6 +69,11 @@
 <section class="sec" id="haeufige-fehler"><h2>Häufige Fehler</h2>
 <ul><li><strong>Unfalldeckung in der Krankenkasse vergessen:</strong> Wer weniger als acht Stunden arbeitet und sie abgewählt hat, hat eine Lücke.</li><li><strong>Unfalldeckung doppelt bezahlen:</strong> Wer über den Arbeitgeber versichert ist, kann die Unfalldeckung bei der Kasse abwählen.</li><li><strong>Auszeit ohne Abredeversicherung:</strong> Nach 31 Tagen ohne Lohn ist der Unfallschutz weg. Das gilt etwa bei einer längeren Reise.</li><li><strong>Taggeld nicht beachten:</strong> Das Taggeld beträgt 80 %, nicht 100 %. Plane diese Lücke bei knappen Budgets.</li><li><strong>Wagnisse unterschätzen:</strong> Bei besonders gefährlichen Tätigkeiten kann der Versicherer Geldleistungen kürzen oder verweigern.</li></ul>
 </section>
+<section class="sec quizsec" id="kurztest"><h2>Kurztest</h2>
+<div class="quiz" role="group"><p class="quiz__q">Ab wie vielen Stunden pro Woche bist du auch für Unfälle in der Freizeit über den Arbeitgeber versichert?</p><button type="button" class="quiz__a" data-ok="0">Ab 2 Stunden</button><button type="button" class="quiz__a" data-ok="1">Ab 8 Stunden</button><button type="button" class="quiz__a" data-ok="0">Ab 42 Stunden</button><p class="quiz__why" aria-live="polite" hidden>Die Stunden gelten beim gleichen Arbeitgeber.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Du arbeitest 100 %. Was kannst du bei der Krankenkasse sparen?</p><button type="button" class="quiz__a" data-ok="1">Die Unfalldeckung</button><button type="button" class="quiz__a" data-ok="0">Die ganze Grundversicherung</button><button type="button" class="quiz__a" data-ok="0">Den Selbstbehalt</button><p class="quiz__why" aria-live="polite" hidden>Du bist über den Arbeitgeber versichert und würdest sonst doppelt zahlen.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Du kündigst und gehst drei Monate auf Reisen. Wie lange läuft der Unfallschutz noch?</p><button type="button" class="quiz__a" data-ok="0">Drei Monate</button><button type="button" class="quiz__a" data-ok="0">Er endet am letzten Arbeitstag</button><button type="button" class="quiz__a" data-ok="1">31 Tage</button><p class="quiz__why" aria-live="polite" hidden>Mit einer Abredeversicherung kannst du ihn verlängern. Schliesse sie vor Ablauf der 31 Tage ab.</p></div>
+</section>
 <section class="sec checks" id="checkliste"><h2>Checkliste</h2>
 <p class="progress" aria-live="polite"></p>
 <ul class="checklist"><li><label><input type="checkbox" autocomplete="off"><span>Ich weiss, wie viele Stunden pro Woche ich beim gleichen Arbeitgeber arbeite.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Bei weniger als 8 Stunden ist die Unfalldeckung in meiner Krankenkasse eingeschlossen.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Bei 8 oder mehr Stunden habe ich sie in der Krankenkasse abgewählt.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich kenne die 31-Tage-Regel für Auszeiten.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Bei einer längeren Auszeit habe ich eine Abredeversicherung geprüft.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Als Selbstständige oder Selbstständiger habe ich eine Taggeld-Lösung.</span></label></li></ul>
@@ -86,12 +83,12 @@
 <ul><li><a class="ext" href="https://www.fedlex.admin.ch/eli/cc/1982/1676_1676_1676/de" target="_blank" rel="noopener noreferrer">Unfallversicherungsgesetz (UVG) auf Fedlex</a></li><li><a class="ext" href="https://www.suva.ch/" target="_blank" rel="noopener noreferrer">Suva: Informationen zur obligatorischen Unfallversicherung</a></li><li><a class="ext" href="https://www.bsv.admin.ch/" target="_blank" rel="noopener noreferrer">Bundesamt für Sozialversicherungen</a></li></ul>
 </section>
 
-        <section class="related"><h2>Verwandte Themen</h2><div class="rel-grid"><a class="rel" href="kvg-grundversicherung.html"><small>Versicherung</small><span>Krankenkasse</span></a><a class="rel" href="saeule1.html"><small>Vorsorge</small><span>Säule 1 – AHV</span></a></div></section>
+        <div class="testbox"><p><strong>Sitzt das Wissen?</strong>Zehn Fragen zum Gebiet «Versicherungen».</p><a class="btn" href="../test.html?bereich=versicherungen">Test machen</a></div>
         <nav class="pn-wrap" aria-label="Weitere Themen in diesem Bereich"><a class="pn prev" href="hausrat.html"><small>Zurück</small>Hausrat</a><a class="pn next" href="rechtsschutz.html"><small>Weiter</small>Rechtsschutz</a></nav>
       </article>
       <aside class="toc" aria-label="Inhalt dieser Seite">
         <p>Auf dieser Seite</p>
-        <ol><li><a href="#auf-einen-blick">Auf einen Blick</a></li><li><a href="#so-funktioniert-s">So funktioniert's</a></li><li><a href="#beispiel-skiunfall-in-der-freizeit">Beispiel: Skiunfall in der Freizeit</a></li><li><a href="#haeufige-fehler">Häufige Fehler</a></li><li><a href="#checkliste">Checkliste</a></li><li><a href="#quellen">Quellen</a></li></ol>
+        <ol><li><a href="#auf-einen-blick">Auf einen Blick</a></li><li><a href="#so-funktioniert-s">So funktioniert's</a></li><li><a href="#beispiel-skiunfall-in-der-freizeit">Beispiel: Skiunfall in der Freizeit</a></li><li><a href="#haeufige-fehler">Häufige Fehler</a></li><li><a href="#kurztest">Kurztest</a></li><li><a href="#checkliste">Checkliste</a></li><li><a href="#quellen">Quellen</a></li></ol>
       </aside>
     </div>
   </div>
@@ -102,13 +99,12 @@
   <div class="site-footer__in">
     <a class="fname" href="../index.html">Skill4Future</a>
     <span>Allgemeine Information, keine Anlage-, Steuer- oder Rechtsberatung.</span>
-    <a href="../datenschutz.html">Datenschutz: Wir speichern nichts</a>
+    <span class="fl"><a href="../ueber-uns.html">Über uns</a> <a href="../datenschutz.html">Datenschutz</a></span>
   </div>
 </footer>
 
-<script src="../assets/menu.js?v=5"></script>
-<script src="../assets/nodes.js?v=5"></script>
-<script src="../assets/page.js?v=5"></script>
-<script src="../assets/rechner.js?v=5"></script>
+<script src="../assets/nodes.js?v=6"></script>
+<script src="../assets/page.js?v=6"></script>
+<script src="../assets/rechner.js?v=6"></script>
 </body>
 </html>

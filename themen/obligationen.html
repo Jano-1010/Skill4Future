@@ -11,9 +11,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon-192.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/site.css?v=5">
-<link rel="stylesheet" href="../assets/page.css?v=5">
-<script src="../assets/theme.js?v=5"></script>
+<link rel="stylesheet" href="../assets/site.css?v=6">
+<link rel="stylesheet" href="../assets/page.css?v=6">
+<script src="../assets/theme.js?v=6"></script>
 </head>
 <body data-id="obligationen">
 
@@ -24,18 +24,11 @@
       <img src="../assets/logo-round.png" alt="" width="44" height="44">
       <span>Skill4Future</span>
     </a>
-    <div class="menu-wrap">
-      <button class="burger" id="menuBtn" type="button" aria-label="Menü" aria-expanded="false" aria-controls="menuPanel"><i></i><i></i><i></i></button>
-      <div class="menu" id="menuPanel" hidden>
-        <a class="m-login" href="../einstieg.html">Einstieg finden</a>
-        <a class="m-link" href="../index.html#lernpfade">Lernpfade</a>
-        <a class="m-link" href="../index.html#bereiche">Bereiche</a>
-        <a class="m-link" href="../index.html#alle">Alle Themen</a>
-        <a class="m-link" href="../downloads.html">Gratis-Vorlagen</a>
-        <a class="m-link" href="../ueber-uns.html">Über uns</a>
-        <a class="m-link" href="../datenschutz.html">Datenschutz</a>
-      </div>
-    </div>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="../index.html#alle" aria-current="true">Lernen</a>
+      <a href="../test.html">Testen</a>
+      <a href="../downloads.html">Vorlagen</a>
+    </nav>
   </div>
 </header>
 
@@ -45,13 +38,12 @@
   <div class="topic-hero">
     <div class="topic-hero__in">
       <nav class="crumbs" aria-label="Pfad">
-        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../index.html#investition">Investition</a><span aria-hidden="true">/</span><span class="current">Obligationen</span>
+        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../lernen/geld-anlegen.html">Sparen und anlegen</a><span aria-hidden="true">/</span><span class="current">Obligationen</span>
       </nav>
-      <a class="badge" href="../index.html#investition">Investition</a>
       <h1>Obligationen</h1>
       <div class="lead"><p>Mit einer Obligation leihst du einem Staat oder Unternehmen Geld. Dafür erhältst du über die Laufzeit einen festen Zins und am Ende deinen Einsatz zurück. Obligationen gelten als weniger schwankungsanfällig als Aktien und stabilisieren oft ein Portfolio.</p>
 </div>
-      <p class="meta">Lesezeit ca. 3 Min. · Stand Oktober 2026</p>
+      <p class="meta">Lesezeit ca. 4 Min. · Stand Oktober 2026</p>
     </div>
   </div>
 
@@ -77,6 +69,11 @@
 <section class="sec" id="haeufige-fehler"><h2>Häufige Fehler</h2>
 <ul><li><strong>Nur auf die höchste Rendite schauen:</strong> Hohe Zinsen sind meist die Entschädigung für höheres Ausfallrisiko.</li><li><strong>Laufzeit ignorieren:</strong> Lange Laufzeiten sind empfindlicher auf Zinsänderungen.</li><li><strong>Schuldner nicht prüfen:</strong> Frag nach Rating und Zahlungsfähigkeit.</li><li><strong>Fremdwährungsrisiko übersehen:</strong> Wechselkursverluste können den Zins aufzehren.</li><li><strong>Verrechnungssteuer vergessen:</strong> Nicht deklarierte Zinsen führen zu Nachsteuern.</li></ul>
 </section>
+<section class="sec quizsec" id="kurztest"><h2>Kurztest</h2>
+<div class="quiz" role="group"><p class="quiz__q">Was machst du, wenn du eine Obligation kaufst?</p><button type="button" class="quiz__a" data-ok="0">Du wirst Mitbesitzer einer Firma</button><button type="button" class="quiz__a" data-ok="1">Du leihst einem Staat oder einer Firma Geld</button><button type="button" class="quiz__a" data-ok="0">Du versicherst dein Vermögen</button><p class="quiz__why" aria-live="polite" hidden>Dafür erhältst du Zins und am Ende dein Geld zurück, wenn der Schuldner zahlen kann.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Die Zinsen am Markt steigen. Was passiert mit dem Kurs deiner Obligation?</p><button type="button" class="quiz__a" data-ok="1">Er sinkt</button><button type="button" class="quiz__a" data-ok="0">Er steigt</button><button type="button" class="quiz__a" data-ok="0">Er bleibt immer gleich</button><p class="quiz__why" aria-live="polite" hidden>Neue Obligationen bieten mehr Zins, darum ist deine weniger gefragt.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Eine Firma bietet auffällig hohen Zins. Was bedeutet das meist?</p><button type="button" class="quiz__a" data-ok="0">Die Firma ist besonders sicher</button><button type="button" class="quiz__a" data-ok="0">Die Bank zahlt mit</button><button type="button" class="quiz__a" data-ok="1">Das Risiko eines Ausfalls ist höher</button><p class="quiz__why" aria-live="polite" hidden>Hoher Zins ist die Entschädigung für mehr Risiko.</p></div>
+</section>
 <section class="sec checks" id="checkliste"><h2>Checkliste</h2>
 <p class="progress" aria-live="polite"></p>
 <ul class="checklist"><li><label><input type="checkbox" autocomplete="off"><span>Ich weiss, wer der Schuldner ist und wie gut seine Bonität ist.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich kenne Laufzeit, Coupon und Rendite.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich habe geprüft, ob ich die Obligation bis zum Ende halten kann.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich kenne das Währungsrisiko.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich deklariere Zinsen in der Steuererklärung.</span></label></li></ul>
@@ -86,12 +83,12 @@
 <ul><li><a class="ext" href="https://www.snb.ch/de" target="_blank" rel="noopener noreferrer">Schweizerische Nationalbank SNB</a></li><li><a class="ext" href="https://www.efv.admin.ch/" target="_blank" rel="noopener noreferrer">Eidgenössische Finanzverwaltung: Schuldenmanagement des Bundes</a></li><li><a class="ext" href="https://www.estv2.admin.ch/stp/ds/d-eidgenoessische-verrechnungssteuer-de.pdf" target="_blank" rel="noopener noreferrer">Eidgenössische Steuerverwaltung: Verrechnungssteuer</a></li></ul>
 </section>
 
-        <section class="related"><h2>Verwandte Themen</h2><div class="rel-grid"><a class="rel" href="anlageklassen.html"><small>Allokation</small><span>Anlageklassen</span></a><a class="rel" href="strategien.html"><small>Allokation</small><span>Strategien</span></a></div></section>
+        <div class="testbox"><p><strong>Sitzt das Wissen?</strong>Zehn Fragen zum Gebiet «Sparen und anlegen».</p><a class="btn" href="../test.html?bereich=geld-anlegen">Test machen</a></div>
         <nav class="pn-wrap" aria-label="Weitere Themen in diesem Bereich"><a class="pn prev" href="aktien.html"><small>Zurück</small>Aktien</a><a class="pn next" href="immobilien.html"><small>Weiter</small>Immobilien</a></nav>
       </article>
       <aside class="toc" aria-label="Inhalt dieser Seite">
         <p>Auf dieser Seite</p>
-        <ol><li><a href="#auf-einen-blick">Auf einen Blick</a></li><li><a href="#so-funktioniert-s">So funktioniert's</a></li><li><a href="#beispiel-wenn-die-zinsen-steigen-oder-sinken">Beispiel: Wenn die Zinsen steigen oder sinken</a></li><li><a href="#haeufige-fehler">Häufige Fehler</a></li><li><a href="#checkliste">Checkliste</a></li><li><a href="#quellen">Quellen</a></li></ol>
+        <ol><li><a href="#auf-einen-blick">Auf einen Blick</a></li><li><a href="#so-funktioniert-s">So funktioniert's</a></li><li><a href="#beispiel-wenn-die-zinsen-steigen-oder-sinken">Beispiel: Wenn die Zinsen steigen oder sinken</a></li><li><a href="#haeufige-fehler">Häufige Fehler</a></li><li><a href="#kurztest">Kurztest</a></li><li><a href="#checkliste">Checkliste</a></li><li><a href="#quellen">Quellen</a></li></ol>
       </aside>
     </div>
   </div>
@@ -102,13 +99,12 @@
   <div class="site-footer__in">
     <a class="fname" href="../index.html">Skill4Future</a>
     <span>Allgemeine Information, keine Anlage-, Steuer- oder Rechtsberatung.</span>
-    <a href="../datenschutz.html">Datenschutz: Wir speichern nichts</a>
+    <span class="fl"><a href="../ueber-uns.html">Über uns</a> <a href="../datenschutz.html">Datenschutz</a></span>
   </div>
 </footer>
 
-<script src="../assets/menu.js?v=5"></script>
-<script src="../assets/nodes.js?v=5"></script>
-<script src="../assets/page.js?v=5"></script>
-<script src="../assets/rechner.js?v=5"></script>
+<script src="../assets/nodes.js?v=6"></script>
+<script src="../assets/page.js?v=6"></script>
+<script src="../assets/rechner.js?v=6"></script>
 </body>
 </html>

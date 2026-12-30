@@ -11,9 +11,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon-192.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/site.css?v=5">
-<link rel="stylesheet" href="../assets/page.css?v=5">
-<script src="../assets/theme.js?v=5"></script>
+<link rel="stylesheet" href="../assets/site.css?v=6">
+<link rel="stylesheet" href="../assets/page.css?v=6">
+<script src="../assets/theme.js?v=6"></script>
 </head>
 <body data-id="asset-allocation">
 
@@ -24,18 +24,11 @@
       <img src="../assets/logo-round.png" alt="" width="44" height="44">
       <span>Skill4Future</span>
     </a>
-    <div class="menu-wrap">
-      <button class="burger" id="menuBtn" type="button" aria-label="Menü" aria-expanded="false" aria-controls="menuPanel"><i></i><i></i><i></i></button>
-      <div class="menu" id="menuPanel" hidden>
-        <a class="m-login" href="../einstieg.html">Einstieg finden</a>
-        <a class="m-link" href="../index.html#lernpfade">Lernpfade</a>
-        <a class="m-link" href="../index.html#bereiche">Bereiche</a>
-        <a class="m-link" href="../index.html#alle">Alle Themen</a>
-        <a class="m-link" href="../downloads.html">Gratis-Vorlagen</a>
-        <a class="m-link" href="../ueber-uns.html">Über uns</a>
-        <a class="m-link" href="../datenschutz.html">Datenschutz</a>
-      </div>
-    </div>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="../index.html#alle" aria-current="true">Lernen</a>
+      <a href="../test.html">Testen</a>
+      <a href="../downloads.html">Vorlagen</a>
+    </nav>
   </div>
 </header>
 
@@ -45,13 +38,12 @@
   <div class="topic-hero">
     <div class="topic-hero__in">
       <nav class="crumbs" aria-label="Pfad">
-        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../index.html#allokation">Allokation</a><span aria-hidden="true">/</span><span class="current">Asset Allocation</span>
+        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../lernen/geld-anlegen.html">Sparen und anlegen</a><span aria-hidden="true">/</span><span class="current">Asset Allocation</span>
       </nav>
-      <a class="badge" href="../index.html#allokation">Vermögensallokation</a>
       <h1>Was ist Asset Allocation?</h1>
       <div class="lead"><p>Asset Allocation heisst, dein Vermögen bewusst auf verschiedene Anlageklassen aufzuteilen, statt alles auf eine Anlage zu setzen. Weil sich die Klassen unterschiedlich entwickeln, gleichen sich Schwankungen teilweise aus. Zuerst entscheidest du über die Aufteilung, danach über die Produkte.</p>
 </div>
-      <p class="meta">Lesezeit ca. 3 Min. · Stand Oktober 2026</p>
+      <p class="meta">Lesezeit ca. 4 Min. · Stand Oktober 2026</p>
     </div>
   </div>
 
@@ -78,6 +70,11 @@
 <section class="sec" id="haeufige-fehler"><h2>Häufige Fehler</h2>
 <ul><li><strong>Erst das Produkt, dann der Plan:</strong> Zuerst kommen Ziele und Aufteilung, dann die Auswahl.</li><li><strong>Viele Fonds mit gleichem Inhalt:</strong> Anzahl der Produkte ist keine Streuung.</li><li><strong>Die Allokation nie festlegen:</strong> Wer keinen Plan hat, reagiert auf Schlagzeilen.</li><li><strong>Dem letzten Gewinner nachlaufen:</strong> Die beste Klasse des Vorjahres ist selten die beste des nächsten.</li><li><strong>Den Zeithorizont ausser Acht lassen:</strong> Kurzfristiges Geld gehört nicht in schwankende Anlagen.</li></ul>
 </section>
+<section class="sec quizsec" id="kurztest"><h2>Kurztest</h2>
+<div class="quiz" role="group"><p class="quiz__q">Was legst du beim Anlegen zuerst fest?</p><button type="button" class="quiz__a" data-ok="0">Das beste Produkt</button><button type="button" class="quiz__a" data-ok="1">Ziele und Aufteilung</button><button type="button" class="quiz__a" data-ok="0">Den günstigsten Kaufzeitpunkt</button><p class="quiz__why" aria-live="polite" hidden>Zuerst der Plan, dann das Produkt.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Aktien fallen um 30 %. Welches Portfolio verliert am meisten?</p><button type="button" class="quiz__a" data-ok="1">80 % Aktien, 20 % Obligationen</button><button type="button" class="quiz__a" data-ok="0">40 % Aktien, 60 % Obligationen</button><button type="button" class="quiz__a" data-ok="0">20 % Aktien, 80 % Obligationen</button><p class="quiz__why" aria-live="polite" hidden>Der Aktienanteil bestimmt, wie stark dich ein schlechtes Jahr trifft.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Du hast vier Fonds, die alle dieselben Titel enthalten. Bist du gut gestreut?</p><button type="button" class="quiz__a" data-ok="0">Ja, vier Fonds reichen</button><button type="button" class="quiz__a" data-ok="0">Ja, wenn sie von verschiedenen Banken sind</button><button type="button" class="quiz__a" data-ok="1">Nein, der Inhalt ist derselbe</button><p class="quiz__why" aria-live="polite" hidden>Es zählt, was in den Produkten steckt, nicht wie viele du hast.</p></div>
+</section>
 <section class="sec checks" id="checkliste"><h2>Checkliste</h2>
 <p class="progress" aria-live="polite"></p>
 <ul class="checklist"><li><label><input type="checkbox" autocomplete="off"><span>Ich habe meine Anlageziele und deren Zeithorizont aufgeschrieben.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich kenne mein Risikoprofil.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich habe eine Zielaufteilung in Prozent festgelegt.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Meine Produkte folgen dieser Aufteilung.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich prüfe die Aufteilung mindestens einmal im Jahr.</span></label></li></ul>
@@ -87,12 +84,12 @@
 <ul><li><a class="ext" href="https://www.finma.ch/de/" target="_blank" rel="noopener noreferrer">FINMA: Anlegerschutz</a></li><li><a class="ext" href="https://www.swissbanking.ch/de" target="_blank" rel="noopener noreferrer">Schweizerische Bankiervereinigung</a></li><li><a class="ext" href="https://www.six-group.com/de/home.html" target="_blank" rel="noopener noreferrer">SIX: Schweizer Börse</a></li></ul>
 </section>
 
-        <section class="related"><h2>Verwandte Themen</h2><div class="rel-grid"><a class="rel" href="anlageklassen.html"><small>Allokation</small><span>Anlageklassen</span></a><a class="rel" href="strategien.html"><small>Allokation</small><span>Strategien</span></a><a class="rel" href="risikoprofil.html"><small>Investition</small><span>Risikoprofil</span></a></div></section>
+        <div class="testbox"><p><strong>Sitzt das Wissen?</strong>Zehn Fragen zum Gebiet «Sparen und anlegen».</p><a class="btn" href="../test.html?bereich=geld-anlegen">Test machen</a></div>
         <nav class="pn-wrap" aria-label="Weitere Themen in diesem Bereich"><span></span><a class="pn next" href="anlageklassen.html"><small>Weiter</small>Anlageklassen</a></nav>
       </article>
       <aside class="toc" aria-label="Inhalt dieser Seite">
         <p>Auf dieser Seite</p>
-        <ol><li><a href="#auf-einen-blick">Auf einen Blick</a></li><li><a href="#so-funktioniert-s">So funktioniert's</a></li><li><a href="#beispiel-gleiche-anlagen-anderes-ergebnis">Beispiel: Gleiche Anlagen, anderes Ergebnis</a></li><li><a href="#haeufige-fehler">Häufige Fehler</a></li><li><a href="#checkliste">Checkliste</a></li><li><a href="#quellen">Quellen</a></li></ol>
+        <ol><li><a href="#auf-einen-blick">Auf einen Blick</a></li><li><a href="#so-funktioniert-s">So funktioniert's</a></li><li><a href="#beispiel-gleiche-anlagen-anderes-ergebnis">Beispiel: Gleiche Anlagen, anderes Ergebnis</a></li><li><a href="#haeufige-fehler">Häufige Fehler</a></li><li><a href="#kurztest">Kurztest</a></li><li><a href="#checkliste">Checkliste</a></li><li><a href="#quellen">Quellen</a></li></ol>
       </aside>
     </div>
   </div>
@@ -103,13 +100,12 @@
   <div class="site-footer__in">
     <a class="fname" href="../index.html">Skill4Future</a>
     <span>Allgemeine Information, keine Anlage-, Steuer- oder Rechtsberatung.</span>
-    <a href="../datenschutz.html">Datenschutz: Wir speichern nichts</a>
+    <span class="fl"><a href="../ueber-uns.html">Über uns</a> <a href="../datenschutz.html">Datenschutz</a></span>
   </div>
 </footer>
 
-<script src="../assets/menu.js?v=5"></script>
-<script src="../assets/nodes.js?v=5"></script>
-<script src="../assets/page.js?v=5"></script>
-<script src="../assets/rechner.js?v=5"></script>
+<script src="../assets/nodes.js?v=6"></script>
+<script src="../assets/page.js?v=6"></script>
+<script src="../assets/rechner.js?v=6"></script>
 </body>
 </html>

@@ -46,6 +46,23 @@ Die gleichen Anlagen führen je nach Aufteilung zu völlig verschiedenen Ergebni
 - **Dem letzten Gewinner nachlaufen:** Die beste Klasse des Vorjahres ist selten die beste des nächsten.
 - **Den Zeithorizont ausser Acht lassen:** Kurzfristiges Geld gehört nicht in schwankende Anlagen.
 
+## Kurztest
+? Was legst du beim Anlegen zuerst fest?
+- Das beste Produkt
++ Ziele und Aufteilung
+- Den günstigsten Kaufzeitpunkt
+= Zuerst der Plan, dann das Produkt.
+? Aktien fallen um 30 %. Welches Portfolio verliert am meisten?
++ 80 % Aktien, 20 % Obligationen
+- 40 % Aktien, 60 % Obligationen
+- 20 % Aktien, 80 % Obligationen
+= Der Aktienanteil bestimmt, wie stark dich ein schlechtes Jahr trifft.
+? Du hast vier Fonds, die alle dieselben Titel enthalten. Bist du gut gestreut?
+- Ja, vier Fonds reichen
+- Ja, wenn sie von verschiedenen Banken sind
++ Nein, der Inhalt ist derselbe
+= Es zählt, was in den Produkten steckt, nicht wie viele du hast.
+
 ## Checkliste
 - [ ] Ich habe meine Anlageziele und deren Zeithorizont aufgeschrieben.
 - [ ] Ich kenne mein Risikoprofil.

@@ -11,9 +11,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon-192.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/site.css?v=5">
-<link rel="stylesheet" href="../assets/page.css?v=5">
-<script src="../assets/theme.js?v=5"></script>
+<link rel="stylesheet" href="../assets/site.css?v=6">
+<link rel="stylesheet" href="../assets/page.css?v=6">
+<script src="../assets/theme.js?v=6"></script>
 </head>
 <body data-id="anlageklassen">
 
@@ -24,18 +24,11 @@
       <img src="../assets/logo-round.png" alt="" width="44" height="44">
       <span>Skill4Future</span>
     </a>
-    <div class="menu-wrap">
-      <button class="burger" id="menuBtn" type="button" aria-label="Menü" aria-expanded="false" aria-controls="menuPanel"><i></i><i></i><i></i></button>
-      <div class="menu" id="menuPanel" hidden>
-        <a class="m-login" href="../einstieg.html">Einstieg finden</a>
-        <a class="m-link" href="../index.html#lernpfade">Lernpfade</a>
-        <a class="m-link" href="../index.html#bereiche">Bereiche</a>
-        <a class="m-link" href="../index.html#alle">Alle Themen</a>
-        <a class="m-link" href="../downloads.html">Gratis-Vorlagen</a>
-        <a class="m-link" href="../ueber-uns.html">Über uns</a>
-        <a class="m-link" href="../datenschutz.html">Datenschutz</a>
-      </div>
-    </div>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="../index.html#alle" aria-current="true">Lernen</a>
+      <a href="../test.html">Testen</a>
+      <a href="../downloads.html">Vorlagen</a>
+    </nav>
   </div>
 </header>
 
@@ -45,13 +38,12 @@
   <div class="topic-hero">
     <div class="topic-hero__in">
       <nav class="crumbs" aria-label="Pfad">
-        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../index.html#allokation">Allokation</a><span aria-hidden="true">/</span><span class="current">Anlageklassen</span>
+        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../lernen/geld-anlegen.html">Sparen und anlegen</a><span aria-hidden="true">/</span><span class="current">Anlageklassen</span>
       </nav>
-      <a class="badge" href="../index.html#allokation">Vermögensallokation</a>
       <h1>Anlageklassen im Überblick</h1>
       <div class="lead"><p>Eine Anlageklasse ist eine Gruppe von Anlagen mit ähnlichen Eigenschaften. Die wichtigsten sind Liquidität, Obligationen, Aktien, Immobilien sowie Edelmetalle wie Gold. Jede Klasse hat ein eigenes Verhältnis von Ertragschance, Schwankung und Verfügbarkeit.</p>
 </div>
-      <p class="meta">Lesezeit ca. 3 Min. · Stand Oktober 2026</p>
+      <p class="meta">Lesezeit ca. 4 Min. · Stand Oktober 2026</p>
     </div>
   </div>
 
@@ -78,6 +70,11 @@
 <section class="sec" id="haeufige-fehler"><h2>Häufige Fehler</h2>
 <ul><li><strong>Gold oder Krypto als Kern:</strong> Sie liefern keinen laufenden Ertrag und schwanken stark.</li><li><strong>Liquiditätsrisiko bei Immobilienfonds übersehen:</strong> Bei Marktstress kann der Verkauf länger dauern.</li><li><strong>Fremdwährungsrisiken ignorieren:</strong> Auslandsanlagen schwanken auch mit dem Wechselkurs.</li><li><strong>Nur auf die letzte Rendite schauen:</strong> Eine Klasse, die gerade gut läuft, kann bald zurückfallen.</li><li><strong>Zu viel Liquidität langfristig:</strong> Teuerung schmälert die Kaufkraft.</li></ul>
 </section>
+<section class="sec quizsec" id="kurztest"><h2>Kurztest</h2>
+<div class="quiz" role="group"><p class="quiz__q">Du brauchst das Geld in einem Jahr für die Ferien. Wo ist es am besten aufgehoben?</p><button type="button" class="quiz__a" data-ok="0">In Aktien</button><button type="button" class="quiz__a" data-ok="1">Auf dem Sparkonto</button><button type="button" class="quiz__a" data-ok="0">In Gold</button><p class="quiz__why" aria-live="polite" hidden>Was du bald brauchst, darf nicht schwanken. Liquidität ist sofort verfügbar.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Was gilt in der Regel für eine höhere Ertragschance?</p><button type="button" class="quiz__a" data-ok="1">Sie bringt mehr Schwankung mit sich</button><button type="button" class="quiz__a" data-ok="0">Sie ist garantiert</button><button type="button" class="quiz__a" data-ok="0">Sie kostet nie Gebühren</button><p class="quiz__why" aria-live="polite" hidden>Mehr Chance und mehr Risiko gehören zusammen.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Welchen laufenden Ertrag wirft Gold ab?</p><button type="button" class="quiz__a" data-ok="0">Einen festen Zins</button><button type="button" class="quiz__a" data-ok="0">Eine Dividende</button><button type="button" class="quiz__a" data-ok="1">Keinen</button><p class="quiz__why" aria-live="polite" hidden>Gold bringt weder Zins noch Dividende. Du verdienst nur, wenn der Preis steigt.</p></div>
+</section>
 <section class="sec checks" id="checkliste"><h2>Checkliste</h2>
 <p class="progress" aria-live="polite"></p>
 <ul class="checklist"><li><label><input type="checkbox" autocomplete="off"><span>Ich kenne die fünf wichtigsten Anlageklassen.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich weiss, welche Klasse zu welchem Ziel passt.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich kenne die Risiken jeder Klasse in meinem Portfolio.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Meine kurzfristigen Ziele liegen nicht in Aktien.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich habe geprüft, ob meine Aufteilung zu meinem Horizont passt.</span></label></li></ul>
@@ -87,12 +84,12 @@
 <ul><li><a class="ext" href="https://www.snb.ch/de" target="_blank" rel="noopener noreferrer">Schweizerische Nationalbank: Finanzmärkte und Zinsen</a></li><li><a class="ext" href="https://www.six-group.com/de/home.html" target="_blank" rel="noopener noreferrer">SIX: Schweizer Börse</a></li><li><a class="ext" href="https://www.swissbanking.ch/de" target="_blank" rel="noopener noreferrer">Schweizerische Bankiervereinigung</a></li></ul>
 </section>
 
-        <section class="related"><h2>Verwandte Themen</h2><div class="rel-grid"><a class="rel" href="etf.html"><small>Investition</small><span>ETFs &amp; Fonds</span></a><a class="rel" href="aktien.html"><small>Investition</small><span>Aktien</span></a><a class="rel" href="obligationen.html"><small>Investition</small><span>Obligationen</span></a><a class="rel" href="immobilien.html"><small>Investition</small><span>Immobilien</span></a></div></section>
+        <div class="testbox"><p><strong>Sitzt das Wissen?</strong>Zehn Fragen zum Gebiet «Sparen und anlegen».</p><a class="btn" href="../test.html?bereich=geld-anlegen">Test machen</a></div>
         <nav class="pn-wrap" aria-label="Weitere Themen in diesem Bereich"><a class="pn prev" href="asset-allocation.html"><small>Zurück</small>Asset Allocation</a><a class="pn next" href="diversifikation.html"><small>Weiter</small>Diversifikation</a></nav>
       </article>
       <aside class="toc" aria-label="Inhalt dieser Seite">
         <p>Auf dieser Seite</p>
-        <ol><li><a href="#auf-einen-blick">Auf einen Blick</a></li><li><a href="#so-funktioniert-s">So funktioniert's</a></li><li><a href="#beispiel-welche-klasse-passt-zu-welchem-ziel">Beispiel: Welche Klasse passt zu welchem Ziel?</a></li><li><a href="#haeufige-fehler">Häufige Fehler</a></li><li><a href="#checkliste">Checkliste</a></li><li><a href="#quellen">Quellen</a></li></ol>
+        <ol><li><a href="#auf-einen-blick">Auf einen Blick</a></li><li><a href="#so-funktioniert-s">So funktioniert's</a></li><li><a href="#beispiel-welche-klasse-passt-zu-welchem-ziel">Beispiel: Welche Klasse passt zu welchem Ziel?</a></li><li><a href="#haeufige-fehler">Häufige Fehler</a></li><li><a href="#kurztest">Kurztest</a></li><li><a href="#checkliste">Checkliste</a></li><li><a href="#quellen">Quellen</a></li></ol>
       </aside>
     </div>
   </div>
@@ -103,13 +100,12 @@
   <div class="site-footer__in">
     <a class="fname" href="../index.html">Skill4Future</a>
     <span>Allgemeine Information, keine Anlage-, Steuer- oder Rechtsberatung.</span>
-    <a href="../datenschutz.html">Datenschutz: Wir speichern nichts</a>
+    <span class="fl"><a href="../ueber-uns.html">Über uns</a> <a href="../datenschutz.html">Datenschutz</a></span>
   </div>
 </footer>
 
-<script src="../assets/menu.js?v=5"></script>
-<script src="../assets/nodes.js?v=5"></script>
-<script src="../assets/page.js?v=5"></script>
-<script src="../assets/rechner.js?v=5"></script>
+<script src="../assets/nodes.js?v=6"></script>
+<script src="../assets/page.js?v=6"></script>
+<script src="../assets/rechner.js?v=6"></script>
 </body>
 </html>
