@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Sperrt technisch: keine fremden Server, keine Datenübertragung, keine Formulare -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Lohnplaner – Skill4Future</title>
+<meta name="description" content="Rechne von brutto zu netto und vergleiche zwei Löhne, zum Beispiel vor und nach einer Lohnerhöhung. Gratis, ohne Anmeldung, mit Download als Excel, PDF oder CSV.">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/site.css?v=9">
+<link rel="stylesheet" href="assets/planer.css?v=9">
+<script src="assets/theme.js?v=9"></script>
+</head>
+<body data-id="planer-lohn">
+
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="site-header__in">
+    <a class="brand" href="index.html">
+      <img src="assets/logo-round.png" alt="" width="44" height="44">
+      <span>Skill4Future</span>
+    </a>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="index.html#alle">Lernen</a>
+      <a href="test.html">Testen</a>
+      <a href="planer.html" aria-current="page">Planer</a>
+      <a href="downloads.html">Vorlagen</a>
+    </nav>
+  </div>
+</header>
+
+<div id="inhalt" tabindex="-1">
+<main class="pl" data-lb="beruf">
+  <div class="tint"><div class="pl__oben">
+    <nav class="crumbs" aria-label="Pfad"><a href="planer.html">Alle Planer</a></nav>
+    <h1>Lohnplaner</h1>
+    <p>Rechne von brutto zu netto und vergleiche zwei Löhne, zum Beispiel vor und nach einer Lohnerhöhung.</p>
+  </div></div>
+  <div class="pl__start" id="planerStart"></div>
+  <div class="pl__raster" id="planer" data-planer="lohn"><p>Der Planer rechnet in deinem Browser und braucht dafür JavaScript.</p></div>
+  <p class="pl__mehr">Mehr dazu: <a href="themen/lohnabrechnung.html">Mein erstes Gehalt: Lohnabrechnung verstehen</a></p>
+</main>
+</div>
+
+<footer class="site-footer">
+  <div class="site-footer__in">
+    <a class="fname" href="index.html">Skill4Future</a>
+    <span>Allgemeine Information, keine Anlage-, Steuer- oder Rechtsberatung.</span>
+    <span class="fl"><a href="ueber-uns.html">Über uns</a> <a href="datenschutz.html">Datenschutz und Haftung</a></span>
+  </div>
+</footer>
+
+<script src="assets/export.js?v=9"></script>
+<script src="assets/planer.js?v=9"></script>
+</body>
+</html>

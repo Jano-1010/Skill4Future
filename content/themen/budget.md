@@ -6,6 +6,7 @@ kurztitel: Budget
 icon: 🧮
 reihenfolge: 2
 verwandt: lohnabrechnung, sparkonto, schulden, erste-wohnung
+planer: budget
 vorlage: monatsbudget
 stand: Dezember 2026
 ---

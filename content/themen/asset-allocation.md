@@ -6,6 +6,7 @@ kurztitel: Asset Allocation
 icon: 🥧
 reihenfolge: 1
 verwandt: anlageklassen, strategien, risikoprofil
+planer: vermoegen
 stand: Oktober 2026
 ---
 Asset Allocation heisst, dein Vermögen bewusst auf verschiedene Anlageklassen aufzuteilen, statt alles auf eine Anlage zu setzen. Weil sich die Klassen unterschiedlich entwickeln, gleichen sich Schwankungen teilweise aus. Zuerst entscheidest du über die Aufteilung, danach über die Produkte.

@@ -76,3 +76,4 @@ html[data-theme="dark"] .start{background:#0F2F57;}
   .card{display:grid;grid-template-columns:auto 1fr;gap:0 16px;padding:18px;}.card .ic{grid-row:span 3;}.card strong{margin:0 0 2px;font-size:22px;}.card>span:not(.ic){margin-bottom:6px;}
   .ber__in{padding:0 18px;}.ber__head{gap:14px;}
 }
+.cards--planer{margin-top:32px;}

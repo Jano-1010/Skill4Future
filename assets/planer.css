@@ -1,0 +1,106 @@
+/* Planer: Eingaben links, Ergebnis rechts, am Handy untereinander */
+.pl{--p1:#2563A8;--p2:#C4620B;}
+html[data-theme="dark"] .pl{--p1:#4A8FDB;--p2:#D9762B;}
+.pl__oben{max-width:1160px;margin:0 auto;padding:28px 24px 32px;}
+.pl__oben h1{font-family:var(--font-heading);font-weight:600;font-size:clamp(34px,5.4vw,52px);line-height:1.05;color:var(--c);margin:18px 0 10px;}
+.pl__oben>p{font-size:20px;line-height:1.5;max-width:40em;}
+.pl__start{max-width:1160px;margin:0 auto;padding:20px 24px 0;display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;font-size:18px;line-height:1.45;}
+.pl__leeren{cursor:pointer;font:600 17px var(--font-body);padding:9px 16px;border-radius:8px;border:1px solid var(--c);background:transparent;color:var(--c);}
+.pl__leeren:hover{background:var(--c-bg);}
+.pl__raster{max-width:1160px;margin:0 auto;padding:20px 24px 0;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px;align-items:start;}
+.pl__ein{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;}
+.pl__teil,.pl__erg{border:1px solid var(--s4f-linie);border-radius:16px;background:var(--s4f-flaeche);padding:20px;}
+.pl__aus{position:sticky;top:92px;}
+.pl__erg{border-color:var(--c);scroll-margin-top:92px;}
+.pl h2{font-family:var(--font-heading);font-weight:600;font-size:23px;line-height:1.15;color:var(--c);}
+.pl__kopf{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:2px 16px;margin-bottom:12px;}
+.pl__kopf span{font-size:16px;color:var(--s4f-grau);}
+.pl__hilfe{font-size:16px;line-height:1.45;color:var(--s4f-grau);margin:-6px 0 12px;}
+.pl input,.pl select{min-width:0;width:100%;height:46px;font:400 18px var(--font-body);color:var(--s4f-text);background:var(--s4f-papier);border:1px solid var(--s4f-linie);border-radius:8px;padding:0 12px;}
+.pl input:hover,.pl select:hover{border-color:var(--s4f-blau-400);}
+.pl select:focus-visible{outline:2px solid var(--s4f-akzent);outline-offset:2px;}
+.pl input::placeholder{color:var(--s4f-grau);opacity:1;}
+.pl .pl__zahl{text-align:right;font-variant-numeric:tabular-nums;}
+.pl input[aria-invalid]{border-color:#C2503F;box-shadow:inset 0 0 0 1px #C2503F;}
+.pl__liste{list-style:none;margin:0;padding:0;display:grid;gap:8px;}
+.pl__liste li{display:grid;grid-template-columns:minmax(0,1fr) 130px 40px;gap:8px;align-items:center;}
+.pl__liste--k li{grid-template-columns:minmax(0,1fr) 168px 130px 40px;}
+.pl__weg{cursor:pointer;width:40px;height:46px;padding:0;border:0;border-radius:8px;background:transparent;color:var(--s4f-grau);display:grid;place-items:center;}
+.pl__weg:hover{background:var(--c-bg);color:var(--s4f-text);}
+.pl__weg svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;}
+.pl__unten{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 16px;margin-top:8px;padding-right:48px;}
+.pl__plus{cursor:pointer;font:600 17px var(--font-body);color:var(--c);background:transparent;border:0;border-radius:8px;padding:10px 12px;margin-left:-12px;}
+.pl__plus:hover{background:var(--c-bg);}
+.pl__total{font-size:18px;font-weight:600;font-variant-numeric:tabular-nums;margin-left:auto;padding-right:12px;}
+.pl__felder{display:grid;gap:10px;}
+.pl__reihe{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:10px;align-items:center;}
+.pl__felder--2 .pl__reihe{grid-template-columns:minmax(0,1fr) 120px 120px;}
+.pl__reihe--kopf strong{font-size:17px;text-align:right;padding-right:12px;}
+.pl__label{font-size:18px;line-height:1.25;}
+.pl__label small{display:block;font-size:15px;line-height:1.35;color:var(--s4f-grau);}
+.pl table{width:100%;border-collapse:collapse;font-size:17px;font-variant-numeric:tabular-nums;}
+.pl th,.pl td{text-align:right;padding:7px 0 7px 10px;border-bottom:1px solid var(--s4f-linie);}
+.pl th:first-child,.pl td:first-child{text-align:left;padding-left:0;}
+.pl thead th{font-size:15px;color:var(--s4f-grau);font-weight:600;}
+.pl tbody th{font-weight:400;}
+.pl__ziele td:nth-child(3){width:96px;}
+.pl__info{font-size:17px;line-height:1.45;margin-top:12px;}
+.pl__info.is-warn{padding:10px 14px;border-left:4px solid #C2503F;background:var(--s4f-papier);border-radius:0 8px 8px 0;}
+.pl .pl__was{font-size:20px;}
+.pl__gross{font-family:var(--font-heading);font-weight:600;font-size:clamp(34px,4vw,46px);line-height:1.1;margin:4px 0 12px;overflow-wrap:anywhere;}
+.pl__werte{margin:12px 0 0;}
+.pl__werte div{display:flex;justify-content:space-between;gap:14px;padding:7px 0;border-bottom:1px solid var(--s4f-linie);font-size:17px;line-height:1.4;}
+.pl__werte dd{margin:0;font-weight:600;text-align:right;font-variant-numeric:tabular-nums;}
+.pl figure{margin:22px 0 0;}
+.pl figcaption{font-size:17px;font-weight:600;margin-bottom:10px;}
+.pl__balken ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;}
+.pl__balken div{display:flex;justify-content:space-between;gap:12px;font-size:16px;line-height:1.35;margin-bottom:3px;font-variant-numeric:tabular-nums;}
+.pl__balken i{display:block;height:10px;min-width:2px;border-radius:0 4px 4px 0;background:var(--c);}
+.leg{display:inline-flex;align-items:center;gap:8px;font-size:16px;font-weight:400;margin-right:18px;}
+.leg::before{content:'';width:18px;height:3px;border-radius:2px;background:var(--p1);}
+.leg--ein::before{background:var(--p2);}
+.pl__kurve svg{display:block;width:100%;height:auto;touch-action:pan-y;cursor:crosshair;}
+.pl__kurve .achse,.pl__kurve .strich{stroke:var(--s4f-blau-300);stroke-width:1;}
+.pl__kurve .flaeche{fill:var(--p1);opacity:.1;}
+.pl__kurve .linie{fill:none;stroke-width:2;stroke:var(--p1);stroke-linejoin:round;}
+.pl__kurve .linie--ein{stroke:var(--p2);}
+.pl__kurve .pkt{fill:var(--p1);stroke:var(--s4f-flaeche);stroke-width:2;}
+.pl__kurve .pkt--ein{fill:var(--p2);}
+.pl__kurve text{font:400 13px var(--font-body);fill:var(--s4f-grau);}
+.pl__punkt{font-size:16px;line-height:1.4;margin-top:6px;font-variant-numeric:tabular-nums;}
+.pl__kurve summary{cursor:pointer;font-size:17px;font-weight:600;color:var(--c);padding:10px 0;}
+.pl__lade{margin-top:24px;padding-top:20px;border-top:1px solid var(--s4f-linie);}
+.pl__knopfe{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0;}
+.pl__knopfe .btn{padding:13px 8px;text-align:center;font-size:17px;}
+.pl__klein{font-size:16px;line-height:1.45;color:var(--s4f-grau);margin-top:10px;}
+.pl__melde{font-size:16px;font-weight:600;}
+.pl__melde:not(:empty){margin-top:10px;overflow-wrap:anywhere;}
+.pl__leiste{display:none;}
+.pl__mehr{max-width:1160px;margin:0 auto;padding:32px 24px 64px;font-size:18px;line-height:1.5;}
+@media (max-width:900px){
+  .pl__raster{grid-template-columns:minmax(0,1fr);gap:16px;}
+  .pl__aus{position:static;}
+  .pl__leiste{position:fixed;left:0;right:0;bottom:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 18px calc(12px + env(safe-area-inset-bottom));background:var(--s4f-fuss);color:#fff;text-decoration:none;font-size:16px;line-height:1.3;transition:transform .2s;}
+  .pl__leiste:hover{color:#fff;}
+  .pl__leiste strong{font-size:21px;white-space:nowrap;}
+  .pl__leiste.is-weg{transform:translateY(110%);visibility:hidden;}
+}
+@media (max-width:640px){
+  .pl__oben,.pl__start,.pl__raster,.pl__mehr{padding-left:18px;padding-right:18px;}
+  .pl__teil,.pl__erg{padding:18px 14px;}
+  .pl__liste li{grid-template-columns:minmax(0,1fr) 98px 36px;gap:6px;}
+  .pl__liste--k li{grid-template-columns:minmax(0,1fr) 98px 36px;padding-bottom:10px;border-bottom:1px solid var(--s4f-linie);}
+  .pl__liste--k .pl__name{grid-column:1/3;}
+  .pl__liste--k .pl__weg{grid-column:3;grid-row:1;}
+  .pl__liste--k .pl__wahl{grid-column:1;grid-row:2;}
+  .pl__liste--k .pl__zahl{grid-column:2;grid-row:2;}
+  .pl__weg{width:36px;}
+  .pl input,.pl select{padding:0 9px;}
+  .pl__reihe{grid-template-columns:minmax(0,1fr) 116px;}
+  .pl__felder--2 .pl__reihe{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .pl__felder--2 .pl__label{grid-column:1/3;margin-top:6px;}
+
+  .pl__reihe--kopf span{display:none;}
+  .pl__reihe--kopf strong{text-align:left;padding-left:9px;}
+  .pl table{font-size:16px;}.pl__ziele td:nth-child(3){width:76px;}.pl th,.pl td{padding-left:6px;}
+}

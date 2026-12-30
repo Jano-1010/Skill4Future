@@ -6,6 +6,7 @@ kurztitel: Rebalancing
 icon: ⚖️
 reihenfolge: 5
 verwandt: strategien, etf, asset-allocation
+planer: vermoegen
 stand: Oktober 2026
 ---
 Durch Kursbewegungen verschiebt sich deine Aufteilung mit der Zeit. Beim Rebalancing bringst du sie auf die geplanten Anteile zurück. So bleibt das Risiko so, wie du es ursprünglich gewählt hast.

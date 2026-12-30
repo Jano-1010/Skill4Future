@@ -11,12 +11,13 @@ Gratis Lernplattform für junge Menschen (ca. 15–25) in der Schweiz am Überga
 
 ## Aufbau der Plattform
 
-Die Navigation hat drei Punkte: **Lernen, Testen, Vorlagen**.
+Die Navigation hat vier Punkte: **Lernen, Testen, Planer, Vorlagen**.
 
 1. **Lernen:** Startseite mit 7 Lernbereichen, zuerst die vier Geldthemen. Jeder Bereich hat eine Seite unter `lernen/` mit der Liste seiner Themen und eine eigene Farbe (unten in `assets/site.css`). Die Startseite hat eine Themensuche und eine Frage zum Ausprobieren.
 2. **47 Themenseiten** als kurze Lektionen: Das Wichtigste ist sofort sichtbar, der Rest sind aufklappbare Schritte. Aufbau: Auf einen Blick, So funktioniert's, Beispiel, Häufige Fehler, Kurztest mit drei Fragen, Checkliste, Quellen
 3. **Testen** (`test.html`): zehn zufällige Fragen aus einem Lernbereich oder gemischt, mit Erklärung zu jeder Antwort. Die Fragen stammen aus den Kurztests der Themen. `test.html?bereich=vorsorge` startet direkt.
-4. **Vorlagen:** Gratis-PDFs zum Ausdrucken
+4. **Planer** (`planer.html`): Budget, Lohn, Vermögen und Sparen direkt im Browser rechnen und als Excel (mit Formeln), PDF oder CSV herunterladen. Rechnung und Oberfläche stehen in `assets/planer.js`, die Dateien erstellt `assets/export.js`. Wer eine Rechnung ändert, muss auch die Excel-Formel im gleichen Planer (`blatt`) anpassen.
+5. **Vorlagen:** Gratis-PDFs zum Ausdrucken
 
 Zusätzlich gibt es den Einstiegs-Check (`einstieg.html`, verlinkt beim Test) und 7 Lernpfade (`pfade/`, verlinkt unter «Über uns»).
 
@@ -27,7 +28,7 @@ Zusätzlich gibt es den Einstiegs-Check (`einstieg.html`, verlinkt beim Test) un
 | `content/themen/*.md` | **Die Inhalte**, ein Markdown-Dokument pro Thema |
 | `content/lernpfade.json` | Lernpfade und Aussagen des Einstiegs-Checks |
 | `content/bereiche.json` | Lernbereiche der Startseite (`lernbereiche`) und Zuordnung der Themen (`bereiche`) |
-| `content/seiten/*.html` | Startseite, Test, Einstieg, Vorlagen, Über uns, Datenschutz (nur der Inhalt) |
+| `content/seiten/*.html` | Startseite, Test, Einstieg, Planer, Vorlagen, Über uns, Datenschutz (nur der Inhalt) |
 | `content/downloads/*.html` | Quellen der Gratis-PDFs. Nach einer Änderung im Browser öffnen und als PDF nach `downloads/` drucken (A4, ohne Ränder, mit Hintergrundgrafiken) |
 | `downloads/*.pdf` | Gratis-Vorlagen. Das Repository ist öffentlich |
 | `content/_rahmen.html` | Gemeinsamer Rahmen aller Seiten: Kopf, Menü, Fusszeile, Sicherheitsregeln |
@@ -56,6 +57,7 @@ icon: 🔒
 reihenfolge: 3             # Position im Bereich
 verwandt: etf, saeule2     # IDs verwandter Themen
 vorlage: monatsbudget      # optional, Name eines PDF in downloads/
+planer: budget             # optional, verlinkt planer-budget.html
 video:                     # optional, YouTube-Link (wird als Link gezeigt, nicht eingebettet)
 stand: Oktober 2026
 ---
