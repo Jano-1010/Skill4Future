@@ -4,7 +4,7 @@ bereich: investition
 titel: Kryptowährungen
 kurztitel: Krypto
 icon: 🪙
-reihenfolge: 6
+reihenfolge: 8
 verwandt: risikoprofil, diversifikation
 stand: Oktober 2026
 ---
@@ -44,6 +44,23 @@ Bei einem kleinen Anteil tut ein Einbruch weh, gefährdet aber nicht deine Finan
 - **Unbekannte Plattformen nutzen:** Prüfe Zulassung und Ruf.
 - **Nicht deklarieren:** Kryptowerte gehören in die Steuererklärung.
 - **Mit Kredit oder Hebel handeln:** Das erhöht das Risiko stark.
+
+## Kurztest
+? Du verlierst den Zugangsschlüssel zu deiner eigenen Wallet. Was passiert?
+- Die Bank stellt ihn wieder her
++ Das Geld ist meist verloren
+- Die Einlagensicherung zahlt
+= Bei Selbstverwahrung gibt es keine Rücksetzung.
+? Jemand verspricht dir «garantiert 10 % pro Monat» mit Krypto. Was ist das?
+- Ein gutes Angebot
+- Ein normaler Zins
++ Ein klassisches Warnzeichen für Betrug
+= Seriöse Anbieter versprechen keine sicheren Gewinne.
+? 5 % deines Vermögens sind in Krypto und der Kurs fällt um 60 %. Wie viel verlierst du insgesamt?
++ 3 %
+- 12 %
+- 60 %
+= 60 % von 5 % sind 3 % des ganzen Vermögens.
 
 ## Checkliste
 - [ ] Ich setze nur Geld ein, dessen Verlust ich verkraften würde.

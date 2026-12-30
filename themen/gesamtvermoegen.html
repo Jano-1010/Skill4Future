@@ -11,9 +11,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon-192.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/site.css?v=5">
-<link rel="stylesheet" href="../assets/page.css?v=5">
-<script src="../assets/theme.js?v=5"></script>
+<link rel="stylesheet" href="../assets/site.css?v=6">
+<link rel="stylesheet" href="../assets/page.css?v=6">
+<script src="../assets/theme.js?v=6"></script>
 </head>
 <body data-id="gesamtvermoegen">
 
@@ -24,18 +24,11 @@
       <img src="../assets/logo-round.png" alt="" width="44" height="44">
       <span>Skill4Future</span>
     </a>
-    <div class="menu-wrap">
-      <button class="burger" id="menuBtn" type="button" aria-label="Menü" aria-expanded="false" aria-controls="menuPanel"><i></i><i></i><i></i></button>
-      <div class="menu" id="menuPanel" hidden>
-        <a class="m-login" href="../einstieg.html">Einstieg finden</a>
-        <a class="m-link" href="../index.html#lernpfade">Lernpfade</a>
-        <a class="m-link" href="../index.html#bereiche">Bereiche</a>
-        <a class="m-link" href="../index.html#alle">Alle Themen</a>
-        <a class="m-link" href="../downloads.html">Gratis-Vorlagen</a>
-        <a class="m-link" href="../ueber-uns.html">Über uns</a>
-        <a class="m-link" href="../datenschutz.html">Datenschutz</a>
-      </div>
-    </div>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="../index.html#alle" aria-current="true">Lernen</a>
+      <a href="../test.html">Testen</a>
+      <a href="../downloads.html">Vorlagen</a>
+    </nav>
   </div>
 </header>
 
@@ -45,13 +38,12 @@
   <div class="topic-hero">
     <div class="topic-hero__in">
       <nav class="crumbs" aria-label="Pfad">
-        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../index.html#allokation">Allokation</a><span aria-hidden="true">/</span><span class="current">Gesamtvermögen</span>
+        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../lernen/geld-anlegen.html">Sparen und anlegen</a><span aria-hidden="true">/</span><span class="current">Gesamtvermögen</span>
       </nav>
-      <a class="badge" href="../index.html#allokation">Vermögensallokation</a>
       <h1>Gesamtvermögen im Blick: Vorsorge und Immobilien</h1>
       <div class="lead"><p>Zur Vermögensallokation gehört dein ganzes Vermögen: Sparkonto und Wertschriften, aber auch dein Guthaben in der Pensionskasse, in der Säule 3a und dein Wohneigentum. Wer das Gesamtbild betrachtet, erkennt Schieflagen, die ein Blick auf das Depot allein nicht zeigt.</p>
 </div>
-      <p class="meta">Lesezeit ca. 3 Min. · Stand Oktober 2026</p>
+      <p class="meta">Lesezeit ca. 4 Min. · Stand Oktober 2026</p>
     </div>
   </div>
 
@@ -76,6 +68,11 @@
 <section class="sec" id="haeufige-fehler"><h2>Häufige Fehler</h2>
 <ul><li><strong>Nur das Depot ansehen:</strong> Das Gesamtbild fehlt.</li><li><strong>Eigenheim als sichere Anlage betrachten:</strong> Auch Immobilienpreise schwanken.</li><li><strong>Gebundenes Vermögen als verfügbar einrechnen:</strong> Das Geld in der Pensionskasse hilft bei einem Liquiditätsengpass nicht.</li><li><strong>Hypothek vergessen:</strong> Ohne Abzug der Schulden wirkt das Vermögen zu gross.</li><li><strong>Nie aktualisieren:</strong> Werte und Lebenslage ändern sich.</li></ul>
 </section>
+<section class="sec quizsec" id="kurztest"><h2>Kurztest</h2>
+<div class="quiz" role="group"><p class="quiz__q">Was gehört alles zu deinem Vermögen?</p><button type="button" class="quiz__a" data-ok="0">Nur das Geld auf dem Konto</button><button type="button" class="quiz__a" data-ok="0">Konto und Wertschriften, sonst nichts</button><button type="button" class="quiz__a" data-ok="1">Auch Pensionskasse, Säule 3a und Wohneigentum</button><p class="quiz__why" aria-live="polite" hidden>Erst das ganze Bild zeigt, wo deine Risiken liegen.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Ein Haus ist CHF 800'000 wert, die Hypothek beträgt CHF 600'000. Wie viel zählt zum Vermögen?</p><button type="button" class="quiz__a" data-ok="0">CHF 800'000</button><button type="button" class="quiz__a" data-ok="1">CHF 200'000</button><button type="button" class="quiz__a" data-ok="0">CHF 600'000</button><p class="quiz__why" aria-live="polite" hidden>Wert minus Schulden ergibt das Eigenkapital im Haus.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Was heisst «gebundenes» Vermögen?</p><button type="button" class="quiz__a" data-ok="1">Du kommst erst spät oder unter Bedingungen daran</button><button type="button" class="quiz__a" data-ok="0">Es kann nicht an Wert verlieren</button><button type="button" class="quiz__a" data-ok="0">Es gehört der Bank</button><p class="quiz__why" aria-live="polite" hidden>Dazu gehören Pensionskasse und Säule 3a.</p></div>
+</section>
 <section class="sec checks" id="checkliste"><h2>Checkliste</h2>
 <p class="progress" aria-live="polite"></p>
 <ul class="checklist"><li><label><input type="checkbox" autocomplete="off"><span>Ich habe eine Liste aller Vermögenswerte und Schulden.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich weiss, was davon frei verfügbar und was gebunden ist.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich kenne den Anteil meines Eigenheims am Gesamtvermögen.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich habe geprüft, wie mein freies Vermögen zum Rest passt.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich aktualisiere die Übersicht einmal im Jahr.</span></label></li></ul>
@@ -85,12 +82,12 @@
 <ul><li><a class="ext" href="https://www.bsv.admin.ch/de/altersvorsorge" target="_blank" rel="noopener noreferrer">Bundesamt für Sozialversicherungen: Altersvorsorge</a></li><li><a class="ext" href="https://www.bfs.admin.ch/bfs/de/home.html" target="_blank" rel="noopener noreferrer">Bundesamt für Statistik: Vermögen der Haushalte</a></li><li><a class="ext" href="https://www.swissbanking.ch/de" target="_blank" rel="noopener noreferrer">Schweizerische Bankiervereinigung</a></li></ul>
 </section>
 
-        <section class="related"><h2>Verwandte Themen</h2><div class="rel-grid"><a class="rel" href="saeule3a.html"><small>Vorsorge</small><span>Säule 3a</span></a><a class="rel" href="saeule2.html"><small>Vorsorge</small><span>Säule 2 – PK</span></a><a class="rel" href="immobilien.html"><small>Investition</small><span>Immobilien</span></a><a class="rel" href="diversifikation.html"><small>Allokation</small><span>Diversifikation</span></a></div></section>
+        <div class="testbox"><p><strong>Sitzt das Wissen?</strong>Zehn Fragen zum Gebiet «Sparen und anlegen».</p><a class="btn" href="../test.html?bereich=geld-anlegen">Test machen</a></div>
         <nav class="pn-wrap" aria-label="Weitere Themen in diesem Bereich"><a class="pn prev" href="rebalancing.html"><small>Zurück</small>Rebalancing</a><span></span></nav>
       </article>
       <aside class="toc" aria-label="Inhalt dieser Seite">
         <p>Auf dieser Seite</p>
-        <ol><li><a href="#auf-einen-blick">Auf einen Blick</a></li><li><a href="#so-funktioniert-s">So funktioniert's</a></li><li><a href="#beispiel-wo-steckt-das-vermoegen">Beispiel: Wo steckt das Vermögen?</a></li><li><a href="#haeufige-fehler">Häufige Fehler</a></li><li><a href="#checkliste">Checkliste</a></li><li><a href="#quellen">Quellen</a></li></ol>
+        <ol><li><a href="#auf-einen-blick">Auf einen Blick</a></li><li><a href="#so-funktioniert-s">So funktioniert's</a></li><li><a href="#beispiel-wo-steckt-das-vermoegen">Beispiel: Wo steckt das Vermögen?</a></li><li><a href="#haeufige-fehler">Häufige Fehler</a></li><li><a href="#kurztest">Kurztest</a></li><li><a href="#checkliste">Checkliste</a></li><li><a href="#quellen">Quellen</a></li></ol>
       </aside>
     </div>
   </div>
@@ -101,13 +98,12 @@
   <div class="site-footer__in">
     <a class="fname" href="../index.html">Skill4Future</a>
     <span>Allgemeine Information, keine Anlage-, Steuer- oder Rechtsberatung.</span>
-    <a href="../datenschutz.html">Datenschutz: Wir speichern nichts</a>
+    <span class="fl"><a href="../ueber-uns.html">Über uns</a> <a href="../datenschutz.html">Datenschutz</a></span>
   </div>
 </footer>
 
-<script src="../assets/menu.js?v=5"></script>
-<script src="../assets/nodes.js?v=5"></script>
-<script src="../assets/page.js?v=5"></script>
-<script src="../assets/rechner.js?v=5"></script>
+<script src="../assets/nodes.js?v=6"></script>
+<script src="../assets/page.js?v=6"></script>
+<script src="../assets/rechner.js?v=6"></script>
 </body>
 </html>

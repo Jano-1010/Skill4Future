@@ -38,6 +38,23 @@ Die Versicherung zahlt nur im Verhältnis von Versicherungssumme zu Neuwert: 20'
 - **Keine Belege:** Fotos und Rechnungen erleichtern die Schadenmeldung.
 - **Schaden zu spät melden:** Schäden sollten sofort gemeldet werden. Mache vorher Fotos und entsorge nichts.
 
+## Kurztest
+? Was gehört zum Hausrat?
++ Alles, was du beim Umzug mitnimmst
+- Die eingebaute Küche
+- Das Dach und die Fenster
+= Fest Eingebautes gehört dem Vermieter.
+? Dein Hausrat ist CHF 60'000 wert, versichert sind CHF 40'000. Der Schaden beträgt CHF 20'000. Was gilt ohne besondere Abmachung?
+- Du erhältst die vollen CHF 20'000
++ Du erhältst nur einen Teil, rund CHF 13'300
+- Du erhältst nichts
+= Das ist Unterversicherung: Gezahlt wird im Verhältnis 40'000 zu 60'000.
+? Dein Velo wird vor dem Haus gestohlen. Wann zahlt die Hausratversicherung?
+- Immer
+- Nie
++ Wenn einfacher Diebstahl mitversichert ist
+= Die Grunddeckung umfasst nur Einbruch. Einfacher Diebstahl braucht oft einen Zusatz.
+
 ## Checkliste
 - [ ] Ich habe eine aktuelle Inventarliste mit Fotos.
 - [ ] Meine Versicherungssumme entspricht dem Neuwert meines Hausrats.

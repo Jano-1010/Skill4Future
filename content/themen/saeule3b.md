@@ -43,6 +43,23 @@ Beispiel: Wenn du CHF 7'373 in die 3a einzahlst und bei einem Grenzsteuersatz vo
 - **Vermögen nicht deklarieren:** Auch Konten, Wertschriften und Kryptowerte gehören in die Steuererklärung.
 - **Nur auf Steuern schauen:** Entscheidend sind Kosten, Risiko und dein Ziel.
 
+## Kurztest
+? Was unterscheidet die 3b von der 3a?
+- Die 3b ist nur für Selbstständige
+- Die 3b gibt es nur bei Versicherungen
++ Du kommst jederzeit an dein Geld
+= Dafür gibt es keinen festen Steuerabzug für die Einzahlung.
+? Welche Reihenfolge hat sich bewährt?
++ Notgroschen, dann 3a, dann frei anlegen
+- Frei anlegen, dann 3a, dann Notgroschen
+- 3a, dann Aktien, dann Notgroschen
+= Zuerst kommt die Sicherheit, dann der Steuervorteil, dann der Rest.
+? Du löst eine Lebensversicherung mit Sparteil vorzeitig auf. Was passiert oft?
+- Du erhältst einen Bonus
++ Du erhältst weniger, als du einbezahlt hast
+- Du erhältst alles mit Zins zurück
+= Abschlusskosten und Risikoprämien sind schon weg.
+
 ## Checkliste
 - [ ] Ich habe einen Notgroschen aufgebaut.
 - [ ] Ich nutze die 3a, soweit es für mich sinnvoll ist.

@@ -56,6 +56,11 @@ Ein Wunsch wird zum Ziel, wenn klar ist, was du bis wann tust. Der Unterschied l
 - Nächsten Monat neu anfangen
 + Beim nächsten geplanten Termin normal weitermachen
 = Ein Aussetzer schadet kaum. Entscheidend ist, dass daraus keine Serie wird.
+? Welcher Plan hilft dir am ehesten, dranzubleiben?
++ «Wenn ich am Dienstag nach Hause komme, lerne ich zehn Minuten»
+- «Ich lerne, sobald ich motiviert bin»
+- «Ich ändere ab Montag fünf Dinge gleichzeitig»
+= Ein fester Auslöser und ein kleiner Schritt schlagen gute Vorsätze.
 
 ## Checkliste
 - [ ] Ich habe genau ein Hauptziel für die nächsten Wochen.

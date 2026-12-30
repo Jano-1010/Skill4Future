@@ -11,9 +11,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon-192.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/site.css?v=5">
-<link rel="stylesheet" href="../assets/page.css?v=5">
-<script src="../assets/theme.js?v=5"></script>
+<link rel="stylesheet" href="../assets/site.css?v=6">
+<link rel="stylesheet" href="../assets/page.css?v=6">
+<script src="../assets/theme.js?v=6"></script>
 </head>
 <body data-id="stress">
 
@@ -24,18 +24,11 @@
       <img src="../assets/logo-round.png" alt="" width="44" height="44">
       <span>Skill4Future</span>
     </a>
-    <div class="menu-wrap">
-      <button class="burger" id="menuBtn" type="button" aria-label="Menü" aria-expanded="false" aria-controls="menuPanel"><i></i><i></i><i></i></button>
-      <div class="menu" id="menuPanel" hidden>
-        <a class="m-login" href="../einstieg.html">Einstieg finden</a>
-        <a class="m-link" href="../index.html#lernpfade">Lernpfade</a>
-        <a class="m-link" href="../index.html#bereiche">Bereiche</a>
-        <a class="m-link" href="../index.html#alle">Alle Themen</a>
-        <a class="m-link" href="../downloads.html">Gratis-Vorlagen</a>
-        <a class="m-link" href="../ueber-uns.html">Über uns</a>
-        <a class="m-link" href="../datenschutz.html">Datenschutz</a>
-      </div>
-    </div>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="../index.html#alle" aria-current="true">Lernen</a>
+      <a href="../test.html">Testen</a>
+      <a href="../downloads.html">Vorlagen</a>
+    </nav>
   </div>
 </header>
 
@@ -45,13 +38,12 @@
   <div class="topic-hero">
     <div class="topic-hero__in">
       <nav class="crumbs" aria-label="Pfad">
-        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../index.html#persoenlichkeit">Ich</a><span aria-hidden="true">/</span><span class="current">Druck &amp; Stress</span>
+        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../lernen/persoenlichkeit.html">Persönlichkeit</a><span aria-hidden="true">/</span><span class="current">Druck &amp; Stress</span>
       </nav>
-      <a class="badge" href="../index.html#persoenlichkeit">Persönlichkeitsentwicklung</a>
       <h1>Umgang mit Druck und Stress</h1>
       <div class="lead"><p>Stress ist eine normale Reaktion: Der Körper macht sich bereit, etwas zu leisten. Zum Problem wird er, wenn die Erholung fehlt. Darum geht es nicht um ein Leben ohne Druck, sondern um genug Gegengewicht.</p>
 </div>
-      <p class="meta">Lesezeit ca. 3 Min. · Stand Dezember 2026</p>
+      <p class="meta">Lesezeit ca. 4 Min. · Stand Dezember 2026</p>
     </div>
   </div>
 
@@ -82,6 +74,7 @@
 <section class="sec quizsec" id="kurztest"><h2>Kurztest</h2>
 <div class="quiz" role="group"><p class="quiz__q">Wann wird Stress zum Problem?</p><button type="button" class="quiz__a" data-ok="0">Sobald du Herzklopfen hast</button><button type="button" class="quiz__a" data-ok="1">Wenn er andauert und die Erholung fehlt</button><button type="button" class="quiz__a" data-ok="0">Immer, Stress ist grundsätzlich schädlich</button><p class="quiz__why" aria-live="polite" hidden>Kurze Anspannung ist normal. Ohne Erholung wird sie zur Belastung.</p></div>
 <div class="quiz" role="group"><p class="quiz__q">Du bist vor einer Prüfung nervös. Was hilft sofort?</p><button type="button" class="quiz__a" data-ok="1">Zwei Minuten langsam atmen, länger aus als ein</button><button type="button" class="quiz__a" data-ok="0">Noch schnell neuen Stoff lernen</button><button type="button" class="quiz__a" data-ok="0">Mit anderen vergleichen, was sie gelernt haben</button><p class="quiz__why" aria-live="polite" hidden>Langes Ausatmen beruhigt den Körper. Neuer Stoff in letzter Minute erhöht den Druck.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Deine Belastung hält schon über zwei Wochen an. Was tust du?</p><button type="button" class="quiz__a" data-ok="0">Weniger schlafen und mehr arbeiten</button><button type="button" class="quiz__a" data-ok="1">Mit jemandem reden oder Tel. 147 anrufen</button><button type="button" class="quiz__a" data-ok="0">Es für dich behalten</button><p class="quiz__why" aria-live="polite" hidden>Hilfe holen ist kein Versagen. Tel. 147 ist rund um die Uhr für dich da.</p></div>
 </section>
 <section class="sec checks" id="checkliste"><h2>Checkliste</h2>
 <p class="progress" aria-live="polite"></p>
@@ -92,7 +85,7 @@
 <ul><li><a class="ext" href="https://www.147.ch/" target="_blank" rel="noopener noreferrer">Pro Juventute: Beratung 147</a></li><li><a class="ext" href="https://www.143.ch/" target="_blank" rel="noopener noreferrer">Die Dargebotene Hand: Tel. 143</a></li><li><a class="ext" href="https://www.feel-ok.ch/" target="_blank" rel="noopener noreferrer">feel-ok.ch: Stress</a></li></ul>
 </section>
 
-        <section class="related"><h2>Verwandte Themen</h2><div class="rel-grid"><a class="rel" href="organisation.html"><small>Alltag</small><span>Organisation</span></a><a class="rel" href="digitale-balance.html"><small>Ich</small><span>Digitale Balance</span></a><a class="rel" href="ziele.html"><small>Ich</small><span>Ziele setzen</span></a></div></section>
+        <div class="testbox"><p><strong>Sitzt das Wissen?</strong>Zehn Fragen zum Gebiet «Persönlichkeit».</p><a class="btn" href="../test.html?bereich=persoenlichkeit">Test machen</a></div>
         <nav class="pn-wrap" aria-label="Weitere Themen in diesem Bereich"><a class="pn prev" href="ziele.html"><small>Zurück</small>Ziele setzen</a><a class="pn next" href="digitale-balance.html"><small>Weiter</small>Digitale Balance</a></nav>
       </article>
       <aside class="toc" aria-label="Inhalt dieser Seite">
@@ -108,13 +101,12 @@
   <div class="site-footer__in">
     <a class="fname" href="../index.html">Skill4Future</a>
     <span>Allgemeine Information, keine Anlage-, Steuer- oder Rechtsberatung.</span>
-    <a href="../datenschutz.html">Datenschutz: Wir speichern nichts</a>
+    <span class="fl"><a href="../ueber-uns.html">Über uns</a> <a href="../datenschutz.html">Datenschutz</a></span>
   </div>
 </footer>
 
-<script src="../assets/menu.js?v=5"></script>
-<script src="../assets/nodes.js?v=5"></script>
-<script src="../assets/page.js?v=5"></script>
-<script src="../assets/rechner.js?v=5"></script>
+<script src="../assets/nodes.js?v=6"></script>
+<script src="../assets/page.js?v=6"></script>
+<script src="../assets/rechner.js?v=6"></script>
 </body>
 </html>

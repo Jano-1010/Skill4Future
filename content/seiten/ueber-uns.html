@@ -13,7 +13,7 @@ js: about
       <h1>Das Leben ist kein Schulfach.<br><em>Lernen kannst du es trotzdem.</em></h1>
       <p class="ab-lead">In der Schule lernst du Gleichungen, aber nicht, wie du einen Mietvertrag prüfst, einen Konflikt löst oder eine Lohnabrechnung liest. Skill4Future füllt diese Lücke: praxisnah, verständlich und auf Augenhöhe.</p>
       <div class="ab-cta">
-        <a class="btn" href="einstieg.html">Einstieg finden</a>
+        <a class="btn" href="index.html#alle">Lernen</a>
         <a class="btn btn--ghost" href="#warum">Warum wir das machen</a>
       </div>
     </div>
@@ -36,9 +36,9 @@ js: about
   <!-- Zahlen -->
   <section class="ab-stats" aria-label="Skill4Future in Zahlen">
     <div class="ab-stats__in">
-      <div class="stat"><strong data-count="4">4</strong><span>Bereiche</span></div>
+      <div class="stat"><strong data-count="{{ANZAHL_BEREICHE}}">{{ANZAHL_BEREICHE}}</strong><span>Bereiche</span></div>
       <div class="stat"><strong data-count="{{ANZAHL_THEMEN}}">{{ANZAHL_THEMEN}}</strong><span>Themenseiten</span></div>
-      <div class="stat"><strong data-count="{{ANZAHL_PFADE}}">{{ANZAHL_PFADE}}</strong><span>Lernpfade für echte Situationen</span></div>
+      <div class="stat"><strong data-count="{{ANZAHL_FRAGEN}}">{{ANZAHL_FRAGEN}}</strong><span>Testfragen mit Erklärung</span></div>
       <div class="stat"><strong>0</strong><span>Daten, die wir über dich speichern</span></div>
     </div>
   </section>
@@ -71,12 +71,12 @@ js: about
         <article class="pr">
           <span class="pr__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"></rect><path d="M8 7h8M8 12h2M12 12h2M16 12h0M8 16h2M12 16h2M16 16h0"></path></svg></span>
           <h3>Ausprobieren statt glauben</h3>
-          <p>Rechner bei den Geldthemen, Übungen und Kurztests bei den neuen Themen. Du machst selbst etwas, statt nur zu lesen.</p>
+          <p>Rechner bei den Geldthemen, drei Fragen auf jeder Themenseite und ein Test zu jedem Gebiet. Du machst selbst etwas, statt nur zu lesen.</p>
         </article>
         <article class="pr">
           <span class="pr__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.2 7.8 8 9 4.8-1.2 8-4.5 8-9V6z"></path><path d="m9 12 2 2 4-4"></path></svg></span>
           <h3>Unabhängig</h3>
-          <p>Hier wird dir keine Versicherung, kein Fonds und keine Vorsorgelösung empfohlen. Es gibt keine Werbung und kein Tracking.</p>
+          <p>Hier wird nichts verkauft und keine Versicherung, kein Fonds und keine Vorsorgelösung empfohlen. Es gibt keine Werbung und kein Tracking.</p>
         </article>
         <article class="pr">
           <span class="pr__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"></path></svg></span>
@@ -131,11 +131,11 @@ js: about
   <section class="ab-section ab-section--tint">
     <div class="ab-section__in">
       <p class="kicker">So ist jede Seite aufgebaut</p>
-      <h2>Verstehen, rechnen, prüfen, handeln</h2>
+      <h2>Verstehen, üben, testen, handeln</h2>
       <div class="steps">
         <div class="step"><b>1</b><h3>Auf einen Blick</h3><p>Das Wichtigste in drei Stichpunkten.</p></div>
         <div class="step"><b>2</b><h3>Beispiel</h3><p>Konkret durchgespielt, bei Geldthemen mit Rechner.</p></div>
-        <div class="step"><b>3</b><h3>Häufige Fehler</h3><p>Was andere falsch machen, musst du nicht wiederholen.</p></div>
+        <div class="step"><b>3</b><h3>Kurztest</h3><p>Drei Fragen mit Erklärung. So merkst du, ob es sitzt.</p></div>
         <div class="step"><b>4</b><h3>Checkliste</h3><p>Hake ab, was erledigt ist, und drucke die Liste aus. Gespeichert wird nichts.</p></div>
       </div>
     </div>
@@ -145,10 +145,10 @@ js: about
   <section class="ab-end">
     <div class="ab-end__in">
       <h2>Der beste Moment zum Anfangen war gestern. Der zweitbeste ist jetzt.</h2>
-      <p>Mach den kurzen Einstiegs-Check oder such dir den Bereich aus, der dich gerade am meisten beschäftigt.</p>
+      <p>Such dir das Gebiet aus, das dich gerade am meisten beschäftigt, oder finde mit einem Test heraus, was du schon weisst.</p>
       <div class="ab-cta ab-cta--center">
-        <a class="btn btn--light" href="einstieg.html">Einstieg finden</a>
-        <a class="btn btn--outline-light" href="index.html#bereiche">Alle Bereiche ansehen</a>
+        <a class="btn btn--light" href="index.html#alle">Lernen</a>
+        <a class="btn btn--outline-light" href="test.html">Test machen</a>
       </div>
     </div>
   </section>

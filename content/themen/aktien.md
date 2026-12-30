@@ -4,7 +4,7 @@ bereich: investition
 titel: Aktien
 kurztitel: Aktien
 icon: 📊
-reihenfolge: 3
+reihenfolge: 5
 verwandt: etf, diversifikation, risikoprofil
 stand: Oktober 2026
 ---
@@ -44,6 +44,23 @@ Ein Titel, der 50 % verliert, muss sich verdoppeln, um den Verlust auszugleichen
 - **Zu häufig handeln:** Kosten und Steuern fressen den Ertrag.
 - **Dividende für sicher halten:** Sie kann gekürzt oder gestrichen werden.
 - **Erträge nicht deklarieren:** Dann verfällt der Anspruch auf Rückerstattung der Verrechnungssteuer.
+
+## Kurztest
+? Was kaufst du mit einer Aktie?
++ Einen kleinen Anteil an einem Unternehmen
+- Einen Kredit an ein Unternehmen
+- Ein Sparkonto mit festem Zins
+= Dir gehört ein Teil der Firma. Du profitierst von Kursgewinnen und Dividenden und trägst das Risiko mit.
+? Deine Aktie fällt um 50 %. Wie stark muss sie steigen, bis der Verlust aufgeholt ist?
+- 50 %
+- 75 %
++ 100 %
+= Aus 100 werden 50. Von 50 zurück auf 100 ist eine Verdoppelung.
+? Warum ist es riskant, viel Geld in die Aktie des eigenen Arbeitgebers zu stecken?
+- Weil das verboten ist
++ Weil Job und Geld an derselben Firma hängen
+- Weil man dafür keine Dividende erhält
+= Geht es der Firma schlecht, kannst du Lohn und Vermögen gleichzeitig verlieren.
 
 ## Checkliste
 - [ ] Ich habe einen Notgroschen und lege nur Geld an, das ich lange nicht brauche.

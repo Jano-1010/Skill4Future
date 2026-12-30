@@ -44,6 +44,23 @@ Um zurück zu 60 % zu kommen, verkaufst du Aktien für **CHF 4'800** und kaufst 
 - **Kosten ignorieren:** Prüfe Gebühren, bevor du handelst.
 - **Ohne Zielaufteilung starten:** Ohne Plan gibt es nichts, zu dem du zurückkehren kannst.
 
+## Kurztest
+? Was machst du beim Rebalancing?
+- Alles verkaufen und neu beginnen
+- Immer das kaufen, was gerade steigt
++ Die geplante Aufteilung wiederherstellen
+= So bleibt das Risiko so hoch, wie du es gewählt hast.
+? Deine Aktien sind stark gestiegen. Was ist mit deinem Portfolio passiert?
++ Es ist riskanter geworden
+- Es ist sicherer geworden
+- Am Risiko hat sich nichts geändert
+= Der Aktienanteil ist gewachsen, also schwankt das Ganze stärker.
+? Wie kannst du rebalancen, ohne etwas zu verkaufen?
+- Gar nicht
++ Neue Einzahlungen in den zu kleinen Teil lenken
+- Das Depot zur Bank nebenan zügeln
+= Das spart Gebühren.
+
 ## Checkliste
 - [ ] Ich habe eine Zielaufteilung in Prozent.
 - [ ] Ich habe festgelegt, wann ich rebalance (Termin oder Schwelle).

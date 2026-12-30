@@ -45,6 +45,23 @@ Bei schweren Personenschäden können die Forderungen schnell sechsstellige Betr
 - **Doppelt versichern:** Als Paar oder Familie reicht meist eine Police für den Haushalt.
 - **Gefahren-Ausschlüsse nicht lesen:** Hobbys wie Jagd, Drohnen oder Pferde brauchen oft Zusatzdeckungen.
 
+## Kurztest
+? Du zerbrichst aus Versehen das Handy eines Freundes. Welche Versicherung ist zuständig?
+- Deine Hausratversicherung
++ Deine Privathaftpflicht
+- Deine Krankenkasse
+= Die Haftpflicht zahlt Schäden, die du anderen zufügst. Bei geliehenen Sachen gelten je nach Police Ausnahmen.
+? Ist die Privathaftpflicht in der Schweiz Pflicht?
++ Nein, aber sehr empfohlen
+- Ja, für alle ab 18
+- Ja, für alle mit eigener Wohnung
+= Ohne sie haftest du mit deinem ganzen Vermögen. Sie kostet oft nur CHF 100 bis 200 pro Jahr.
+? Welcher Schaden ist meist nicht gedeckt?
+- Du fährst mit dem Velo jemanden an
+- Dein Wasserhahn überschwemmt den Nachbarn
++ Du machst absichtlich etwas kaputt
+= Absicht ist in der Regel ausgeschlossen.
+
 ## Checkliste
 - [ ] Ich habe eine Privathaftpflichtversicherung oder bin im Haushalt mitversichert.
 - [ ] Die Deckungssumme beträgt mindestens 5 Millionen Franken.

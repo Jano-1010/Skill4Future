@@ -11,9 +11,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon-192.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/site.css?v=5">
-<link rel="stylesheet" href="../assets/page.css?v=5">
-<script src="../assets/theme.js?v=5"></script>
+<link rel="stylesheet" href="../assets/site.css?v=6">
+<link rel="stylesheet" href="../assets/page.css?v=6">
+<script src="../assets/theme.js?v=6"></script>
 </head>
 <body data-id="risikoprofil">
 
@@ -24,18 +24,11 @@
       <img src="../assets/logo-round.png" alt="" width="44" height="44">
       <span>Skill4Future</span>
     </a>
-    <div class="menu-wrap">
-      <button class="burger" id="menuBtn" type="button" aria-label="Menü" aria-expanded="false" aria-controls="menuPanel"><i></i><i></i><i></i></button>
-      <div class="menu" id="menuPanel" hidden>
-        <a class="m-login" href="../einstieg.html">Einstieg finden</a>
-        <a class="m-link" href="../index.html#lernpfade">Lernpfade</a>
-        <a class="m-link" href="../index.html#bereiche">Bereiche</a>
-        <a class="m-link" href="../index.html#alle">Alle Themen</a>
-        <a class="m-link" href="../downloads.html">Gratis-Vorlagen</a>
-        <a class="m-link" href="../ueber-uns.html">Über uns</a>
-        <a class="m-link" href="../datenschutz.html">Datenschutz</a>
-      </div>
-    </div>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="../index.html#alle" aria-current="true">Lernen</a>
+      <a href="../test.html">Testen</a>
+      <a href="../downloads.html">Vorlagen</a>
+    </nav>
   </div>
 </header>
 
@@ -45,13 +38,12 @@
   <div class="topic-hero">
     <div class="topic-hero__in">
       <nav class="crumbs" aria-label="Pfad">
-        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../index.html#investition">Investition</a><span aria-hidden="true">/</span><span class="current">Risikoprofil</span>
+        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../lernen/geld-anlegen.html">Sparen und anlegen</a><span aria-hidden="true">/</span><span class="current">Risikoprofil</span>
       </nav>
-      <a class="badge" href="../index.html#investition">Investition</a>
       <h1>Risikoprofil und Anlagestrategie</h1>
       <div class="lead"><p>Dein Risikoprofil beschreibt, wie viel Schwankung du finanziell und emotional aushältst. Es hilft dir, eine Anlagestrategie zu wählen, die zu dir passt, und in unruhigen Marktphasen nicht überstürzt zu verkaufen.</p>
 </div>
-      <p class="meta">Lesezeit ca. 3 Min. · Stand Oktober 2026</p>
+      <p class="meta">Lesezeit ca. 4 Min. · Stand Oktober 2026</p>
     </div>
   </div>
 
@@ -77,6 +69,11 @@
 <section class="sec" id="haeufige-fehler"><h2>Häufige Fehler</h2>
 <ul><li><strong>Risikobereitschaft überschätzen:</strong> In Börsenhochs fühlt sich Risiko harmlos an, im Absturz nicht.</li><li><strong>Keine Reserve:</strong> Ohne Notgroschen musst du Anlagen im schlechtesten Moment verkaufen.</li><li><strong>Das Profil nie überprüfen:</strong> Lebenslagen ändern sich.</li><li><strong>Nur auf Rendite schauen:</strong> Mehr Rendite gibt es nur mit mehr Risiko.</li><li><strong>Fragebogen beschönigen:</strong> Ein ehrliches Profil schützt dich.</li></ul>
 </section>
+<section class="sec quizsec" id="kurztest"><h2>Kurztest</h2>
+<div class="quiz" role="group"><p class="quiz__q">Du brauchst dein Geld in zwei Jahren. Gehört es in Aktien?</p><button type="button" class="quiz__a" data-ok="0">Ja, zwei Jahre reichen immer</button><button type="button" class="quiz__a" data-ok="1">Nein, die Zeit ist zu kurz</button><button type="button" class="quiz__a" data-ok="0">Ja, wenn die Börse gerade steigt</button><p class="quiz__why" aria-live="polite" hidden>Für Geld, das du in weniger als drei bis fünf Jahren brauchst, sind Aktien zu unsicher.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Was ist der Unterschied zwischen Risikofähigkeit und Risikobereitschaft?</p><button type="button" class="quiz__a" data-ok="1">Was du dir leisten kannst und was du aushältst</button><button type="button" class="quiz__a" data-ok="0">Was die Bank will und was du willst</button><button type="button" class="quiz__a" data-ok="0">Es gibt keinen</button><p class="quiz__why" aria-live="polite" hidden>Beides muss passen: dein Geldbeutel und deine Nerven.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Welche Frage zeigt am ehesten, wie viel Risiko zu dir passt?</p><button type="button" class="quiz__a" data-ok="0">Wie hoch war die Rendite im letzten Jahr?</button><button type="button" class="quiz__a" data-ok="0">Was kaufen meine Freunde?</button><button type="button" class="quiz__a" data-ok="1">Was mache ich, wenn mein Depot um 30 % fällt?</button><p class="quiz__why" aria-live="polite" hidden>In guten Zeiten überschätzen sich viele.</p></div>
+</section>
 <section class="sec checks" id="checkliste"><h2>Checkliste</h2>
 <p class="progress" aria-live="polite"></p>
 <ul class="checklist"><li><label><input type="checkbox" autocomplete="off"><span>Ich habe einen Notgroschen.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich kenne meinen Anlagehorizont für jedes Ziel.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich habe überlegt, wie ich bei einem Kursrückgang von 30 % reagieren würde.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich habe meine Strategie schriftlich festgehalten.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich überprüfe mein Profil bei grossen Lebensveränderungen.</span></label></li></ul>
@@ -86,12 +83,12 @@
 <ul><li><a class="ext" href="https://www.finma.ch/de/" target="_blank" rel="noopener noreferrer">FINMA: Finanzdienstleistungsgesetz und Anlegerschutz</a></li><li><a class="ext" href="https://www.fedlex.admin.ch/eli/cc/2019/758/de" target="_blank" rel="noopener noreferrer">Finanzdienstleistungsgesetz (FIDLEG) auf Fedlex</a></li><li><a class="ext" href="https://www.swissbanking.ch/de" target="_blank" rel="noopener noreferrer">Schweizerische Bankiervereinigung</a></li></ul>
 </section>
 
-        <section class="related"><h2>Verwandte Themen</h2><div class="rel-grid"><a class="rel" href="vorsorgeluecke.html"><small>Vorsorge</small><span>Vorsorgelücken</span></a><a class="rel" href="strategien.html"><small>Allokation</small><span>Strategien</span></a><a class="rel" href="aktien.html"><small>Investition</small><span>Aktien</span></a></div></section>
-        <nav class="pn-wrap" aria-label="Weitere Themen in diesem Bereich"><a class="pn prev" href="krypto.html"><small>Zurück</small>Krypto</a><a class="pn next" href="zinseszins.html"><small>Weiter</small>Zinseszins</a></nav>
+        <div class="testbox"><p><strong>Sitzt das Wissen?</strong>Zehn Fragen zum Gebiet «Sparen und anlegen».</p><a class="btn" href="../test.html?bereich=geld-anlegen">Test machen</a></div>
+        <nav class="pn-wrap" aria-label="Weitere Themen in diesem Bereich"><a class="pn prev" href="zinseszins.html"><small>Zurück</small>Zinseszins</a><a class="pn next" href="etf.html"><small>Weiter</small>ETFs &amp; Fonds</a></nav>
       </article>
       <aside class="toc" aria-label="Inhalt dieser Seite">
         <p>Auf dieser Seite</p>
-        <ol><li><a href="#auf-einen-blick">Auf einen Blick</a></li><li><a href="#so-funktioniert-s">So funktioniert's</a></li><li><a href="#beispiel-zwei-menschen-zwei-profile">Beispiel: Zwei Menschen, zwei Profile</a></li><li><a href="#haeufige-fehler">Häufige Fehler</a></li><li><a href="#checkliste">Checkliste</a></li><li><a href="#quellen">Quellen</a></li></ol>
+        <ol><li><a href="#auf-einen-blick">Auf einen Blick</a></li><li><a href="#so-funktioniert-s">So funktioniert's</a></li><li><a href="#beispiel-zwei-menschen-zwei-profile">Beispiel: Zwei Menschen, zwei Profile</a></li><li><a href="#haeufige-fehler">Häufige Fehler</a></li><li><a href="#kurztest">Kurztest</a></li><li><a href="#checkliste">Checkliste</a></li><li><a href="#quellen">Quellen</a></li></ol>
       </aside>
     </div>
   </div>
@@ -102,13 +99,12 @@
   <div class="site-footer__in">
     <a class="fname" href="../index.html">Skill4Future</a>
     <span>Allgemeine Information, keine Anlage-, Steuer- oder Rechtsberatung.</span>
-    <a href="../datenschutz.html">Datenschutz: Wir speichern nichts</a>
+    <span class="fl"><a href="../ueber-uns.html">Über uns</a> <a href="../datenschutz.html">Datenschutz</a></span>
   </div>
 </footer>
 
-<script src="../assets/menu.js?v=5"></script>
-<script src="../assets/nodes.js?v=5"></script>
-<script src="../assets/page.js?v=5"></script>
-<script src="../assets/rechner.js?v=5"></script>
+<script src="../assets/nodes.js?v=6"></script>
+<script src="../assets/page.js?v=6"></script>
+<script src="../assets/rechner.js?v=6"></script>
 </body>
 </html>

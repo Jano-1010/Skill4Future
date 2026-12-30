@@ -11,9 +11,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon-192.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/site.css?v=5">
-<link rel="stylesheet" href="../assets/page.css?v=5">
-<script src="../assets/theme.js?v=5"></script>
+<link rel="stylesheet" href="../assets/site.css?v=6">
+<link rel="stylesheet" href="../assets/page.css?v=6">
+<script src="../assets/theme.js?v=6"></script>
 </head>
 <body data-id="reise">
 
@@ -24,18 +24,11 @@
       <img src="../assets/logo-round.png" alt="" width="44" height="44">
       <span>Skill4Future</span>
     </a>
-    <div class="menu-wrap">
-      <button class="burger" id="menuBtn" type="button" aria-label="Menü" aria-expanded="false" aria-controls="menuPanel"><i></i><i></i><i></i></button>
-      <div class="menu" id="menuPanel" hidden>
-        <a class="m-login" href="../einstieg.html">Einstieg finden</a>
-        <a class="m-link" href="../index.html#lernpfade">Lernpfade</a>
-        <a class="m-link" href="../index.html#bereiche">Bereiche</a>
-        <a class="m-link" href="../index.html#alle">Alle Themen</a>
-        <a class="m-link" href="../downloads.html">Gratis-Vorlagen</a>
-        <a class="m-link" href="../ueber-uns.html">Über uns</a>
-        <a class="m-link" href="../datenschutz.html">Datenschutz</a>
-      </div>
-    </div>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="../index.html#alle" aria-current="true">Lernen</a>
+      <a href="../test.html">Testen</a>
+      <a href="../downloads.html">Vorlagen</a>
+    </nav>
   </div>
 </header>
 
@@ -45,13 +38,12 @@
   <div class="topic-hero">
     <div class="topic-hero__in">
       <nav class="crumbs" aria-label="Pfad">
-        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../index.html#versicherung">Versicherung</a><span aria-hidden="true">/</span><span class="current">Reise</span>
+        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../lernen/versicherungen.html">Versicherungen</a><span aria-hidden="true">/</span><span class="current">Reise</span>
       </nav>
-      <a class="badge" href="../index.html#versicherung">Versicherung</a>
       <h1>Reiseversicherung</h1>
       <div class="lead"><p>Eine Reiseversicherung schützt dich vor finanziellen Folgen, wenn unterwegs etwas schiefgeht: Krankheit im Ausland, Rückreise, verlorenes Gepäck oder eine Reise, die du nicht antreten kannst. Sie ergänzt die Krankenkasse, die im Ausland nur begrenzt zahlt.</p>
 </div>
-      <p class="meta">Lesezeit ca. 3 Min. · Stand Oktober 2026</p>
+      <p class="meta">Lesezeit ca. 4 Min. · Stand Oktober 2026</p>
     </div>
   </div>
 
@@ -76,6 +68,11 @@
 <section class="sec" id="haeufige-fehler"><h2>Häufige Fehler</h2>
 <ul><li><strong>Zu spät abschliessen:</strong> Die Annullierungsversicherung gilt nur für Ereignisse nach Vertragsabschluss. Schliesse sie direkt nach der Buchung ab.</li><li><strong>Vorerkrankungen verschweigen:</strong> Chronische Krankheiten sind oft eingeschränkt oder ausgeschlossen.</li><li><strong>Sportarten nicht prüfen:</strong> Skifahren abseits der Piste, Tauchen oder Bergsteigen sind in manchen Policen ausgeschlossen.</li><li><strong>Notrufnummer nicht dabei:</strong> Speichere die Assistance-Nummer im Handy und trage sie bei dir.</li><li><strong>Doppelt zahlen:</strong> Kreditkarte, Zusatzversicherung und Reisepaket decken oft das Gleiche.</li></ul>
 </section>
+<section class="sec quizsec" id="kurztest"><h2>Kurztest</h2>
+<div class="quiz" role="group"><p class="quiz__q">Wann schliesst du eine Annullierungskostenversicherung am besten ab?</p><button type="button" class="quiz__a" data-ok="0">Am Flughafen</button><button type="button" class="quiz__a" data-ok="1">Direkt nach der Buchung</button><button type="button" class="quiz__a" data-ok="0">Wenn du krank wirst</button><p class="quiz__why" aria-live="polite" hidden>Sie gilt nur für Ereignisse nach dem Abschluss.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Wie viel zahlt die Grundversicherung bei einem Notfall im Ausland höchstens?</p><button type="button" class="quiz__a" data-ok="0">Immer alles</button><button type="button" class="quiz__a" data-ok="0">Gar nichts</button><button type="button" class="quiz__a" data-ok="1">Das Doppelte der Kosten in der Schweiz</button><p class="quiz__why" aria-live="polite" hidden>In Ländern wie den USA reicht das oft nicht.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Was prüfst du, bevor du eine Reiseversicherung kaufst?</p><button type="button" class="quiz__a" data-ok="1">Ob Kreditkarte oder Zusatzversicherung das schon decken</button><button type="button" class="quiz__a" data-ok="0">Ob das Hotel einen Pool hat</button><button type="button" class="quiz__a" data-ok="0">Ob dein Hausrat versichert ist</button><p class="quiz__why" aria-live="polite" hidden>Doppelter Schutz kostet nur Geld.</p></div>
+</section>
 <section class="sec checks" id="checkliste"><h2>Checkliste</h2>
 <p class="progress" aria-live="polite"></p>
 <ul class="checklist"><li><label><input type="checkbox" autocomplete="off"><span>Ich habe geprüft, was meine Krankenkasse im Ausland zahlt.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich weiss, was meine Kreditkarte und Zusatzversicherung abdecken.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Für Reisen ausserhalb Europas habe ich eine zusätzliche Auslanddeckung.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Die Annullierungsversicherung ist direkt nach der Buchung abgeschlossen.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Die Notrufnummer der Assistance ist in meinem Handy gespeichert.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich habe Vorerkrankungen und Sportarten in den Bedingungen geprüft.</span></label></li></ul>
@@ -85,12 +82,12 @@
 <ul><li><a class="ext" href="https://www.bag.admin.ch/de/krankenversicherung" target="_blank" rel="noopener noreferrer">Bundesamt für Gesundheit: Krankenversicherung im Ausland</a></li><li><a class="ext" href="https://www.eda.admin.ch/" target="_blank" rel="noopener noreferrer">EDA: Reisehinweise und Länderinformationen</a></li><li><a class="ext" href="https://www.svv.ch/de" target="_blank" rel="noopener noreferrer">Schweizerischer Versicherungsverband SVV</a></li></ul>
 </section>
 
-        <section class="related"><h2>Verwandte Themen</h2><div class="rel-grid"><a class="rel" href="zusatzversicherung.html"><small>Versicherung</small><span>Zusatzvers.</span></a><a class="rel" href="kvg-grundversicherung.html"><small>Versicherung</small><span>Krankenkasse</span></a></div></section>
+        <div class="testbox"><p><strong>Sitzt das Wissen?</strong>Zehn Fragen zum Gebiet «Versicherungen».</p><a class="btn" href="../test.html?bereich=versicherungen">Test machen</a></div>
         <nav class="pn-wrap" aria-label="Weitere Themen in diesem Bereich"><a class="pn prev" href="rechtsschutz.html"><small>Zurück</small>Rechtsschutz</a><a class="pn next" href="motorfahrzeug.html"><small>Weiter</small>Motorfahrzeug</a></nav>
       </article>
       <aside class="toc" aria-label="Inhalt dieser Seite">
         <p>Auf dieser Seite</p>
-        <ol><li><a href="#auf-einen-blick">Auf einen Blick</a></li><li><a href="#so-funktioniert-s">So funktioniert's</a></li><li><a href="#beispiel-ein-unfall-im-ausland">Beispiel: Ein Unfall im Ausland</a></li><li><a href="#haeufige-fehler">Häufige Fehler</a></li><li><a href="#checkliste">Checkliste</a></li><li><a href="#quellen">Quellen</a></li></ol>
+        <ol><li><a href="#auf-einen-blick">Auf einen Blick</a></li><li><a href="#so-funktioniert-s">So funktioniert's</a></li><li><a href="#beispiel-ein-unfall-im-ausland">Beispiel: Ein Unfall im Ausland</a></li><li><a href="#haeufige-fehler">Häufige Fehler</a></li><li><a href="#kurztest">Kurztest</a></li><li><a href="#checkliste">Checkliste</a></li><li><a href="#quellen">Quellen</a></li></ol>
       </aside>
     </div>
   </div>
@@ -101,13 +98,12 @@
   <div class="site-footer__in">
     <a class="fname" href="../index.html">Skill4Future</a>
     <span>Allgemeine Information, keine Anlage-, Steuer- oder Rechtsberatung.</span>
-    <a href="../datenschutz.html">Datenschutz: Wir speichern nichts</a>
+    <span class="fl"><a href="../ueber-uns.html">Über uns</a> <a href="../datenschutz.html">Datenschutz</a></span>
   </div>
 </footer>
 
-<script src="../assets/menu.js?v=5"></script>
-<script src="../assets/nodes.js?v=5"></script>
-<script src="../assets/page.js?v=5"></script>
-<script src="../assets/rechner.js?v=5"></script>
+<script src="../assets/nodes.js?v=6"></script>
+<script src="../assets/page.js?v=6"></script>
+<script src="../assets/rechner.js?v=6"></script>
 </body>
 </html>

@@ -63,7 +63,7 @@
       var nav = document.createElement("span");
       nav.className = "pl-nav";
       if (pos > 0) { nav.appendChild(link(step(pos - 1), "Zurück", "pl-back")); }
-      nav.appendChild(last ? link(root + "index.html#lernpfade", "Pfad abschliessen", "pl-next") : link(step(pos + 1), "Weiter", "pl-next"));
+      nav.appendChild(last ? link(root + "test.html", "Zum Test", "pl-next") : link(step(pos + 1), "Weiter", "pl-next"));
       w.appendChild(nav);
       return w;
     };

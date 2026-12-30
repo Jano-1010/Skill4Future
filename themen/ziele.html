@@ -11,9 +11,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon-192.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/site.css?v=5">
-<link rel="stylesheet" href="../assets/page.css?v=5">
-<script src="../assets/theme.js?v=5"></script>
+<link rel="stylesheet" href="../assets/site.css?v=6">
+<link rel="stylesheet" href="../assets/page.css?v=6">
+<script src="../assets/theme.js?v=6"></script>
 </head>
 <body data-id="ziele">
 
@@ -24,18 +24,11 @@
       <img src="../assets/logo-round.png" alt="" width="44" height="44">
       <span>Skill4Future</span>
     </a>
-    <div class="menu-wrap">
-      <button class="burger" id="menuBtn" type="button" aria-label="Menü" aria-expanded="false" aria-controls="menuPanel"><i></i><i></i><i></i></button>
-      <div class="menu" id="menuPanel" hidden>
-        <a class="m-login" href="../einstieg.html">Einstieg finden</a>
-        <a class="m-link" href="../index.html#lernpfade">Lernpfade</a>
-        <a class="m-link" href="../index.html#bereiche">Bereiche</a>
-        <a class="m-link" href="../index.html#alle">Alle Themen</a>
-        <a class="m-link" href="../downloads.html">Gratis-Vorlagen</a>
-        <a class="m-link" href="../ueber-uns.html">Über uns</a>
-        <a class="m-link" href="../datenschutz.html">Datenschutz</a>
-      </div>
-    </div>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="../index.html#alle" aria-current="true">Lernen</a>
+      <a href="../test.html">Testen</a>
+      <a href="../downloads.html">Vorlagen</a>
+    </nav>
   </div>
 </header>
 
@@ -45,9 +38,8 @@
   <div class="topic-hero">
     <div class="topic-hero__in">
       <nav class="crumbs" aria-label="Pfad">
-        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../index.html#persoenlichkeit">Ich</a><span aria-hidden="true">/</span><span class="current">Ziele setzen</span>
+        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../lernen/persoenlichkeit.html">Persönlichkeit</a><span aria-hidden="true">/</span><span class="current">Ziele setzen</span>
       </nav>
-      <a class="badge" href="../index.html#persoenlichkeit">Persönlichkeitsentwicklung</a>
       <h1>Ziele setzen und erreichen</h1>
       <div class="lead"><p>Ein Wunsch wird zum Ziel, wenn klar ist, was du bis wann tust. Der Unterschied liegt selten in der Motivation, sondern in einem Plan, der auch an schlechten Tagen funktioniert.</p>
 </div>
@@ -81,6 +73,7 @@
 <section class="sec quizsec" id="kurztest"><h2>Kurztest</h2>
 <div class="quiz" role="group"><p class="quiz__q">Welches Ziel ist am klarsten formuliert?</p><button type="button" class="quiz__a" data-ok="0">Ich will mehr sparen</button><button type="button" class="quiz__a" data-ok="1">Ich spare bis 30. Juni CHF 600 mit CHF 100 pro Monat</button><button type="button" class="quiz__a" data-ok="0">Ich gebe weniger Geld aus</button><p class="quiz__why" aria-live="polite" hidden>Betrag, Frist und Verhalten sind festgelegt. Du weisst jederzeit, ob du auf Kurs bist.</p></div>
 <div class="quiz" role="group"><p class="quiz__q">Du hast einen Trainingstag verpasst. Was hilft am meisten?</p><button type="button" class="quiz__a" data-ok="0">Am nächsten Tag doppelt trainieren</button><button type="button" class="quiz__a" data-ok="0">Nächsten Monat neu anfangen</button><button type="button" class="quiz__a" data-ok="1">Beim nächsten geplanten Termin normal weitermachen</button><p class="quiz__why" aria-live="polite" hidden>Ein Aussetzer schadet kaum. Entscheidend ist, dass daraus keine Serie wird.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Welcher Plan hilft dir am ehesten, dranzubleiben?</p><button type="button" class="quiz__a" data-ok="1">«Wenn ich am Dienstag nach Hause komme, lerne ich zehn Minuten»</button><button type="button" class="quiz__a" data-ok="0">«Ich lerne, sobald ich motiviert bin»</button><button type="button" class="quiz__a" data-ok="0">«Ich ändere ab Montag fünf Dinge gleichzeitig»</button><p class="quiz__why" aria-live="polite" hidden>Ein fester Auslöser und ein kleiner Schritt schlagen gute Vorsätze.</p></div>
 </section>
 <section class="sec checks" id="checkliste"><h2>Checkliste</h2>
 <p class="progress" aria-live="polite"></p>
@@ -91,7 +84,7 @@
 <ul><li><a class="ext" href="https://www.feel-ok.ch/" target="_blank" rel="noopener noreferrer">feel-ok.ch: Informationen für Jugendliche</a></li><li><a class="ext" href="https://www.berufsberatung.ch/" target="_blank" rel="noopener noreferrer">berufsberatung.ch: Laufbahn planen</a></li></ul>
 </section>
 
-        <section class="related"><h2>Verwandte Themen</h2><div class="rel-grid"><a class="rel" href="selbstkenntnis.html"><small>Ich</small><span>Selbstkenntnis</span></a><a class="rel" href="organisation.html"><small>Alltag</small><span>Organisation</span></a><a class="rel" href="stress.html"><small>Ich</small><span>Druck &amp; Stress</span></a></div></section>
+        <div class="testbox"><p><strong>Sitzt das Wissen?</strong>Zehn Fragen zum Gebiet «Persönlichkeit».</p><a class="btn" href="../test.html?bereich=persoenlichkeit">Test machen</a></div>
         <nav class="pn-wrap" aria-label="Weitere Themen in diesem Bereich"><a class="pn prev" href="selbstkenntnis.html"><small>Zurück</small>Selbstkenntnis</a><a class="pn next" href="stress.html"><small>Weiter</small>Druck &amp; Stress</a></nav>
       </article>
       <aside class="toc" aria-label="Inhalt dieser Seite">
@@ -107,13 +100,12 @@
   <div class="site-footer__in">
     <a class="fname" href="../index.html">Skill4Future</a>
     <span>Allgemeine Information, keine Anlage-, Steuer- oder Rechtsberatung.</span>
-    <a href="../datenschutz.html">Datenschutz: Wir speichern nichts</a>
+    <span class="fl"><a href="../ueber-uns.html">Über uns</a> <a href="../datenschutz.html">Datenschutz</a></span>
   </div>
 </footer>
 
-<script src="../assets/menu.js?v=5"></script>
-<script src="../assets/nodes.js?v=5"></script>
-<script src="../assets/page.js?v=5"></script>
-<script src="../assets/rechner.js?v=5"></script>
+<script src="../assets/nodes.js?v=6"></script>
+<script src="../assets/page.js?v=6"></script>
+<script src="../assets/rechner.js?v=6"></script>
 </body>
 </html>

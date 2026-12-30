@@ -19,11 +19,8 @@
   root.setAttribute("data-theme", current());
 
   function init() {
-    var wrap = document.querySelector(".menu-wrap");
-    if (!wrap) { return; }
-    var right = document.createElement("div");
-    right.className = "head-r";
-    wrap.parentNode.insertBefore(right, wrap);
+    var head = document.querySelector(".site-header__in");
+    if (!head) { return; }
 
     var b = document.createElement("button");
     b.type = "button";
@@ -39,8 +36,7 @@
       chosen = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
       apply(chosen);
     });
-    right.appendChild(b);
-    right.appendChild(wrap);
+    head.appendChild(b);
     b.setAttribute("aria-checked", root.getAttribute("data-theme") === "dark" ? "true" : "false");
   }
 

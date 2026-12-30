@@ -46,6 +46,23 @@ Dazu kommt der Ertrag auf dem Guthaben, der in der Laufzeit nicht besteuert wird
 - **Den Notgroschen vergessen:** Das Geld ist gebunden. Baue zuerst einen [Notgroschen](thema:sparkonto) auf.
 - **Kurz vor der Pensionierung noch voll in Aktien:** Ein Kurseinbruch kurz vor dem Bezug lässt sich nicht mehr aussitzen. Reduziere das Risiko, je näher der Bezug rückt.
 
+## Kurztest
+? Was ist der grosse Vorteil der Säule 3a?
+- Du kannst jederzeit alles abheben
++ Die Einzahlung senkt dein steuerbares Einkommen
+- Der Staat verdoppelt die Einzahlung
+= Dafür ist das Geld gebunden.
+? Bis wann muss die Einzahlung gutgeschrieben sein, damit sie für dieses Jahr zählt?
++ 31. Dezember
+- 31. Januar des nächsten Jahres
+- Bis zur Steuererklärung
+= Zahle bis Mitte Dezember ein, dann reicht es sicher.
+? Was solltest du haben, bevor du in die 3a einzahlst?
+- Ein eigenes Haus
+- Eine Zusatzversicherung
++ Einen Notgroschen
+= An das Geld in der 3a kommst du bei einer kaputten Waschmaschine nicht heran.
+
 ## Checkliste
 - [ ] Ich weiss, ob für mich der kleine oder der grosse 3a-Höchstbetrag gilt.
 - [ ] Mein Notgroschen ist aufgebaut.

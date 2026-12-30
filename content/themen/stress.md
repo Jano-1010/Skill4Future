@@ -59,6 +59,11 @@ Stress ist eine normale Reaktion: Der Körper macht sich bereit, etwas zu leiste
 - Noch schnell neuen Stoff lernen
 - Mit anderen vergleichen, was sie gelernt haben
 = Langes Ausatmen beruhigt den Körper. Neuer Stoff in letzter Minute erhöht den Druck.
+? Deine Belastung hält schon über zwei Wochen an. Was tust du?
+- Weniger schlafen und mehr arbeiten
++ Mit jemandem reden oder Tel. 147 anrufen
+- Es für dich behalten
+= Hilfe holen ist kein Versagen. Tel. 147 ist rund um die Uhr für dich da.
 
 ## Checkliste
 - [ ] Ich kenne meine persönlichen Warnzeichen.

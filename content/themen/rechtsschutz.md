@@ -47,6 +47,23 @@ Eine Rechtsschutzversicherung kostet oft einige hundert Franken pro Jahr. Für v
 - **Alles versichern:** Nimm nur Module, bei denen du ein reales Risiko hast.
 - **Ausschlüsse nicht gelesen:** Frag nach den Rechtsgebieten, die nicht gedeckt sind.
 
+## Kurztest
+? Du hast bereits Streit mit deinem Vermieter und schliesst jetzt einen Rechtsschutz ab. Hilft er?
+- Ja, sofort
++ Nein, bestehende Streitigkeiten sind nicht gedeckt
+- Ja, aber nur zur Hälfte
+= Dazu kommt bei vielen Modulen eine Wartefrist.
+? Was machst du, bevor du einen Anwalt beauftragst?
++ Die Zustimmung der Versicherung holen
+- Die Rechnung im Voraus bezahlen
+- Den Vertrag kündigen
+= Sonst kann die Versicherung die Kosten ablehnen.
+? Welche Stelle hilft bei Mietstreit häufig kostenlos?
+- Die Hausratversicherung
+- Das Steueramt
++ Die Schlichtungsbehörde
+= Sie ist meist der erste und günstigste Weg.
+
 ## Checkliste
 - [ ] Ich habe geprüft, welche Rechtsrisiken in meinem Leben realistisch sind (Miete, Verkehr, Arbeit).
 - [ ] Ich kenne Wartefristen, Höchstsummen und Ausschlüsse meiner Police.

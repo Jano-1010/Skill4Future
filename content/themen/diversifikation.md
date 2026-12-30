@@ -47,6 +47,23 @@ Je breiter gestreut, desto weniger fällt ein einzelner Ausfall ins Gewicht. Ein
 - **Heimatbias:** Der Schweizer Markt ist nur ein kleiner Teil der Weltwirtschaft.
 - **Aus Angst alles in Cash:** Das ist auch ein Klumpen, nämlich mit Kaufkraftrisiko.
 
+## Kurztest
+? Was ist ein Klumpenrisiko?
++ Zu viel Vermögen hängt an einer einzigen Stelle
+- Das Vermögen ist auf viele Länder verteilt
+- Die Gebühren sind zu hoch
+= Fällt diese eine Stelle aus, trifft es fast alles.
+? Du hast 20 gleich grosse Titel und einer wird wertlos. Wie viel verlierst du insgesamt?
+- 20 %
++ 5 %
+- 1 %
+= 100 % geteilt durch 20 Titel ergibt 5 % pro Titel.
+? Wovor schützt Streuung nicht?
+- Vor dem Ausfall einer einzelnen Firma
+- Vor Problemen in nur einer Branche
++ Vor einem Einbruch des ganzen Markts
+= In Krisen sinken oft viele Anlagen gleichzeitig. Das Marktrisiko bleibt.
+
 ## Checkliste
 - [ ] Ich weiss, wie viel meines Vermögens in einer einzelnen Anlage steckt.
 - [ ] Ich halte nicht zu viel Aktien meines Arbeitgebers.

@@ -43,6 +43,23 @@ Eine einzige grössere Behandlung entspricht in diesem Beispiel rund vier Jahren
 - **Zu viele Bausteine:** Prüfe jeden Baustein einzeln auf seinen Nutzen.
 - **Prämienanstieg im Alter ignorieren:** Viele Zusatzprämien steigen mit dem Alter. Schau in den Allgemeinen Versicherungsbedingungen (AVB), wie sich die Prämie entwickelt.
 
+## Kurztest
+? Muss dich jede Krankenkasse in die Zusatzversicherung aufnehmen?
+- Ja, das ist Gesetz
++ Nein, sie darf Fragen zur Gesundheit stellen und ablehnen
+- Ja, aber nur unter 30
+= Aufnehmen muss sie dich nur in der Grundversicherung.
+? Du willst die Zusatzversicherung wechseln. Wann kündigst du die alte?
+- Zuerst, dann suchst du eine neue
+- Am besten sofort per Telefon
++ Erst wenn die neue sicher zugesagt ist
+= Sonst stehst du vielleicht ohne Schutz da.
+? Eine Zahnversicherung kostet CHF 30 pro Monat. Du brauchst nur eine Kontrolle für CHF 200. Lohnt sie sich in diesem Jahr?
++ Nein, die Prämie kostet CHF 360
+- Ja, du sparst CHF 170
+- Ja, weil Zahnärzte teuer sind
+= 30 mal 12 sind CHF 360, mehr als die ganze Kontrolle.
+
 ## Checkliste
 - [ ] Ich weiss, welche Zusatzversicherungen ich habe und was sie kosten.
 - [ ] Ich habe Leistungsgrenzen, Wartefristen und Selbstbehalte in der Police geprüft.

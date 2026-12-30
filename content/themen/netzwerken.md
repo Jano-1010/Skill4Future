@@ -57,6 +57,11 @@ Netzwerken heisst nicht, Visitenkarten zu sammeln. Es bedeutet, Menschen zu kenn
 + Danken und kurz erzählen, wie es war
 - Gleich um den nächsten Gefallen bitten
 = Eine Rückmeldung pflegt die Beziehung und freut die Person.
+? Wann meldest du dich bei deinen Kontakten?
+- Nur wenn du eine Stelle suchst
++ Auch dann, wenn du gerade nichts brauchst
+- Nur an Geburtstagen
+= Wer nur fragt, wenn er etwas will, fällt schnell auf.
 
 ## Checkliste
 - [ ] Ich habe eine Liste mit zwanzig Kontakten.

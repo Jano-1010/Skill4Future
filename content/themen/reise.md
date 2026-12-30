@@ -45,6 +45,23 @@ Mit einer Reiseversicherung mit Assistance organisiert und bezahlt die Versicher
 - **Notrufnummer nicht dabei:** Speichere die Assistance-Nummer im Handy und trage sie bei dir.
 - **Doppelt zahlen:** Kreditkarte, Zusatzversicherung und Reisepaket decken oft das Gleiche.
 
+## Kurztest
+? Wann schliesst du eine Annullierungskostenversicherung am besten ab?
+- Am Flughafen
++ Direkt nach der Buchung
+- Wenn du krank wirst
+= Sie gilt nur für Ereignisse nach dem Abschluss.
+? Wie viel zahlt die Grundversicherung bei einem Notfall im Ausland höchstens?
+- Immer alles
+- Gar nichts
++ Das Doppelte der Kosten in der Schweiz
+= In Ländern wie den USA reicht das oft nicht.
+? Was prüfst du, bevor du eine Reiseversicherung kaufst?
++ Ob Kreditkarte oder Zusatzversicherung das schon decken
+- Ob das Hotel einen Pool hat
+- Ob dein Hausrat versichert ist
+= Doppelter Schutz kostet nur Geld.
+
 ## Checkliste
 - [ ] Ich habe geprüft, was meine Krankenkasse im Ausland zahlt.
 - [ ] Ich weiss, was meine Kreditkarte und Zusatzversicherung abdecken.

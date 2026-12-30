@@ -15,6 +15,23 @@
     { "id": "beruf", "label": "Berufliche Orientierung", "short": "Beruf", "icon": "💼", "order": 3,
       "description": "Den passenden Weg finden, dich bewerben und im Gespräch überzeugen." }
   ],
+  "lernbereiche": [
+    { "id": "geld-im-alltag", "block": "geld", "icon": "🧾", "titel": "Geld im Alltag", "bereiche": ["budget"],
+      "text": "Lohnabrechnung lesen, Budget machen, Schulden vermeiden, Steuern ausfüllen." },
+    { "id": "versicherungen", "block": "geld", "icon": "🛡️", "titel": "Versicherungen", "bereiche": ["versicherung"],
+      "text": "Was du brauchst, was du weglassen kannst und wer im Schadenfall zahlt." },
+    { "id": "vorsorge", "block": "geld", "icon": "🏛️", "titel": "Vorsorge", "bereiche": ["vorsorge"],
+      "text": "AHV, Pensionskasse und Säule 3a: So funktioniert das Geld fürs Alter." },
+    { "id": "geld-anlegen", "block": "geld", "icon": "📈", "titel": "Sparen und anlegen", "bereiche": ["investition", "allokation"],
+      "untertitel": ["Sparen und Anlagen verstehen", "Vermögen aufteilen"],
+      "text": "Vom Notgroschen bis zu Aktien und ETFs, mit Chancen und Risiken." },
+    { "id": "persoenlichkeit", "block": "leben", "icon": "🧠", "titel": "Persönlichkeit", "bereiche": ["persoenlichkeit"],
+      "text": "Stärken kennen, Ziele erreichen und mit Stress umgehen." },
+    { "id": "alltag", "block": "leben", "icon": "🏠", "titel": "Alltag", "bereiche": ["alltag"],
+      "text": "Wohnen, essen, organisieren, miteinander reden und Behördliches erledigen." },
+    { "id": "beruf", "block": "leben", "icon": "💼", "titel": "Beruf", "bereiche": ["beruf"],
+      "text": "Den passenden Weg finden, dich bewerben und den Vertrag verstehen." }
+  ],
   "bereiche": [
     { "id": "budget", "haupt": "geld", "label": "Lohn, Budget und Steuern", "short": "Lohn & Budget", "icon": "🧾", "order": 0,
       "description": "Die Grundlage: Was kommt rein, was geht raus und was bleibt übrig?" },

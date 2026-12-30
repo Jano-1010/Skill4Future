@@ -11,9 +11,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon-192.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/site.css?v=5">
-<link rel="stylesheet" href="../assets/page.css?v=5">
-<script src="../assets/theme.js?v=5"></script>
+<link rel="stylesheet" href="../assets/site.css?v=6">
+<link rel="stylesheet" href="../assets/page.css?v=6">
+<script src="../assets/theme.js?v=6"></script>
 </head>
 <body data-id="rebalancing">
 
@@ -24,18 +24,11 @@
       <img src="../assets/logo-round.png" alt="" width="44" height="44">
       <span>Skill4Future</span>
     </a>
-    <div class="menu-wrap">
-      <button class="burger" id="menuBtn" type="button" aria-label="Menü" aria-expanded="false" aria-controls="menuPanel"><i></i><i></i><i></i></button>
-      <div class="menu" id="menuPanel" hidden>
-        <a class="m-login" href="../einstieg.html">Einstieg finden</a>
-        <a class="m-link" href="../index.html#lernpfade">Lernpfade</a>
-        <a class="m-link" href="../index.html#bereiche">Bereiche</a>
-        <a class="m-link" href="../index.html#alle">Alle Themen</a>
-        <a class="m-link" href="../downloads.html">Gratis-Vorlagen</a>
-        <a class="m-link" href="../ueber-uns.html">Über uns</a>
-        <a class="m-link" href="../datenschutz.html">Datenschutz</a>
-      </div>
-    </div>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="../index.html#alle" aria-current="true">Lernen</a>
+      <a href="../test.html">Testen</a>
+      <a href="../downloads.html">Vorlagen</a>
+    </nav>
   </div>
 </header>
 
@@ -45,13 +38,12 @@
   <div class="topic-hero">
     <div class="topic-hero__in">
       <nav class="crumbs" aria-label="Pfad">
-        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../index.html#allokation">Allokation</a><span aria-hidden="true">/</span><span class="current">Rebalancing</span>
+        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../lernen/geld-anlegen.html">Sparen und anlegen</a><span aria-hidden="true">/</span><span class="current">Rebalancing</span>
       </nav>
-      <a class="badge" href="../index.html#allokation">Vermögensallokation</a>
       <h1>Rebalancing</h1>
       <div class="lead"><p>Durch Kursbewegungen verschiebt sich deine Aufteilung mit der Zeit. Beim Rebalancing bringst du sie auf die geplanten Anteile zurück. So bleibt das Risiko so, wie du es ursprünglich gewählt hast.</p>
 </div>
-      <p class="meta">Lesezeit ca. 3 Min. · Stand Oktober 2026</p>
+      <p class="meta">Lesezeit ca. 4 Min. · Stand Oktober 2026</p>
     </div>
   </div>
 
@@ -77,6 +69,11 @@
 <section class="sec" id="haeufige-fehler"><h2>Häufige Fehler</h2>
 <ul><li><strong>Nie rebalancen:</strong> Das Risiko driftet unbemerkt.</li><li><strong>Zu oft rebalancen:</strong> Kosten und Aufwand übersteigen den Nutzen.</li><li><strong>Gewinner nicht verkaufen wollen:</strong> Rebalancing heisst, Gewinne teilweise zu sichern.</li><li><strong>Kosten ignorieren:</strong> Prüfe Gebühren, bevor du handelst.</li><li><strong>Ohne Zielaufteilung starten:</strong> Ohne Plan gibt es nichts, zu dem du zurückkehren kannst.</li></ul>
 </section>
+<section class="sec quizsec" id="kurztest"><h2>Kurztest</h2>
+<div class="quiz" role="group"><p class="quiz__q">Was machst du beim Rebalancing?</p><button type="button" class="quiz__a" data-ok="0">Alles verkaufen und neu beginnen</button><button type="button" class="quiz__a" data-ok="0">Immer das kaufen, was gerade steigt</button><button type="button" class="quiz__a" data-ok="1">Die geplante Aufteilung wiederherstellen</button><p class="quiz__why" aria-live="polite" hidden>So bleibt das Risiko so hoch, wie du es gewählt hast.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Deine Aktien sind stark gestiegen. Was ist mit deinem Portfolio passiert?</p><button type="button" class="quiz__a" data-ok="1">Es ist riskanter geworden</button><button type="button" class="quiz__a" data-ok="0">Es ist sicherer geworden</button><button type="button" class="quiz__a" data-ok="0">Am Risiko hat sich nichts geändert</button><p class="quiz__why" aria-live="polite" hidden>Der Aktienanteil ist gewachsen, also schwankt das Ganze stärker.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Wie kannst du rebalancen, ohne etwas zu verkaufen?</p><button type="button" class="quiz__a" data-ok="0">Gar nicht</button><button type="button" class="quiz__a" data-ok="1">Neue Einzahlungen in den zu kleinen Teil lenken</button><button type="button" class="quiz__a" data-ok="0">Das Depot zur Bank nebenan zügeln</button><p class="quiz__why" aria-live="polite" hidden>Das spart Gebühren.</p></div>
+</section>
 <section class="sec checks" id="checkliste"><h2>Checkliste</h2>
 <p class="progress" aria-live="polite"></p>
 <ul class="checklist"><li><label><input type="checkbox" autocomplete="off"><span>Ich habe eine Zielaufteilung in Prozent.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich habe festgelegt, wann ich rebalance (Termin oder Schwelle).</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich kenne die Kosten für Käufe und Verkäufe.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich prüfe prioritär, ob neue Einzahlungen die Aufteilung korrigieren können.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich habe den nächsten Termin im Kalender.</span></label></li></ul>
@@ -86,12 +83,12 @@
 <ul><li><a class="ext" href="https://www.swissbanking.ch/de" target="_blank" rel="noopener noreferrer">Schweizerische Bankiervereinigung</a></li><li><a class="ext" href="https://www.estv.admin.ch/" target="_blank" rel="noopener noreferrer">Eidgenössische Steuerverwaltung</a></li><li><a class="ext" href="https://www.six-group.com/de/home.html" target="_blank" rel="noopener noreferrer">SIX: Schweizer Börse</a></li></ul>
 </section>
 
-        <section class="related"><h2>Verwandte Themen</h2><div class="rel-grid"><a class="rel" href="strategien.html"><small>Allokation</small><span>Strategien</span></a><a class="rel" href="etf.html"><small>Investition</small><span>ETFs &amp; Fonds</span></a><a class="rel" href="asset-allocation.html"><small>Allokation</small><span>Asset Allocation</span></a></div></section>
+        <div class="testbox"><p><strong>Sitzt das Wissen?</strong>Zehn Fragen zum Gebiet «Sparen und anlegen».</p><a class="btn" href="../test.html?bereich=geld-anlegen">Test machen</a></div>
         <nav class="pn-wrap" aria-label="Weitere Themen in diesem Bereich"><a class="pn prev" href="strategien.html"><small>Zurück</small>Strategien</a><a class="pn next" href="gesamtvermoegen.html"><small>Weiter</small>Gesamtvermögen</a></nav>
       </article>
       <aside class="toc" aria-label="Inhalt dieser Seite">
         <p>Auf dieser Seite</p>
-        <ol><li><a href="#auf-einen-blick">Auf einen Blick</a></li><li><a href="#so-funktioniert-s">So funktioniert's</a></li><li><a href="#beispiel-ein-jahr-mit-steigenden-aktien">Beispiel: Ein Jahr mit steigenden Aktien</a></li><li><a href="#haeufige-fehler">Häufige Fehler</a></li><li><a href="#checkliste">Checkliste</a></li><li><a href="#quellen">Quellen</a></li></ol>
+        <ol><li><a href="#auf-einen-blick">Auf einen Blick</a></li><li><a href="#so-funktioniert-s">So funktioniert's</a></li><li><a href="#beispiel-ein-jahr-mit-steigenden-aktien">Beispiel: Ein Jahr mit steigenden Aktien</a></li><li><a href="#haeufige-fehler">Häufige Fehler</a></li><li><a href="#kurztest">Kurztest</a></li><li><a href="#checkliste">Checkliste</a></li><li><a href="#quellen">Quellen</a></li></ol>
       </aside>
     </div>
   </div>
@@ -102,13 +99,12 @@
   <div class="site-footer__in">
     <a class="fname" href="../index.html">Skill4Future</a>
     <span>Allgemeine Information, keine Anlage-, Steuer- oder Rechtsberatung.</span>
-    <a href="../datenschutz.html">Datenschutz: Wir speichern nichts</a>
+    <span class="fl"><a href="../ueber-uns.html">Über uns</a> <a href="../datenschutz.html">Datenschutz</a></span>
   </div>
 </footer>
 
-<script src="../assets/menu.js?v=5"></script>
-<script src="../assets/nodes.js?v=5"></script>
-<script src="../assets/page.js?v=5"></script>
-<script src="../assets/rechner.js?v=5"></script>
+<script src="../assets/nodes.js?v=6"></script>
+<script src="../assets/page.js?v=6"></script>
+<script src="../assets/rechner.js?v=6"></script>
 </body>
 </html>

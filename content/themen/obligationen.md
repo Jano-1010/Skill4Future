@@ -4,7 +4,7 @@ bereich: investition
 titel: Obligationen
 kurztitel: Obligationen
 icon: 📜
-reihenfolge: 4
+reihenfolge: 6
 verwandt: anlageklassen, strategien
 stand: Oktober 2026
 ---
@@ -43,6 +43,23 @@ Steigen die Marktzinsen auf 3 %, verliert die Obligation rund 8,5 % an Wert, wei
 - **Schuldner nicht prüfen:** Frag nach Rating und Zahlungsfähigkeit.
 - **Fremdwährungsrisiko übersehen:** Wechselkursverluste können den Zins aufzehren.
 - **Verrechnungssteuer vergessen:** Nicht deklarierte Zinsen führen zu Nachsteuern.
+
+## Kurztest
+? Was machst du, wenn du eine Obligation kaufst?
+- Du wirst Mitbesitzer einer Firma
++ Du leihst einem Staat oder einer Firma Geld
+- Du versicherst dein Vermögen
+= Dafür erhältst du Zins und am Ende dein Geld zurück, wenn der Schuldner zahlen kann.
+? Die Zinsen am Markt steigen. Was passiert mit dem Kurs deiner Obligation?
++ Er sinkt
+- Er steigt
+- Er bleibt immer gleich
+= Neue Obligationen bieten mehr Zins, darum ist deine weniger gefragt.
+? Eine Firma bietet auffällig hohen Zins. Was bedeutet das meist?
+- Die Firma ist besonders sicher
+- Die Bank zahlt mit
++ Das Risiko eines Ausfalls ist höher
+= Hoher Zins ist die Entschädigung für mehr Risiko.
 
 ## Checkliste
 - [ ] Ich weiss, wer der Schuldner ist und wie gut seine Bonität ist.

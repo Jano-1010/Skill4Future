@@ -58,6 +58,11 @@ Die Punkte entscheiden nicht für sie. Sie zeigen ihr aber, warum ihr Bauchgefü
 - Was ist meine grösste Schwäche?
 + In welcher Situation hast du mich stark erlebt?
 = Konkrete Situationen liefern Beispiele, mit denen du etwas anfangen kannst.
+? Was ist eine gute Grundlage für die Berufswahl?
++ Etwas, das du gut kannst und das dir Energie gibt
+- Etwas, das du gut kannst, aber hasst
+- Etwas, das deine Freunde machen
+= Eine Stärke macht dich nicht nur gut, sie macht dir auch Freude.
 
 ## Checkliste
 - [ ] Ich habe meine Lebensbereiche bewertet.

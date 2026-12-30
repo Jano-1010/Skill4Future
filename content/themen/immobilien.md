@@ -4,7 +4,7 @@ bereich: investition
 titel: Immobilien
 kurztitel: Immobilien
 icon: 🏘️
-reihenfolge: 5
+reihenfolge: 7
 verwandt: saeule3a, saeule2, gesamtvermoegen
 stand: Oktober 2026
 ---
@@ -48,6 +48,23 @@ Das Bruttoeinkommen müsste mindestens dreimal so hoch sein: Rund **CHF 132'500 
 - **Unterhalt vergessen:** Dach, Heizung und Fassade kosten regelmässig Geld.
 - **Klumpenrisiko:** Wer fast sein ganzes Vermögen im Haus hat, hängt am Immobilienmarkt.
 - **Amortisation übersehen:** Die zweite Hypothek muss zurückgezahlt werden.
+
+## Kurztest
+? Wie viel Eigenkapital verlangen Banken mindestens für ein Eigenheim?
+- 5 %
+- 10 %
++ 20 %
+= Mindestens 10 % des Kaufpreises dürfen nicht aus der Pensionskasse kommen.
+? Wie hoch dürfen die gerechneten Wohnkosten höchstens sein?
++ Ein Drittel des Bruttoeinkommens
+- Die Hälfte des Bruttoeinkommens
+- Zwei Drittel des Nettoeinkommens
+= Diese Prüfung heisst Tragbarkeit.
+? Warum rechnet die Bank mit rund 5 % Zins, auch wenn der echte Zins tiefer ist?
+- Weil sie 5 % verlangt
++ Damit du die Wohnung auch bei höheren Zinsen bezahlen kannst
+- Weil das Steueramt es vorschreibt
+= Der Puffer schützt dich vor steigenden Zinsen.
 
 ## Checkliste
 - [ ] Ich kenne mein Bruttoeinkommen und meine Fixkosten.

@@ -4,7 +4,7 @@ bereich: investition
 titel: ETFs und Fonds
 kurztitel: ETFs & Fonds
 icon: 📈
-reihenfolge: 2
+reihenfolge: 4
 verwandt: saeule3a, anlageklassen, zinseszins
 stand: Oktober 2026
 ---
@@ -43,6 +43,23 @@ Ein paar Prozentpunkte Kosten können über Jahrzehnte einen Unterschied von meh
 - **Nischen-ETFs für den Kern:** Spezielle Themen sind riskanter als breite Indizes.
 - **Kosten nur am TER messen:** Auch Courtage, Spread und Depotgebühr zählen.
 - **In Panik verkaufen:** Kurseinbrüche gehören zum Anlegen. Wer verkauft, macht Buchverluste zu echten Verlusten.
+
+## Kurztest
+? Was macht ein ETF?
+- Er wählt die besten Aktien des Jahres aus
++ Er bildet einen Index nach
+- Er garantiert einen festen Zins
+= Du kaufst mit einem Kauf Anteile an vielen Firmen.
+? Was sagt dir die TER?
++ Die laufenden Kosten pro Jahr
+- Die Rendite vom letzten Jahr
+- Die Anzahl Firmen im Fonds
+= Dazu kommen die Kosten beim Kauf und Verkauf sowie die Depotgebühr.
+? Die Börse bricht ein und du verkaufst alles. Was passiert?
+- Die Bank ersetzt den Verlust
+- Der Verlust ist aufgehoben
++ Aus dem Buchverlust wird ein echter Verlust
+= Solange du nicht verkaufst, kann sich der Kurs erholen.
 
 ## Checkliste
 - [ ] Ich habe einen Notgroschen, bevor ich anlege.

@@ -11,9 +11,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon-192.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/site.css?v=5">
-<link rel="stylesheet" href="../assets/page.css?v=5">
-<script src="../assets/theme.js?v=5"></script>
+<link rel="stylesheet" href="../assets/site.css?v=6">
+<link rel="stylesheet" href="../assets/page.css?v=6">
+<script src="../assets/theme.js?v=6"></script>
 </head>
 <body data-id="selbstkenntnis">
 
@@ -24,18 +24,11 @@
       <img src="../assets/logo-round.png" alt="" width="44" height="44">
       <span>Skill4Future</span>
     </a>
-    <div class="menu-wrap">
-      <button class="burger" id="menuBtn" type="button" aria-label="Menü" aria-expanded="false" aria-controls="menuPanel"><i></i><i></i><i></i></button>
-      <div class="menu" id="menuPanel" hidden>
-        <a class="m-login" href="../einstieg.html">Einstieg finden</a>
-        <a class="m-link" href="../index.html#lernpfade">Lernpfade</a>
-        <a class="m-link" href="../index.html#bereiche">Bereiche</a>
-        <a class="m-link" href="../index.html#alle">Alle Themen</a>
-        <a class="m-link" href="../downloads.html">Gratis-Vorlagen</a>
-        <a class="m-link" href="../ueber-uns.html">Über uns</a>
-        <a class="m-link" href="../datenschutz.html">Datenschutz</a>
-      </div>
-    </div>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="../index.html#alle" aria-current="true">Lernen</a>
+      <a href="../test.html">Testen</a>
+      <a href="../downloads.html">Vorlagen</a>
+    </nav>
   </div>
 </header>
 
@@ -45,9 +38,8 @@
   <div class="topic-hero">
     <div class="topic-hero__in">
       <nav class="crumbs" aria-label="Pfad">
-        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../index.html#persoenlichkeit">Ich</a><span aria-hidden="true">/</span><span class="current">Selbstkenntnis</span>
+        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../lernen/persoenlichkeit.html">Persönlichkeit</a><span aria-hidden="true">/</span><span class="current">Selbstkenntnis</span>
       </nav>
-      <a class="badge" href="../index.html#persoenlichkeit">Persönlichkeitsentwicklung</a>
       <h1>Selbstkenntnis: Mein Startpunkt und meine Werte</h1>
       <div class="lead"><p>Bevor du planst, wohin du willst, musst du wissen, wo du stehst. Selbstkenntnis heisst, die eigenen Stärken, Grenzen und Werte so gut zu kennen, dass Entscheide leichter fallen.</p>
 </div>
@@ -82,6 +74,7 @@
 <section class="sec quizsec" id="kurztest"><h2>Kurztest</h2>
 <div class="quiz" role="group"><p class="quiz__q">Was beschreibt einen Wert am besten?</p><button type="button" class="quiz__a" data-ok="0">Etwas, das ich besitze</button><button type="button" class="quiz__a" data-ok="1">Etwas, das mir wichtig ist und mein Handeln leitet</button><button type="button" class="quiz__a" data-ok="0">Etwas, das andere von mir erwarten</button><p class="quiz__why" aria-live="polite" hidden>Werte zeigen sich daran, wie du dich entscheidest, wenn du wählen kannst.</p></div>
 <div class="quiz" role="group"><p class="quiz__q">Welche Frage bringt dir die nützlichste Rückmeldung?</p><button type="button" class="quiz__a" data-ok="0">Findest du mich gut?</button><button type="button" class="quiz__a" data-ok="0">Was ist meine grösste Schwäche?</button><button type="button" class="quiz__a" data-ok="1">In welcher Situation hast du mich stark erlebt?</button><p class="quiz__why" aria-live="polite" hidden>Konkrete Situationen liefern Beispiele, mit denen du etwas anfangen kannst.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Was ist eine gute Grundlage für die Berufswahl?</p><button type="button" class="quiz__a" data-ok="1">Etwas, das du gut kannst und das dir Energie gibt</button><button type="button" class="quiz__a" data-ok="0">Etwas, das du gut kannst, aber hasst</button><button type="button" class="quiz__a" data-ok="0">Etwas, das deine Freunde machen</button><p class="quiz__why" aria-live="polite" hidden>Eine Stärke macht dich nicht nur gut, sie macht dir auch Freude.</p></div>
 </section>
 <section class="sec checks" id="checkliste"><h2>Checkliste</h2>
 <p class="progress" aria-live="polite"></p>
@@ -92,7 +85,7 @@
 <ul><li><a class="ext" href="https://www.berufsberatung.ch/" target="_blank" rel="noopener noreferrer">berufsberatung.ch: Interessen und Stärken</a></li><li><a class="ext" href="https://www.feel-ok.ch/" target="_blank" rel="noopener noreferrer">feel-ok.ch: Selbstvertrauen und Stärken</a></li></ul>
 </section>
 
-        <section class="related"><h2>Verwandte Themen</h2><div class="rel-grid"><a class="rel" href="ziele.html"><small>Ich</small><span>Ziele setzen</span></a><a class="rel" href="berufsweg.html"><small>Beruf</small><span>Berufsweg</span></a><a class="rel" href="kommunikation.html"><small>Alltag</small><span>Kommunikation</span></a></div></section>
+        <div class="testbox"><p><strong>Sitzt das Wissen?</strong>Zehn Fragen zum Gebiet «Persönlichkeit».</p><a class="btn" href="../test.html?bereich=persoenlichkeit">Test machen</a></div>
         <nav class="pn-wrap" aria-label="Weitere Themen in diesem Bereich"><span></span><a class="pn next" href="ziele.html"><small>Weiter</small>Ziele setzen</a></nav>
       </article>
       <aside class="toc" aria-label="Inhalt dieser Seite">
@@ -108,13 +101,12 @@
   <div class="site-footer__in">
     <a class="fname" href="../index.html">Skill4Future</a>
     <span>Allgemeine Information, keine Anlage-, Steuer- oder Rechtsberatung.</span>
-    <a href="../datenschutz.html">Datenschutz: Wir speichern nichts</a>
+    <span class="fl"><a href="../ueber-uns.html">Über uns</a> <a href="../datenschutz.html">Datenschutz</a></span>
   </div>
 </footer>
 
-<script src="../assets/menu.js?v=5"></script>
-<script src="../assets/nodes.js?v=5"></script>
-<script src="../assets/page.js?v=5"></script>
-<script src="../assets/rechner.js?v=5"></script>
+<script src="../assets/nodes.js?v=6"></script>
+<script src="../assets/page.js?v=6"></script>
+<script src="../assets/rechner.js?v=6"></script>
 </body>
 </html>

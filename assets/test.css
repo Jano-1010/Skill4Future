@@ -1,0 +1,30 @@
+/* Wissenstest */
+.tst{max-width:720px;margin:0 auto;padding:44px 24px 80px;font-size:18px;line-height:1.5;}
+.tst h1{font-family:var(--font-heading);font-weight:600;font-size:clamp(34px,5.4vw,50px);line-height:1.05;color:var(--s4f-blau);margin-bottom:14px;}
+.tst.is-running h1{font-size:22px;margin-bottom:10px;}
+.tst__lead{font-size:20px;color:var(--s4f-grau);}
+.tst h2{font-family:var(--font-heading);font-weight:600;font-size:22px;line-height:1.25;color:var(--s4f-blau);margin:32px 0 12px;outline:0;}
+.tst h2.tst__q{font-size:clamp(24px,3.8vw,32px);color:var(--s4f-text);margin:26px 0 20px;}
+.tst__alt{margin-top:36px;}
+.wahl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+.wahl button,.antw button{cursor:pointer;text-align:left;font:600 18px/1.35 var(--font-body);padding:16px 18px;border-radius:10px;border:1px solid var(--s4f-blau-300);background:var(--s4f-flaeche);color:var(--s4f-text);}
+.wahl button:hover,.antw button:not([aria-disabled]):hover{border-color:var(--s4f-blau);background:var(--s4f-blau-100);}
+.wahl .wide{grid-column:1/-1;background:var(--s4f-fill);border-color:var(--s4f-fill);color:#fff;}
+.wahl .wide:hover{background:var(--s4f-fill-hover);}
+.tst__nr{color:var(--s4f-grau);font-size:16px;margin-bottom:8px;}
+.tst__bar{height:8px;border-radius:99px;background:var(--s4f-blau-100);overflow:hidden;}
+.tst__bar i{display:block;height:100%;background:var(--s4f-akzent);}
+.antw{display:grid;gap:10px;}
+.antw button{font-weight:400;}
+.antw button[aria-disabled]{cursor:default;}
+.antw .is-right{border:2px solid #2E8B57;font-weight:600;}
+.antw .is-wrong{border:2px solid #C2503F;}
+.antw small{display:block;font-size:15px;font-weight:600;}
+.tst__why{margin:18px 0 0;}
+.tst__why:empty{margin:0;}
+.tst__go{margin-top:18px;display:flex;flex-wrap:wrap;gap:12px;}
+.tst h2.tst__score{font-family:var(--font-heading);font-weight:600;font-size:clamp(40px,8vw,64px);line-height:1;color:var(--s4f-blau);margin:10px 0 14px;outline:0;}
+.tst__lies{list-style:none;margin:0;padding:0;border-top:1px solid var(--s4f-linie);}
+.tst__lies a{display:block;padding:14px 4px;border-bottom:1px solid var(--s4f-linie);font-weight:600;text-decoration:none;}
+.tst__lies a:hover{background:var(--s4f-blau-100);}
+@media (max-width:560px){.tst{padding:28px 18px 56px;}.wahl{grid-template-columns:minmax(0,1fr);}}

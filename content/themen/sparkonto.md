@@ -43,6 +43,23 @@ Zur Teuerung: Bei 2 % Teuerung pro Jahr haben CHF 10'000 nach zehn Jahren nur no
 - **Mehr als CHF 100'000 bei einer Bank:** Ein Teil des Geldes liegt ausserhalb der Einlagensicherung.
 - **Zinsen nicht deklarieren:** Auch kleine Zinsen gehören in die Steuererklärung. Nur so bekommst du die Verrechnungssteuer zurück.
 
+## Kurztest
+? Wie gross sollte dein Notgroschen etwa sein?
+- Ein halber Monatslohn
++ Drei bis sechs Monatsausgaben
+- Zwei Jahreslöhne
+= Bei unsicherem Einkommen eher mehr.
+? Bis zu welchem Betrag ist dein Geld pro Bank geschützt, wenn die Bank Konkurs geht?
+- CHF 10'000
+- CHF 1 Million
++ CHF 100'000
+= Das ist die Einlagensicherung. Sie gilt pro Person und Bank.
+? Warum gehört der Notgroschen nicht an die Börse?
++ Weil du ihn genau dann brauchen könntest, wenn die Kurse tief sind
+- Weil das verboten ist
+- Weil man dort erst ab CHF 50'000 anlegen darf
+= Eine Reserve muss sicher und sofort verfügbar sein.
+
 ## Checkliste
 - [ ] Ich kenne meine monatlichen Fixkosten.
 - [ ] Mein Notgroschen beträgt mindestens drei Monatsausgaben.

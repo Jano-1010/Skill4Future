@@ -62,6 +62,11 @@ Schon zwei mitgebrachte Mittagessen pro Woche sparen rund CHF 80 im Monat.
 + Nach dem Preis pro Kilo oder Liter
 - Nach dem Aktionskleber
 = Nur der Grundpreis macht die Packungen vergleichbar.
+? Take-away kostet CHF 15, das eigene Mittagessen CHF 5. Wie viel sparst du an 20 Arbeitstagen?
+- CHF 100
++ CHF 200
+- CHF 300
+= CHF 10 Unterschied mal 20 Tage ergibt CHF 200 pro Monat.
 
 ## Checkliste
 - [ ] Ich plane mindestens vier Mahlzeiten pro Woche.

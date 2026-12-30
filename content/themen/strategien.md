@@ -50,6 +50,23 @@ Dem steht die höhere Ertragschance bei einem langen Horizont gegenüber. Entsch
 - **Strategiefonds nur wegen des Namens wählen:** Prüfe Aktienanteil, Kosten und Zusammensetzung.
 - **Die Strategie nie anpassen:** Mit dem Alter und der Lebenslage ändert sich, was passt.
 
+## Kurztest
+? Was bestimmt am stärksten, wie riskant eine Anlagestrategie ist?
+- Der Name der Strategie
+- Die Farbe der Broschüre
++ Der Anteil an Aktien
+= Mehr Aktien heisst mehr Chance und mehr Schwankung.
+? Für wen passt eine dynamische Strategie am ehesten?
++ Für jemanden mit langem Horizont und solider Reserve
+- Für jemanden, der nächstes Jahr ein Auto kauft
+- Für jemanden ohne Notgroschen
+= Mit viel Zeit können sich Kurse erholen.
+? Die Hälfte ist in Aktien, die 30 % verlieren. Die andere Hälfte bleibt gleich. Wie viel verlierst du insgesamt?
+- 30 %
++ 15 %
+- 5 %
+= Die Hälfte von 30 % sind 15 %.
+
 ## Checkliste
 - [ ] Ich kenne meinen Anlagehorizont und mein Risikoprofil.
 - [ ] Ich habe eine Zielaufteilung mit Aktienanteil festgelegt.

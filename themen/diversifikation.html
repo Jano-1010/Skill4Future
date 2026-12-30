@@ -11,9 +11,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon-192.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/site.css?v=5">
-<link rel="stylesheet" href="../assets/page.css?v=5">
-<script src="../assets/theme.js?v=5"></script>
+<link rel="stylesheet" href="../assets/site.css?v=6">
+<link rel="stylesheet" href="../assets/page.css?v=6">
+<script src="../assets/theme.js?v=6"></script>
 </head>
 <body data-id="diversifikation">
 
@@ -24,18 +24,11 @@
       <img src="../assets/logo-round.png" alt="" width="44" height="44">
       <span>Skill4Future</span>
     </a>
-    <div class="menu-wrap">
-      <button class="burger" id="menuBtn" type="button" aria-label="Menü" aria-expanded="false" aria-controls="menuPanel"><i></i><i></i><i></i></button>
-      <div class="menu" id="menuPanel" hidden>
-        <a class="m-login" href="../einstieg.html">Einstieg finden</a>
-        <a class="m-link" href="../index.html#lernpfade">Lernpfade</a>
-        <a class="m-link" href="../index.html#bereiche">Bereiche</a>
-        <a class="m-link" href="../index.html#alle">Alle Themen</a>
-        <a class="m-link" href="../downloads.html">Gratis-Vorlagen</a>
-        <a class="m-link" href="../ueber-uns.html">Über uns</a>
-        <a class="m-link" href="../datenschutz.html">Datenschutz</a>
-      </div>
-    </div>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="../index.html#alle" aria-current="true">Lernen</a>
+      <a href="../test.html">Testen</a>
+      <a href="../downloads.html">Vorlagen</a>
+    </nav>
   </div>
 </header>
 
@@ -45,13 +38,12 @@
   <div class="topic-hero">
     <div class="topic-hero__in">
       <nav class="crumbs" aria-label="Pfad">
-        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../index.html#allokation">Allokation</a><span aria-hidden="true">/</span><span class="current">Diversifikation</span>
+        <a href="../index.html">Start</a><span aria-hidden="true">/</span><a href="../lernen/geld-anlegen.html">Sparen und anlegen</a><span aria-hidden="true">/</span><span class="current">Diversifikation</span>
       </nav>
-      <a class="badge" href="../index.html#allokation">Vermögensallokation</a>
       <h1>Diversifikation und Klumpenrisiken</h1>
       <div class="lead"><p>Diversifikation heisst, das Risiko zu streuen: über Anlageklassen, Länder, Branchen, Währungen und Zeitpunkte. Fällt eine Anlage, fangen die anderen den Verlust teilweise auf. Das Gegenteil davon ist das Klumpenrisiko, bei dem zu viel Vermögen an einer einzigen Stelle hängt.</p>
 </div>
-      <p class="meta">Lesezeit ca. 3 Min. · Stand Oktober 2026</p>
+      <p class="meta">Lesezeit ca. 4 Min. · Stand Oktober 2026</p>
     </div>
   </div>
 
@@ -78,6 +70,11 @@
 <section class="sec" id="haeufige-fehler"><h2>Häufige Fehler</h2>
 <ul><li><strong>Pseudo-Diversifikation:</strong> Drei ETFs auf den gleichen Index streuen nichts.</li><li><strong>Aktie des Arbeitgebers:</strong> Verliert die Firma, sind Job und Vermögen betroffen.</li><li><strong>Immobilie als Hauptvermögen:</strong> Wer fast alles im Eigenheim hat, hängt an einem Markt und einem Ort.</li><li><strong>Heimatbias:</strong> Der Schweizer Markt ist nur ein kleiner Teil der Weltwirtschaft.</li><li><strong>Aus Angst alles in Cash:</strong> Das ist auch ein Klumpen, nämlich mit Kaufkraftrisiko.</li></ul>
 </section>
+<section class="sec quizsec" id="kurztest"><h2>Kurztest</h2>
+<div class="quiz" role="group"><p class="quiz__q">Was ist ein Klumpenrisiko?</p><button type="button" class="quiz__a" data-ok="1">Zu viel Vermögen hängt an einer einzigen Stelle</button><button type="button" class="quiz__a" data-ok="0">Das Vermögen ist auf viele Länder verteilt</button><button type="button" class="quiz__a" data-ok="0">Die Gebühren sind zu hoch</button><p class="quiz__why" aria-live="polite" hidden>Fällt diese eine Stelle aus, trifft es fast alles.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Du hast 20 gleich grosse Titel und einer wird wertlos. Wie viel verlierst du insgesamt?</p><button type="button" class="quiz__a" data-ok="0">20 %</button><button type="button" class="quiz__a" data-ok="1">5 %</button><button type="button" class="quiz__a" data-ok="0">1 %</button><p class="quiz__why" aria-live="polite" hidden>100 % geteilt durch 20 Titel ergibt 5 % pro Titel.</p></div>
+<div class="quiz" role="group"><p class="quiz__q">Wovor schützt Streuung nicht?</p><button type="button" class="quiz__a" data-ok="0">Vor dem Ausfall einer einzelnen Firma</button><button type="button" class="quiz__a" data-ok="0">Vor Problemen in nur einer Branche</button><button type="button" class="quiz__a" data-ok="1">Vor einem Einbruch des ganzen Markts</button><p class="quiz__why" aria-live="polite" hidden>In Krisen sinken oft viele Anlagen gleichzeitig. Das Marktrisiko bleibt.</p></div>
+</section>
 <section class="sec checks" id="checkliste"><h2>Checkliste</h2>
 <p class="progress" aria-live="polite"></p>
 <ul class="checklist"><li><label><input type="checkbox" autocomplete="off"><span>Ich weiss, wie viel meines Vermögens in einer einzelnen Anlage steckt.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich halte nicht zu viel Aktien meines Arbeitgebers.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Mein Portfolio enthält Anlagen aus verschiedenen Ländern und Branchen.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich kenne meinen Anteil in Fremdwährungen.</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Ich habe geprüft, was in meinen Fonds tatsächlich steckt.</span></label></li></ul>
@@ -87,12 +84,12 @@
 <ul><li><a class="ext" href="https://www.six-group.com/de/home.html" target="_blank" rel="noopener noreferrer">SIX: Swiss Market Index und Börse</a></li><li><a class="ext" href="https://www.snb.ch/de" target="_blank" rel="noopener noreferrer">Schweizerische Nationalbank</a></li><li><a class="ext" href="https://www.swissbanking.ch/de" target="_blank" rel="noopener noreferrer">Schweizerische Bankiervereinigung</a></li></ul>
 </section>
 
-        <section class="related"><h2>Verwandte Themen</h2><div class="rel-grid"><a class="rel" href="aktien.html"><small>Investition</small><span>Aktien</span></a><a class="rel" href="krypto.html"><small>Investition</small><span>Krypto</span></a><a class="rel" href="gesamtvermoegen.html"><small>Allokation</small><span>Gesamtvermögen</span></a></div></section>
+        <div class="testbox"><p><strong>Sitzt das Wissen?</strong>Zehn Fragen zum Gebiet «Sparen und anlegen».</p><a class="btn" href="../test.html?bereich=geld-anlegen">Test machen</a></div>
         <nav class="pn-wrap" aria-label="Weitere Themen in diesem Bereich"><a class="pn prev" href="anlageklassen.html"><small>Zurück</small>Anlageklassen</a><a class="pn next" href="strategien.html"><small>Weiter</small>Strategien</a></nav>
       </article>
       <aside class="toc" aria-label="Inhalt dieser Seite">
         <p>Auf dieser Seite</p>
-        <ol><li><a href="#auf-einen-blick">Auf einen Blick</a></li><li><a href="#so-funktioniert-s">So funktioniert's</a></li><li><a href="#beispiel-wie-stark-trifft-ein-totalausfall">Beispiel: Wie stark trifft ein Totalausfall?</a></li><li><a href="#haeufige-fehler">Häufige Fehler</a></li><li><a href="#checkliste">Checkliste</a></li><li><a href="#quellen">Quellen</a></li></ol>
+        <ol><li><a href="#auf-einen-blick">Auf einen Blick</a></li><li><a href="#so-funktioniert-s">So funktioniert's</a></li><li><a href="#beispiel-wie-stark-trifft-ein-totalausfall">Beispiel: Wie stark trifft ein Totalausfall?</a></li><li><a href="#haeufige-fehler">Häufige Fehler</a></li><li><a href="#kurztest">Kurztest</a></li><li><a href="#checkliste">Checkliste</a></li><li><a href="#quellen">Quellen</a></li></ol>
       </aside>
     </div>
   </div>
@@ -103,13 +100,12 @@
   <div class="site-footer__in">
     <a class="fname" href="../index.html">Skill4Future</a>
     <span>Allgemeine Information, keine Anlage-, Steuer- oder Rechtsberatung.</span>
-    <a href="../datenschutz.html">Datenschutz: Wir speichern nichts</a>
+    <span class="fl"><a href="../ueber-uns.html">Über uns</a> <a href="../datenschutz.html">Datenschutz</a></span>
   </div>
 </footer>
 
-<script src="../assets/menu.js?v=5"></script>
-<script src="../assets/nodes.js?v=5"></script>
-<script src="../assets/page.js?v=5"></script>
-<script src="../assets/rechner.js?v=5"></script>
+<script src="../assets/nodes.js?v=6"></script>
+<script src="../assets/page.js?v=6"></script>
+<script src="../assets/rechner.js?v=6"></script>
 </body>
 </html>

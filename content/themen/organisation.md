@@ -55,6 +55,11 @@ Organisiert sein ist keine Charaktereigenschaft, sondern ein System. Wer Termine
 + Wichtiges ohne Termindruck
 - Unwichtiges und Dringendes
 = Niemand mahnt dich zum Lernen oder Vorsorgen. Gib solchen Dingen einen fixen Termin.
+? Eine Aufgabe dauert eine Minute. Was machst du damit?
+- Auf die Liste für nächste Woche setzen
+- Im Kopf behalten
++ Sofort erledigen
+= Was weniger als zwei Minuten dauert, ist schneller gemacht als aufgeschrieben.
 
 ## Checkliste
 - [ ] Ich nutze genau einen Kalender.

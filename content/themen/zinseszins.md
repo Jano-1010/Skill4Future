@@ -4,7 +4,7 @@ bereich: investition
 titel: Zinseszins-Effekt
 kurztitel: Zinseszins
 icon: 🔁
-reihenfolge: 8
+reihenfolge: 2
 verwandt: etf, saeule3a, sparkonto
 stand: Oktober 2026
 ---
@@ -41,6 +41,23 @@ Der Unterschied zwischen 30 und 40 Jahren: Du zahlst nur CHF 36'000 mehr ein, er
 - **Renditeversprechen glauben:** Konstante Renditen gibt es nur im Modell. Reale Renditen schwanken.
 - **Pausieren bei Kurseinbrüchen:** Wer in schlechten Zeiten weiter einzahlt, kauft günstig.
 - **Teuerung vergessen:** Ein Endwert in Franken sagt nichts über die Kaufkraft.
+
+## Kurztest
+? Was bedeutet Zinseszins?
+- Du zahlst zweimal Zins
++ Du erhältst Zins auch auf den früheren Zins
+- Der Zins steigt jedes Jahr
+= Darum wächst das Vermögen mit der Zeit immer schneller.
+? Wie lange dauert es bei 4 % Zins etwa, bis sich dein Geld verdoppelt?
+- 4 Jahre
+- 40 Jahre
++ 18 Jahre
+= Die 72er-Regel: 72 geteilt durch 4 ergibt 18.
+? Was bringt beim langfristigen Sparen besonders viel?
++ Früh anfangen
+- Den besten Tag abwarten
+- Möglichst oft die Anlage wechseln
+= Zeit wirkt stärker als viele denken.
 
 ## Checkliste
 - [ ] Ich weiss, wie lange ich sparen kann.

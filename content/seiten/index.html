@@ -1,69 +1,27 @@
 ---
 titel: Skill4Future – Kompetenzen fürs Leben
-beschreibung: Gratis Lernplattform für junge Menschen in der Schweiz: Geld, Persönlichkeit, Alltag und Beruf. Ohne Konto, ohne Datenspeicherung.
+beschreibung: Gratis lernen und selber testen: Geld, Versicherungen, Vorsorge, Alltag und Beruf in der Schweiz. Ohne Konto, ohne Datenspeicherung.
 css: index
-js: nodes, index
+js:
 ---
-<main class="page-main">
+<main>
   <section class="start">
-    <span class="badge">Kompetenzen fürs Leben</span>
     <h1>Was dir die Schule nicht beigebracht hat.</h1>
-    <p class="lead">Lohn, Wohnung, Bewerbung, Stress, Versicherungen: Skill4Future erklärt dir, was du im echten Leben in der Schweiz brauchst. Gratis, ohne Konto und ohne dass wir etwas über dich speichern.</p>
+    <p class="lead">Lerne in wenigen Minuten, wie du mit Geld umgehst und deinen Alltag meisterst. Danach testest du dich selbst. Alles ist gratis, ohne Anmeldung.</p>
     <div class="start__cta">
-      <a class="btn" href="einstieg.html">Einstieg finden (2 Minuten)</a>
-      <a class="btn btn--ghost" href="#alle">Alle Themen ansehen</a>
-    </div>
-    <p class="start__dl"><a href="downloads.html">Gratis-Vorlagen: Budget, Bewerbung, Umzug</a></p>
-  </section>
-
-  <section id="lernpfade" class="paths">
-    <div class="paths__in">
-      <span class="kicker">Lernpfade</span>
-      <h2>Wo stehst du gerade?</h2>
-      <p class="paths__lead">Wähle deine Situation. Du bekommst die passenden Themen in der richtigen Reihenfolge.</p>
-      <div class="paths__grid" id="pathGrid">{{PFADKARTEN}}</div>
+      <a class="btn" href="#alle">Lernen</a>
+      <a class="btn btn--ghost" href="test.html">Test machen</a>
     </div>
   </section>
-
-  <section class="hero" aria-labelledby="netzTitel">
-    <h2 class="hero__title" id="netzTitel">Vier Bereiche, ein Netz</h2>
-    <p class="lead">Lieber selbst stöbern? Hier findest du alles nach Bereich.</p>
-    <div class="cross-wrap">
-      <div class="cross" id="cross">
-        <svg class="net" id="net" viewBox="-35 -35 170 170" aria-hidden="true"></svg>
-        <svg class="rings" viewBox="0 0 100 100" aria-hidden="true">
-          <circle cx="50" cy="50" r="44" class="c-bg" fill="#EAF0F8" opacity=".55"></circle>
-          <circle cx="50" cy="50" r="30" class="c-bg" fill="#EAF0F8"></circle>
-          <circle cx="50" cy="50" r="37" fill="none" class="c-ring" stroke="#CBD9EC" stroke-width=".25"></circle>
-          <line x1="50" y1="16" x2="50" y2="84" class="c-axis" stroke="#9DB6D9" stroke-width=".5" stroke-linecap="round"></line>
-          <line x1="16" y1="50" x2="84" y2="50" class="c-axis" stroke="#9DB6D9" stroke-width=".5" stroke-linecap="round"></line>
-          <circle cx="50" cy="31" r=".9" fill="#4FA3E0"></circle>
-          <circle cx="50" cy="69" r=".9" fill="#4FA3E0"></circle>
-          <circle cx="31" cy="50" r=".9" fill="#4FA3E0"></circle>
-          <circle cx="69" cy="50" r=".9" fill="#4FA3E0"></circle>
-        </svg>
-        <div class="logo-c"><img src="assets/logo-round.png" alt="Skill4Future"></div>
-      </div>
-    </div>
-    <span class="hint">Klicke auf einen Bereich, um einzutauchen.</span>
-  </section>
-
-  <section id="bereiche" class="areas">
-    <div class="areas__in">
-      <div class="areas__head">
-        <div class="areas__intro">
-          <span class="kicker" id="kicker"></span>
-          <h2 id="areaName"></h2>
-          <p class="areas__lead" id="areaLead"></p>
-        </div>
-        <div class="tabs" id="tabs" role="group" aria-label="Bereich wählen"></div>
-      </div>
-      <div id="topics"></div>
-    </div>
-  </section>
-
-  <section id="alle" class="all">
-    <h2>Alle Themen auf einen Blick</h2>
-    <div class="all__grid" id="allGrid"></div>
-  </section>
+  <div class="home" id="alle">
+    <section id="geld" aria-labelledby="h-geld">
+      <h2 id="h-geld">Mit Geld umgehen</h2>
+      <ul class="cards">{{KARTEN_GELD}}</ul>
+    </section>
+    <section id="leben" aria-labelledby="h-leben">
+      <h2 id="h-leben">Leben und Beruf</h2>
+      <ul class="cards cards--3">{{KARTEN_LEBEN}}</ul>
+    </section>
+    <p class="home__dl">Zum Ausdrucken: <a href="downloads.html">Vorlagen für Budget, Bewerbung und Umzug</a></p>
+  </div>
 </main>

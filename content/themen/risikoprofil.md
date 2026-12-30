@@ -4,7 +4,7 @@ bereich: investition
 titel: Risikoprofil und Anlagestrategie
 kurztitel: Risikoprofil
 icon: 🎯
-reihenfolge: 7
+reihenfolge: 3
 verwandt: vorsorgeluecke, strategien, aktien
 stand: Oktober 2026
 ---
@@ -44,6 +44,23 @@ Bei gleichem Betrag kann die passende Strategie völlig unterschiedlich sein. En
 - **Das Profil nie überprüfen:** Lebenslagen ändern sich.
 - **Nur auf Rendite schauen:** Mehr Rendite gibt es nur mit mehr Risiko.
 - **Fragebogen beschönigen:** Ein ehrliches Profil schützt dich.
+
+## Kurztest
+? Du brauchst dein Geld in zwei Jahren. Gehört es in Aktien?
+- Ja, zwei Jahre reichen immer
++ Nein, die Zeit ist zu kurz
+- Ja, wenn die Börse gerade steigt
+= Für Geld, das du in weniger als drei bis fünf Jahren brauchst, sind Aktien zu unsicher.
+? Was ist der Unterschied zwischen Risikofähigkeit und Risikobereitschaft?
++ Was du dir leisten kannst und was du aushältst
+- Was die Bank will und was du willst
+- Es gibt keinen
+= Beides muss passen: dein Geldbeutel und deine Nerven.
+? Welche Frage zeigt am ehesten, wie viel Risiko zu dir passt?
+- Wie hoch war die Rendite im letzten Jahr?
+- Was kaufen meine Freunde?
++ Was mache ich, wenn mein Depot um 30 % fällt?
+= In guten Zeiten überschätzen sich viele.
 
 ## Checkliste
 - [ ] Ich habe einen Notgroschen.
