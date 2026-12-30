@@ -11,9 +11,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/site.css?v=6">
-<link rel="stylesheet" href="assets/index.css?v=6">
-<script src="assets/theme.js?v=6"></script>
+<link rel="stylesheet" href="assets/site.css?v=7">
+<link rel="stylesheet" href="assets/index.css?v=7">
+<script src="assets/theme.js?v=7"></script>
 </head>
 <body data-id="index">
 
@@ -35,22 +35,35 @@
 <div id="inhalt" tabindex="-1">
 <main>
   <section class="start">
-    <h1>Was dir die Schule nicht beigebracht hat.</h1>
-    <p class="lead">Lerne in wenigen Minuten, wie du mit Geld umgehst und deinen Alltag meisterst. Danach testest du dich selbst. Alles ist gratis, ohne Anmeldung.</p>
-    <div class="start__cta">
-      <a class="btn" href="#alle">Lernen</a>
-      <a class="btn btn--ghost" href="test.html">Test machen</a>
+    <div class="start__in">
+      <div class="start__text">
+        <h1>Was dir die Schule nicht beigebracht hat.</h1>
+        <p>Lerne in wenigen Minuten, wie du mit Geld umgehst und deinen Alltag meisterst. Gratis und ohne Anmeldung.</p>
+        <div class="start__cta">
+          <a class="btn btn--light" href="#alle">Thema wählen</a>
+          <a class="btn btn--outline-light" href="test.html">Test machen</a>
+        </div>
+      </div>
+      <div class="probe" id="probe"></div>
     </div>
   </section>
   <div class="home" id="alle">
-    <section id="geld" aria-labelledby="h-geld">
-      <h2 id="h-geld">Mit Geld umgehen</h2>
-      <ul class="cards"><li><a class="card" href="lernen/geld-im-alltag.html"><span class="card__ic" aria-hidden="true">🧾</span><strong>Geld im Alltag</strong><span>Lohnabrechnung lesen, Budget machen, Schulden vermeiden, Steuern ausfüllen.</span><small>4 Themen</small></a></li><li><a class="card" href="lernen/versicherungen.html"><span class="card__ic" aria-hidden="true">🛡️</span><strong>Versicherungen</strong><span>Was du brauchst, was du weglassen kannst und wer im Schadenfall zahlt.</span><small>8 Themen</small></a></li><li><a class="card" href="lernen/vorsorge.html"><span class="card__ic" aria-hidden="true">🏛️</span><strong>Vorsorge</strong><span>AHV, Pensionskasse und Säule 3a: So funktioniert das Geld fürs Alter.</span><small>6 Themen</small></a></li><li><a class="card" href="lernen/geld-anlegen.html"><span class="card__ic" aria-hidden="true">📈</span><strong>Sparen und anlegen</strong><span>Vom Notgroschen bis zu Aktien und ETFs, mit Chancen und Risiken.</span><small>14 Themen</small></a></li></ul>
-    </section>
-    <section id="leben" aria-labelledby="h-leben">
-      <h2 id="h-leben">Leben und Beruf</h2>
-      <ul class="cards cards--3"><li><a class="card" href="lernen/persoenlichkeit.html"><span class="card__ic" aria-hidden="true">🧠</span><strong>Persönlichkeit</strong><span>Stärken kennen, Ziele erreichen und mit Stress umgehen.</span><small>4 Themen</small></a></li><li><a class="card" href="lernen/alltag.html"><span class="card__ic" aria-hidden="true">🏠</span><strong>Alltag</strong><span>Wohnen, essen, organisieren, miteinander reden und Behördliches erledigen.</span><small>6 Themen</small></a></li><li><a class="card" href="lernen/beruf.html"><span class="card__ic" aria-hidden="true">💼</span><strong>Beruf</strong><span>Den passenden Weg finden, dich bewerben und den Vertrag verstehen.</span><small>5 Themen</small></a></li></ul>
-    </section>
+    <div class="suche" id="sucheBox" hidden>
+      <label for="suche">Was willst du wissen?</label>
+      <input id="suche" type="search" placeholder="Zum Beispiel Krankenkasse, Miete oder Steuern" autocomplete="off">
+      <p class="suche__info" id="sucheInfo" role="status"></p>
+      <ul class="treffer" id="treffer"></ul>
+    </div>
+    <div id="bereiche">
+      <section id="geld" aria-labelledby="h-geld">
+        <h2 id="h-geld">Mit Geld umgehen</h2>
+        <ul class="cards"><li><a class="card" data-lb="geld-im-alltag" href="lernen/geld-im-alltag.html"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 3v18l2.4-1.6L9.7 21l2.3-1.6 2.3 1.6 2.3-1.6L19 21V3l-2.4 1.6L14.3 3 12 4.6 9.7 3 7.4 4.6zM9 9.5h6M9 13.5h6"></path></svg></span><strong>Geld im Alltag</strong><span>Lohnabrechnung lesen, Budget machen, Schulden vermeiden, Steuern ausfüllen.</span><small>4 Themen</small></a></li><li><a class="card" data-lb="versicherungen" href="lernen/versicherungen.html"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4.5 5.8v5.7c0 4.7 3.1 8.1 7.5 9.5 4.4-1.4 7.5-4.8 7.5-9.5V5.8zM9 12l2.2 2.2L15.3 10"></path></svg></span><strong>Versicherungen</strong><span>Was du brauchst, was du weglassen kannst und wer im Schadenfall zahlt.</span><small>8 Themen</small></a></li><li><a class="card" data-lb="vorsorge" href="lernen/vorsorge.html"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 9.5 12 4l8.5 5.5zM6 12.5V17M10 12.5V17M14 12.5V17M18 12.5V17M4 20h16"></path></svg></span><strong>Vorsorge</strong><span>AHV, Pensionskasse und Säule 3a: So funktioniert das Geld fürs Alter.</span><small>6 Themen</small></a></li><li><a class="card" data-lb="geld-anlegen" href="lernen/geld-anlegen.html"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20h16M4.5 15.5l5-5 4 3.5 6-7.5M15 6.5h4.5V11"></path></svg></span><strong>Sparen und anlegen</strong><span>Vom Notgroschen bis zu Aktien und ETFs, mit Chancen und Risiken.</span><small>14 Themen</small></a></li></ul>
+      </section>
+      <section id="leben" aria-labelledby="h-leben">
+        <h2 id="h-leben">Leben und Beruf</h2>
+        <ul class="cards cards--3"><li><a class="card" data-lb="persoenlichkeit" href="lernen/persoenlichkeit.html"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4a4 4 0 1 1 0 8 4 4 0 0 1 0-8zM4.5 20.5a7.5 7.5 0 0 1 15 0"></path></svg></span><strong>Persönlichkeit</strong><span>Stärken kennen, Ziele erreichen und mit Stress umgehen.</span><small>4 Themen</small></a></li><li><a class="card" data-lb="alltag" href="lernen/alltag.html"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 11 12 4l8.5 7M6 9.5V20h12V9.5M10 20v-5.5h4V20"></path></svg></span><strong>Alltag</strong><span>Wohnen, essen, organisieren, miteinander reden und Behördliches erledigen.</span><small>6 Themen</small></a></li><li><a class="card" data-lb="beruf" href="lernen/beruf.html"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4.5 7.5h15a1.5 1.5 0 0 1 1.5 1.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18V9a1.5 1.5 0 0 1 1.5-1.5zM8.5 7.5V6A1.5 1.5 0 0 1 10 4.5h4A1.5 1.5 0 0 1 15.5 6v1.5M3 12.5h18"></path></svg></span><strong>Beruf</strong><span>Den passenden Weg finden, dich bewerben und den Vertrag verstehen.</span><small>5 Themen</small></a></li></ul>
+      </section>
+    </div>
     <p class="home__dl">Zum Ausdrucken: <a href="downloads.html">Vorlagen für Budget, Bewerbung und Umzug</a></p>
   </div>
 </main>
@@ -64,5 +77,8 @@
   </div>
 </footer>
 
+<script src="assets/fragen.js?v=7"></script>
+<script src="assets/suche.js?v=7"></script>
+<script src="assets/start.js?v=7"></script>
 </body>
 </html>

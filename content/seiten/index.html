@@ -2,26 +2,39 @@
 titel: Skill4Future – Kompetenzen fürs Leben
 beschreibung: Gratis lernen und selber testen: Geld, Versicherungen, Vorsorge, Alltag und Beruf in der Schweiz. Ohne Konto, ohne Datenspeicherung.
 css: index
-js:
+js: fragen, suche, start
 ---
 <main>
   <section class="start">
-    <h1>Was dir die Schule nicht beigebracht hat.</h1>
-    <p class="lead">Lerne in wenigen Minuten, wie du mit Geld umgehst und deinen Alltag meisterst. Danach testest du dich selbst. Alles ist gratis, ohne Anmeldung.</p>
-    <div class="start__cta">
-      <a class="btn" href="#alle">Lernen</a>
-      <a class="btn btn--ghost" href="test.html">Test machen</a>
+    <div class="start__in">
+      <div class="start__text">
+        <h1>Was dir die Schule nicht beigebracht hat.</h1>
+        <p>Lerne in wenigen Minuten, wie du mit Geld umgehst und deinen Alltag meisterst. Gratis und ohne Anmeldung.</p>
+        <div class="start__cta">
+          <a class="btn btn--light" href="#alle">Thema wählen</a>
+          <a class="btn btn--outline-light" href="test.html">Test machen</a>
+        </div>
+      </div>
+      <div class="probe" id="probe"></div>
     </div>
   </section>
   <div class="home" id="alle">
-    <section id="geld" aria-labelledby="h-geld">
-      <h2 id="h-geld">Mit Geld umgehen</h2>
-      <ul class="cards">{{KARTEN_GELD}}</ul>
-    </section>
-    <section id="leben" aria-labelledby="h-leben">
-      <h2 id="h-leben">Leben und Beruf</h2>
-      <ul class="cards cards--3">{{KARTEN_LEBEN}}</ul>
-    </section>
+    <div class="suche" id="sucheBox" hidden>
+      <label for="suche">Was willst du wissen?</label>
+      <input id="suche" type="search" placeholder="Zum Beispiel Krankenkasse, Miete oder Steuern" autocomplete="off">
+      <p class="suche__info" id="sucheInfo" role="status"></p>
+      <ul class="treffer" id="treffer"></ul>
+    </div>
+    <div id="bereiche">
+      <section id="geld" aria-labelledby="h-geld">
+        <h2 id="h-geld">Mit Geld umgehen</h2>
+        <ul class="cards">{{KARTEN_GELD}}</ul>
+      </section>
+      <section id="leben" aria-labelledby="h-leben">
+        <h2 id="h-leben">Leben und Beruf</h2>
+        <ul class="cards cards--3">{{KARTEN_LEBEN}}</ul>
+      </section>
+    </div>
     <p class="home__dl">Zum Ausdrucken: <a href="downloads.html">Vorlagen für Budget, Bewerbung und Umzug</a></p>
   </div>
 </main>
