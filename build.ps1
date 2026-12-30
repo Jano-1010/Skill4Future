@@ -163,8 +163,8 @@ foreach ($b in $cfg.bereiche) { $bereiche[$b.id] = $b }
 $rahmen = Read-Utf8 (Join-Path $root 'content/_rahmen.html')
 # Setzt einen Inhalt in den gemeinsamen Rahmen (Kopf, Menü, Fusszeile) und schreibt die Seite.
 function Write-Page($ziel, $rootPfad, $id, $titel, $desc, $css, $js, $main) {
-  $cssHtml = ($css | Where-Object { $_ } | ForEach-Object { '<link rel="stylesheet" href="{{ROOT}}assets/' + $_ + '.css?v=7">' + "`n" }) -join ''
-  $jsHtml = ($js | Where-Object { $_ } | ForEach-Object { '<script src="{{ROOT}}assets/' + $_ + '.js?v=7"></script>' + "`n" }) -join ''
+  $cssHtml = ($css | Where-Object { $_ } | ForEach-Object { '<link rel="stylesheet" href="{{ROOT}}assets/' + $_ + '.css?v=8">' + "`n" }) -join ''
+  $jsHtml = ($js | Where-Object { $_ } | ForEach-Object { '<script src="{{ROOT}}assets/' + $_ + '.js?v=8"></script>' + "`n" }) -join ''
   $h = $rahmen.Replace('{{CSS}}', $cssHtml).Replace('{{JS}}', $jsHtml).Replace('{{MAIN}}', $main.TrimEnd())
   # Aktiven Menüpunkt kennzeichnen
   $nav = $(if ($ziel -match '^(lernen|themen|pfade)/') { 'lernen' } elseif ($id -eq 'test') { 'testen' } elseif ($id -eq 'downloads') { 'vorlagen' } else { '' })
