@@ -833,10 +833,11 @@
 
   var id = document.body.getAttribute("data-id");
   var defs = C[id];
-  var sec = document.querySelector("section.example");
+  var sec = document.querySelector(".example .step__in");
   if (!defs || !sec) { return; }
-  var h2 = sec.querySelector("h2");
-  var ref = h2 ? h2.nextSibling : sec.firstChild;
+  var ref = sec.firstChild;
+  var hinweis = sec.parentNode.querySelector("summary small");
+  if (hinweis) { hinweis.textContent = "mit Rechner"; }
   defs.forEach(function (d, i) {
     sec.insertBefore(build(d, i), ref);
   });

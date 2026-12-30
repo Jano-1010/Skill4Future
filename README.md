@@ -3,8 +3,6 @@ Kompetenzen fürs Leben.
 
 Gratis Lernplattform für junge Menschen (ca. 15–25) in der Schweiz am Übergang von der Schule in Beruf und Erwachsenenleben. «Was dir die Schule nicht beigebracht hat.»
 
-Website: https://jano-1010.github.io/Skill4Future/
-
 ## Grundsätze
 
 - **Reine Lernbasis:** kein Login, kein Shop, keine Preise. Alle Inhalte sind gratis.
@@ -15,8 +13,8 @@ Website: https://jano-1010.github.io/Skill4Future/
 
 Die Navigation hat drei Punkte: **Lernen, Testen, Vorlagen**.
 
-1. **Lernen:** Startseite mit 7 Lernbereichen, zuerst die vier Geldthemen. Jeder Bereich hat eine Seite unter `lernen/` mit der Liste seiner Themen.
-2. **47 Themenseiten:** Auf einen Blick, So funktioniert's, Beispiel, Häufige Fehler, Kurztest mit drei Fragen, Checkliste, Quellen
+1. **Lernen:** Startseite mit 7 Lernbereichen, zuerst die vier Geldthemen. Jeder Bereich hat eine Seite unter `lernen/` mit der Liste seiner Themen und eine eigene Farbe (unten in `assets/site.css`). Die Startseite hat eine Themensuche und eine Frage zum Ausprobieren.
+2. **47 Themenseiten** als kurze Lektionen: Das Wichtigste ist sofort sichtbar, der Rest sind aufklappbare Schritte. Aufbau: Auf einen Blick, So funktioniert's, Beispiel, Häufige Fehler, Kurztest mit drei Fragen, Checkliste, Quellen
 3. **Testen** (`test.html`): zehn zufällige Fragen aus einem Lernbereich oder gemischt, mit Erklärung zu jeder Antwort. Die Fragen stammen aus den Kurztests der Themen. `test.html?bereich=vorsorge` startet direkt.
 4. **Vorlagen:** Gratis-PDFs zum Ausdrucken
 
@@ -34,8 +32,8 @@ Zusätzlich gibt es den Einstiegs-Check (`einstieg.html`, verlinkt beim Test) un
 | `downloads/*.pdf` | Gratis-Vorlagen. Das Repository ist öffentlich |
 | `content/_rahmen.html` | Gemeinsamer Rahmen aller Seiten: Kopf, Menü, Fusszeile, Sicherheitsregeln |
 | `content/_thema.html`, `content/_bereich.html`, `content/_pfad.html` | Vorlagen für Themen-, Bereichs- und Lernpfadseiten |
-| `build.ps1` | Erzeugt alle Seiten sowie `assets/nodes.js` und `assets/fragen.js` aus `content/` |
-| `*.html`, `lernen/`, `themen/`, `pfade/`, `assets/nodes.js`, `assets/fragen.js` | **Erzeugt, nicht von Hand bearbeiten** |
+| `build.ps1` | Erzeugt alle Seiten sowie `assets/nodes.js` und `assets/fragen.js` und `assets/suche.js` aus `content/` |
+| `*.html`, `lernen/`, `themen/`, `pfade/`, `assets/nodes.js`, `assets/fragen.js`, `assets/suche.js` | **Erzeugt, nicht von Hand bearbeiten** |
 | `assets/*.css`, `assets/*.js` | Gestaltung und Funktionen (`rechner.js`: Rechner pro Thema-ID) |
 | `assets/fonts/` | Schriften, lokal eingebunden (SIL Open Font License) |
 

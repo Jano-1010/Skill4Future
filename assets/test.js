@@ -19,6 +19,15 @@
     b.addEventListener("click", fn);
     return b;
   }
+  function symbol(d) {
+    var ns = "http://www.w3.org/2000/svg", h = el("span", "ic"), s = document.createElementNS(ns, "svg"), p = document.createElementNS(ns, "path");
+    h.setAttribute("aria-hidden", "true");
+    s.setAttribute("viewBox", "0 0 24 24");
+    p.setAttribute("d", d);
+    s.appendChild(p);
+    h.appendChild(s);
+    return h;
+  }
   function mischen(a) {
     a = a.slice();
     for (var i = a.length - 1; i > 0; i--) {
@@ -54,7 +63,13 @@
       box.appendChild(el("h2", "", name));
       var w = el("div", "wahl");
       if (mix) { w.appendChild(knopf(mix.titel, "wide", function () { start(mix); })); }
-      liste.forEach(function (g) { w.appendChild(knopf(g.titel, "", function () { start(g); })); });
+      liste.forEach(function (g) {
+        var b = knopf("", "", function () { start(g); });
+        b.setAttribute("data-lb", g.id);
+        b.appendChild(symbol(g.icon));
+        b.appendChild(el("span", "", g.titel));
+        w.appendChild(b);
+      });
       box.appendChild(w);
     }
     function mix(name, liste) {

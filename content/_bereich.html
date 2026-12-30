@@ -1,7 +1,11 @@
-<main class="ber">
-  <a class="ber__back" href="{{ROOT}}index.html#alle">Alle Bereiche</a>
-  <h1>{{NAME}}</h1>
-  <p class="ber__lead">{{TEXT}}</p>
-  {{LISTE}}
-  {{TESTBOX}}
+<main class="ber" data-lb="{{LB}}">
+  <div class="ber__hero tint"><div class="ber__in">
+    <nav class="crumbs" aria-label="Pfad"><a href="{{ROOT}}index.html#alle">Alle Bereiche</a></nav>
+    <div class="ber__head">{{ICON}}<h1>{{NAME}}</h1></div>
+    <p class="ber__lead">{{TEXT}}</p>
+  </div></div>
+  <div class="ber__in">
+    {{LISTE}}
+    {{TESTBOX}}
+  </div>
 </main>

@@ -117,8 +117,30 @@ html:not([data-theme="dark"]) .theme-sw .i-sun{stroke:var(--s4f-fill);}
 }
 
 /* Hinweis auf den Test */
-.testbox{display:flex;justify-content:space-between;align-items:center;gap:20px;margin:36px 0;padding:22px 24px;border-radius:12px;background:var(--s4f-akzent-hell);}
+.testbox{display:flex;justify-content:space-between;align-items:center;gap:20px;margin:36px 0;padding:22px 24px;border-radius:16px;background:var(--c-bg);}
 .testbox p{margin:0;font-size:18px;line-height:1.45;}
-.testbox strong{display:block;font-family:var(--font-heading);font-size:22px;font-weight:600;color:var(--s4f-blau);}
+.testbox strong{display:block;font-family:var(--font-heading);font-size:22px;font-weight:600;color:var(--c);}
 .testbox .btn{flex-shrink:0;}
 @media (max-width:560px){.testbox{flex-direction:column;align-items:stretch;text-align:left;}.testbox .btn{text-align:center;}}
+
+/* Eine Farbe pro Lernbereich: --c für Text und Symbole, --c-bg für Flächen */
+:root{--c:var(--s4f-blau);--c-bg:var(--s4f-blau-100);}
+[data-lb="geld-im-alltag"]{--c:#164782;--c-bg:#E3EDF8;}
+html[data-theme="dark"] [data-lb="geld-im-alltag"]{--c:#9CC6F5;--c-bg:color-mix(in srgb,#9CC6F5 13%,#111E33);}
+[data-lb="versicherungen"]{--c:#0B5D57;--c-bg:#DFF2EF;}
+html[data-theme="dark"] [data-lb="versicherungen"]{--c:#7FD3C9;--c-bg:color-mix(in srgb,#7FD3C9 13%,#111E33);}
+[data-lb="vorsorge"]{--c:#56399A;--c-bg:#ECE7F8;}
+html[data-theme="dark"] [data-lb="vorsorge"]{--c:#C3B1F2;--c-bg:color-mix(in srgb,#C3B1F2 13%,#111E33);}
+[data-lb="geld-anlegen"]{--c:#2A6327;--c-bg:#E3F2DF;}
+html[data-theme="dark"] [data-lb="geld-anlegen"]{--c:#9BD68F;--c-bg:color-mix(in srgb,#9BD68F 13%,#111E33);}
+[data-lb="persoenlichkeit"]{--c:#97285A;--c-bg:#FAE6EE;}
+html[data-theme="dark"] [data-lb="persoenlichkeit"]{--c:#F2A3C3;--c-bg:color-mix(in srgb,#F2A3C3 13%,#111E33);}
+[data-lb="alltag"]{--c:#83460A;--c-bg:#FBEBD7;}
+html[data-theme="dark"] [data-lb="alltag"]{--c:#F0BD85;--c-bg:color-mix(in srgb,#F0BD85 13%,#111E33);}
+[data-lb="beruf"]{--c:#9A3522;--c-bg:#FBE6E1;}
+html[data-theme="dark"] [data-lb="beruf"]{--c:#F3AC9D;--c-bg:color-mix(in srgb,#F3AC9D 13%,#111E33);}
+.tint{background:var(--c-bg);}
+.ic{flex-shrink:0;width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:var(--s4f-flaeche);color:var(--c);}
+.ic svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:16px;color:var(--s4f-text);}
+.crumbs a{color:inherit;text-underline-offset:3px;}

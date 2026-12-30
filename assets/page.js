@@ -16,25 +16,85 @@
   var printBtn = document.getElementById("printBtn");
   if (printBtn) { printBtn.addEventListener("click", function () { window.print(); }); }
 
-  // Kurztest: sofortige Rückmeldung pro Frage
-  Array.prototype.forEach.call(document.querySelectorAll(".quiz"), function (q) {
+  function knopf(text, cls, fn) {
+    var k = document.createElement("button");
+    k.type = "button"; k.className = cls; k.textContent = text;
+    k.addEventListener("click", fn);
+    return k;
+  }
+
+  // Schritte: «Weiter» schliesst den aktuellen und öffnet den nächsten
+  var steps = Array.prototype.slice.call(document.querySelectorAll(".step"));
+  function oeffnen(s) {
+    s.open = true;
+    var kopf = s.querySelector("summary");
+    kopf.focus({ preventScroll: true });
+    kopf.scrollIntoView({ block: "start" });
+  }
+  steps.forEach(function (s, i) {
+    var n = steps[i + 1];
+    if (!n || n.classList.contains("sources")) { return; }
+    var p = document.createElement("div");
+    p.className = "step__weiter";
+    p.appendChild(knopf("Weiter: " + n.querySelector("h2").textContent.split(":")[0], "btn", function () {
+      s.open = false;
+      s.classList.add("is-done");
+      oeffnen(n);
+    }));
+    p.hidden = !!s.querySelector(".quiz");  // im Kurztest erst nach der letzten Frage
+    s.querySelector(".step__in").appendChild(p);
+  });
+  function ausAdresse() {
+    var z = location.hash && document.getElementById(location.hash.slice(1));
+    if (z && z.classList.contains("step")) { oeffnen(z); }
+  }
+  window.addEventListener("hashchange", ausAdresse);
+  ausAdresse();
+  // Beim Drucken ist alles offen
+  var vorher = [];
+  window.addEventListener("beforeprint", function () {
+    vorher = steps.map(function (s) { return s.open; });
+    steps.forEach(function (s) { s.open = true; });
+  });
+  window.addEventListener("afterprint", function () { steps.forEach(function (s, i) { s.open = vorher[i]; }); });
+
+  // Kurztest: eine Frage nach der anderen, sofortige Rückmeldung
+  var quizze = Array.prototype.slice.call(document.querySelectorAll(".quiz")), richtig = 0;
+  quizze.forEach(function (q, nr) {
     var answers = Array.prototype.slice.call(q.querySelectorAll(".quiz__a"));
-    var why = q.querySelector(".quiz__why");
+    var why = q.querySelector(".quiz__why"), next = quizze[nr + 1];
+    if (nr > 0) { q.classList.add("is-later"); }
+    q.setAttribute("aria-label", "Frage " + (nr + 1) + " von " + quizze.length);
     answers.forEach(function (a) {
       a.addEventListener("click", function () {
         if (q.classList.contains("done")) { return; }
         var ok = a.getAttribute("data-ok") === "1";
+        if (ok) { richtig++; }
         q.classList.add("done");
         answers.forEach(function (x) {
           x.setAttribute("aria-disabled", "true");
           if (x.getAttribute("data-ok") === "1") { x.classList.add("is-right"); }
         });
         if (!ok) { a.classList.add("is-wrong"); }
-        if (why) {
-          var b = document.createElement("strong");
-          b.textContent = ok ? "Richtig. " : "Nicht ganz. ";
-          why.insertBefore(b, why.firstChild);
-          why.hidden = false;
+        var b = document.createElement("strong");
+        b.textContent = ok ? "Richtig. " : "Nicht ganz. ";
+        why.insertBefore(b, why.firstChild);
+        why.hidden = false;
+        if (next) {
+          q.appendChild(knopf("Nächste Frage", "btn btn--ghost btn--next", function () {
+            q.classList.add("is-later");
+            next.classList.remove("is-later");
+            next.querySelector(".quiz__a").focus();
+          }));
+        } else {
+          var e = document.createElement("p");
+          e.className = "quiz__why";
+          var s = document.createElement("strong");
+          s.textContent = richtig + " von " + quizze.length + " richtig.";
+          e.appendChild(s);
+          q.appendChild(e);
+          var w = q.closest(".step").querySelector(".step__weiter");
+          if (w) { w.hidden = false; }
         }
       });
     });
@@ -74,23 +134,4 @@
     if (pn) { pn.className = "pfad-leiste pfad-leiste--end"; pn.setAttribute("aria-label", "Lernpfad"); pn.textContent = ""; pn.appendChild(build()); }
   }
 
-  // Inhaltsverzeichnis: aktuellen Abschnitt hervorheben
-  var links = Array.prototype.slice.call(document.querySelectorAll(".toc a"));
-  var map = {};
-  links.forEach(function (a) { map[a.getAttribute("href").slice(1)] = a; });
-  if ("IntersectionObserver" in window && links.length) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (e.isIntersecting) {
-          links.forEach(function (a) { a.classList.remove("on"); });
-          var a = map[e.target.id];
-          if (a) { a.classList.add("on"); }
-        }
-      });
-    }, { rootMargin: "-90px 0px -65% 0px" });
-    Object.keys(map).forEach(function (sid) {
-      var el = document.getElementById(sid);
-      if (el) { io.observe(el); }
-    });
-  }
 })();

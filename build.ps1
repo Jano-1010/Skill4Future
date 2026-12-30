@@ -39,6 +39,7 @@ $linkEval = [System.Text.RegularExpressions.MatchEvaluator] {
 
 function Inline($s) {
   $s = Esc $s
+  $s = [regex]::Replace($s, '(\d) %', "`$1$([char]0xA0)%")  # Zahl und Prozentzeichen nicht trennen
   $s = [regex]::Replace($s, '`([^`]+)`', '<code>$1</code>')
   $s = [regex]::Replace($s, '\*\*(.+?)\*\*', '<strong>$1</strong>')
   $s = [regex]::Replace($s, '(?<![\*\w])\*(?!\s)([^*]+?)(?<!\s)\*(?![\*\w])', '<em>$1</em>')
@@ -46,6 +47,7 @@ function Inline($s) {
   return $s
 }
 function Plain($s) {
+  $s = [regex]::Replace($s, '(\d) %', "`$1$([char]0xA0)%")
   $s = [regex]::Replace($s, '\[([^\]]+)\]\(([^)]+)\)', '$1')
   $s = $s.Replace('**', '').Replace('`', '')
   $s = [regex]::Replace($s, '(?<![\*\w])\*(?!\s)([^*]+?)(?<!\s)\*(?![\*\w])', '$1')
@@ -149,6 +151,9 @@ function Render-Blocks($lines) {
   return $out.ToString()
 }
 
+# Einfarbiges Liniensymbol, Farbe kommt aus dem CSS
+function Icon($d) { return '<span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="' + $d + '"></path></svg></span>' }
+
 # ---------- Bereiche laden ----------
 $cfg = (Read-Utf8 (Join-Path $root 'content/bereiche.json')) | ConvertFrom-Json
 $bereiche = @{}
@@ -158,8 +163,8 @@ foreach ($b in $cfg.bereiche) { $bereiche[$b.id] = $b }
 $rahmen = Read-Utf8 (Join-Path $root 'content/_rahmen.html')
 # Setzt einen Inhalt in den gemeinsamen Rahmen (Kopf, Menü, Fusszeile) und schreibt die Seite.
 function Write-Page($ziel, $rootPfad, $id, $titel, $desc, $css, $js, $main) {
-  $cssHtml = ($css | Where-Object { $_ } | ForEach-Object { '<link rel="stylesheet" href="{{ROOT}}assets/' + $_ + '.css?v=6">' + "`n" }) -join ''
-  $jsHtml = ($js | Where-Object { $_ } | ForEach-Object { '<script src="{{ROOT}}assets/' + $_ + '.js?v=6"></script>' + "`n" }) -join ''
+  $cssHtml = ($css | Where-Object { $_ } | ForEach-Object { '<link rel="stylesheet" href="{{ROOT}}assets/' + $_ + '.css?v=7">' + "`n" }) -join ''
+  $jsHtml = ($js | Where-Object { $_ } | ForEach-Object { '<script src="{{ROOT}}assets/' + $_ + '.js?v=7"></script>' + "`n" }) -join ''
   $h = $rahmen.Replace('{{CSS}}', $cssHtml).Replace('{{JS}}', $jsHtml).Replace('{{MAIN}}', $main.TrimEnd())
   # Aktiven Menüpunkt kennzeichnen
   $nav = $(if ($ziel -match '^(lernen|themen|pfade)/') { 'lernen' } elseif ($id -eq 'test') { 'testen' } elseif ($id -eq 'downloads') { 'vorlagen' } else { '' })
@@ -268,7 +273,7 @@ foreach ($p in $lp.pfade) {
 $berTpl = Read-Utf8 (Join-Path $root 'content/_bereich.html')
 $lbVon = @{}      # Bereich -> Lernbereich
 $kartenLb = @{ geld = ''; leben = '' }
-$fragenJs = @(); $anzahlFragen = 0
+$fragenJs = @(); $sucheJs = @(); $anzahlFragen = 0
 function Testbox($lb) {
   return '<div class="testbox"><p><strong>Sitzt das Wissen?</strong>Zehn Fragen zum Gebiet «' + (Esc $lb.titel) + '».</p><a class="btn" href="{{ROOT}}test.html?bereich=' + $lb.id + '">Test machen</a></div>'
 }
@@ -293,22 +298,27 @@ foreach ($lb in $cfg.lernbereiche) {
     $liste += '<ul class="themen">'
     foreach ($t in @($topics | Where-Object { $_.bereich -eq $bid })) {
       $n++
-      $liste += '<li><a href="{{ROOT}}themen/' + $t.id + '.html">' + (Esc $t.titel) + '<small>' + $t.minutes + ' Min.</small></a></li>'
+      $liste += '<li><a href="{{ROOT}}themen/' + $t.id + '.html"><b>' + $n + '</b><span>' + (Esc $t.titel) + '</span><small>' + $t.minutes + ' Min.</small></a></li>'
       $fr = @(Get-Fragen $t | ForEach-Object {
         $anzahlFragen++
         '{"q":' + (JsStr (Plain $_.q)) + ',"a":[' + (($_.a | ForEach-Object { JsStr (Plain $_) }) -join ',') + '],"r":' + $_.r[0] + ',"w":' + (JsStr (Plain $_.w)) + '}'
       })
+      # Suche auf der Startseite: Einleitung und Kernpunkte
+      $kern = ($t.sections | Where-Object { $_.title -eq 'Auf einen Blick' } | ForEach-Object { $_.lines }) -join ' '
+      $sucheJs += '{"id":' + (JsStr $t.id) + ',"t":' + (JsStr $t.titel) + ',"b":' + (JsStr $lb.titel) + ',"lb":' + (JsStr $lb.id) + ',"s":' + (JsStr ((Plain ($t.leadFirst + ' ' + $kern)).ToLower())) + '}'
       $themenJs += '{"id":' + (JsStr $t.id) + ',"titel":' + (JsStr $t.titel) + ',"fragen":[' + ($fr -join ',') + ']}'
     }
     $liste += '</ul>'
   }
-  $fragenJs += '{"id":' + (JsStr $lb.id) + ',"block":' + (JsStr $lb.block) + ',"titel":' + (JsStr $lb.titel) + ',"themen":[' + "`n" + ($themenJs -join ",`n") + "`n]}"
-  $kartenLb[$lb.block] += '<li><a class="card" href="lernen/' + $lb.id + '.html"><span class="card__ic" aria-hidden="true">' + $lb.icon + '</span><strong>' + (Esc $lb.titel) + '</strong><span>' + (Esc $lb.text) + '</span><small>' + $n + ' Themen</small></a></li>'
-  $m = $berTpl.Replace('{{NAME}}', (Esc $lb.titel)).Replace('{{TEXT}}', (Esc $lb.text)).Replace('{{LISTE}}', $liste).Replace('{{TESTBOX}}', (Testbox $lb))
+  $fragenJs += '{"id":' + (JsStr $lb.id) + ',"icon":' + (JsStr $lb.icon) + ',"block":' + (JsStr $lb.block) + ',"titel":' + (JsStr $lb.titel) + ',"themen":[' + "`n" + ($themenJs -join ",`n") + "`n]}"
+  $kartenLb[$lb.block] += '<li><a class="card" data-lb="' + $lb.id + '" href="lernen/' + $lb.id + '.html">' + (Icon $lb.icon) + '<strong>' + (Esc $lb.titel) + '</strong><span>' + (Esc $lb.text) + '</span><small>' + $n + ' Themen</small></a></li>'
+  $m = $berTpl.Replace('{{LB}}', $lb.id).Replace('{{ICON}}', (Icon $lb.icon)).Replace('{{ANZAHL}}', [string]$n).Replace('{{NAME}}', (Esc $lb.titel)).Replace('{{TEXT}}', (Esc $lb.text)).Replace('{{LISTE}}', $liste).Replace('{{TESTBOX}}', (Testbox $lb))
   Write-Page ('lernen/' + $lb.id + '.html') '../' $lb.id ($lb.titel + ' – Skill4Future') $lb.text @('index') @() $m
 }
 foreach ($t in $topics) { if (-not $lbVon.ContainsKey($t.bereich)) { throw "Bereich ohne Lernbereich: $($t.bereich)" } }
 Write-Utf8 (Join-Path $root 'assets/fragen.js') ("// Automatisch erzeugt von build.ps1 aus den Kurztests in content/themen, nicht von Hand bearbeiten.`nwindow.S4F_FRAGEN = [`n" + ($fragenJs -join ",`n") + "`n];`n")
+
+Write-Utf8 (Join-Path $root 'assets/suche.js') ("// Automatisch erzeugt von build.ps1, nicht von Hand bearbeiten.`nwindow.S4F_SUCHE = [`n" + ($sucheJs -join ",`n") + "`n];`n")
 
 # ---------- Einzelseiten (content/seiten) ----------
 Get-ChildItem (Join-Path $root 'content/seiten') -Filter *.html | ForEach-Object {
@@ -327,7 +337,7 @@ $tpl = Read-Utf8 (Join-Path $root 'content/_thema.html')
 foreach ($t in $topics) {
   $lb = $lbVon[$t.bereich]
   $sb = New-Object System.Text.StringBuilder
-  $toc = New-Object System.Text.StringBuilder
+  $schritt = 0
 
   foreach ($s in $t.sections) {
     $sid = Slug $s.title
@@ -339,14 +349,27 @@ foreach ($t in $topics) {
     elseif ($tl -like 'quellen*') { $cls = 'sec sources' }
     elseif ($sid -like 'uebung*') { $cls = 'sec exercise' }
     elseif ($tl -like 'kurztest*') { $cls = 'sec quizsec' }
-    [void]$sb.Append('<section class="' + $cls + '" id="' + $sid + '"><h2>' + (Inline $s.title) + '</h2>' + "`n")
+    $inhalt = Render-Blocks $s.lines
+    # Fette Stichworte am Absatzanfang werden Zwischentitel, in Listen eine eigene Zeile
+    $inhalt = [regex]::Replace($inhalt, '<p><strong>([^<]+?)(?:[:.]|(?<=[?!]))</strong> ', '<h3>$1</h3><p>')
+    if ($cls -eq 'sec glance') {
+      [void]$sb.Append('<section class="' + $cls + '" id="' + $sid + '"><h2>Das Wichtigste in Kürze</h2>' + "`n" + $inhalt + "</section>`n<div class=`"steps`">`n")
+      continue
+    }
+    $inhalt = [regex]::Replace($inhalt, '<li><strong>([^<]+?):</strong> (?=\p{Lu}|«)', '<li><strong class="wort">$1</strong> ')
+    $anz = @($s.lines | Where-Object { $_ -match '^(- |\? )' }).Count
+    if ($cls -eq 'sec quizsec') { $anz = @($s.lines | Where-Object { $_ -match '^\? ' }).Count }
+    $info = ''
+    if ($cls -eq 'sec quizsec') { $info = "$anz Fragen" } elseif ($cls -eq 'sec checks') { $info = "$anz Punkte" } elseif ($tl -like 'häufige fehler*') { $info = "$anz Tipps" }
+    $nummer = $(if ($cls -eq 'sec sources') { '' } else { $schritt++; [string]$schritt })
+    [void]$sb.Append('<details class="step ' + $cls + '" id="' + $sid + '"><summary><b aria-hidden="true">' + $nummer + '</b><h2>' + (Inline $s.title) + '</h2><small>' + $info + '</small></summary><div class="step__in">' + "`n")
     if ($cls -eq 'sec checks') { [void]$sb.Append('<p class="progress" aria-live="polite"></p>' + "`n") }
-    [void]$sb.Append((Render-Blocks $s.lines))
+    [void]$sb.Append($inhalt)
     if ($cls -eq 'sec checks') { [void]$sb.Append('<button type="button" class="print-btn" id="printBtn">Drucken oder als PDF sichern</button><p class="hinweis">Deine Haken werden nicht gespeichert. Drucke die Seite aus, wenn du sie behalten willst.</p>' + "`n") }
     if ($cls -eq 'sec checks' -and $t.vorlage) { [void]$sb.Append('<p class="vorlage"><a href="../downloads/' + $t.vorlage + '.pdf" download>Gratis-Vorlage zum Thema herunterladen (PDF)</a></p>' + "`n") }
-    [void]$sb.Append('</section>' + "`n")
-    [void]$toc.Append('<li><a href="#' + $sid + '">' + (Inline $s.title) + '</a></li>')
+    [void]$sb.Append("</div></details>`n")
   }
+  [void]$sb.Append("</div>`n")
 
   $video = ''
   if ($t.video) {
@@ -368,12 +391,11 @@ foreach ($t in $topics) {
 
   $html = $tpl
   $html = $html.Replace('{{TITEL_RAW}}', (Esc $t.titel))
-  $html = $html.Replace('{{LB}}', $lb.id)
+  $html = $html.Replace('{{LB}}', $lb.id).Replace('{{LB_ICON}}', (Icon $lb.icon))
   $html = $html.Replace('{{LB_TITEL}}', (Esc $lb.titel))
   $html = $html.Replace('{{KURZ}}', (Esc $t.kurz))
   $html = $html.Replace('{{ICON}}', $t.icon)
   $html = $html.Replace('{{LEAD}}', $leadHtml)
-  $html = $html.Replace('{{TOC}}', $toc.ToString())
   $html = $html.Replace('{{VIDEO}}', $video)
   $html = $html.Replace('{{SECTIONS}}', $sb.ToString())
   $html = $html.Replace('{{TESTBOX}}', (Testbox $lb))
