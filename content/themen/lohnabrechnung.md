@@ -6,6 +6,7 @@ kurztitel: Erstes Gehalt
 icon: 🧾
 reihenfolge: 1
 verwandt: budget, unfall-uvg, saeule2, arbeitsvertrag
+planer: lohn
 stand: Dezember 2026
 ---
 Im Vertrag steht der Bruttolohn, auf dem Konto landet der Nettolohn. Dazwischen liegen Abzüge für Versicherungen, die dich bei Alter, Krankheit, Unfall und Arbeitslosigkeit schützen. Wer die Abrechnung lesen kann, bemerkt Fehler und plant mit der richtigen Zahl.

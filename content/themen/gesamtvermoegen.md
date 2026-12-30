@@ -6,6 +6,7 @@ kurztitel: Gesamtvermögen
 icon: 🔭
 reihenfolge: 6
 verwandt: saeule3a, saeule2, immobilien, diversifikation
+planer: vermoegen
 stand: Oktober 2026
 ---
 Zur Vermögensallokation gehört dein ganzes Vermögen: Sparkonto und Wertschriften, aber auch dein Guthaben in der Pensionskasse, in der Säule 3a und dein Wohneigentum. Wer das Gesamtbild betrachtet, erkennt Schieflagen, die ein Blick auf das Depot allein nicht zeigt.

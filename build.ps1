@@ -163,11 +163,11 @@ foreach ($b in $cfg.bereiche) { $bereiche[$b.id] = $b }
 $rahmen = Read-Utf8 (Join-Path $root 'content/_rahmen.html')
 # Setzt einen Inhalt in den gemeinsamen Rahmen (Kopf, Menü, Fusszeile) und schreibt die Seite.
 function Write-Page($ziel, $rootPfad, $id, $titel, $desc, $css, $js, $main) {
-  $cssHtml = ($css | Where-Object { $_ } | ForEach-Object { '<link rel="stylesheet" href="{{ROOT}}assets/' + $_ + '.css?v=8">' + "`n" }) -join ''
-  $jsHtml = ($js | Where-Object { $_ } | ForEach-Object { '<script src="{{ROOT}}assets/' + $_ + '.js?v=8"></script>' + "`n" }) -join ''
+  $cssHtml = ($css | Where-Object { $_ } | ForEach-Object { '<link rel="stylesheet" href="{{ROOT}}assets/' + $_ + '.css?v=9">' + "`n" }) -join ''
+  $jsHtml = ($js | Where-Object { $_ } | ForEach-Object { '<script src="{{ROOT}}assets/' + $_ + '.js?v=9"></script>' + "`n" }) -join ''
   $h = $rahmen.Replace('{{CSS}}', $cssHtml).Replace('{{JS}}', $jsHtml).Replace('{{MAIN}}', $main.TrimEnd())
   # Aktiven Menüpunkt kennzeichnen
-  $nav = $(if ($ziel -match '^(lernen|themen|pfade)/') { 'lernen' } elseif ($id -eq 'test') { 'testen' } elseif ($id -eq 'downloads') { 'vorlagen' } else { '' })
+  $nav = $(if ($ziel -match '^(lernen|themen|pfade)/') { 'lernen' } elseif ($id -eq 'test') { 'testen' } elseif ($id -like 'planer*') { 'planer' } elseif ($id -eq 'downloads') { 'vorlagen' } else { '' })
   $h = $h.Replace('data-nav="' + $nav + '"', 'aria-current="' + $(if ($nav -eq 'lernen') { 'true' } else { 'page' }) + '"')
   $h = [regex]::Replace($h, ' data-nav="[a-z]+"', '')
   $h = $h.Replace('{{ID}}', $id).Replace('{{TITEL}}', (Esc $titel)).Replace('{{DESC}}', (Esc $desc)).Replace('{{ROOT}}', $rootPfad)
@@ -210,7 +210,7 @@ Get-ChildItem (Join-Path $root 'content/themen') -Filter *.md | ForEach-Object {
     id = $id; bereich = $meta['bereich']; titel = $meta['titel']; kurz = $meta['kurztitel']
     icon = $meta['icon']; order = [int]$meta['reihenfolge']
     verwandt = @(($meta['verwandt'] -split ',') | ForEach-Object { $_.Trim() } | Where-Object { $_ })
-    video = $meta['video']; vorlage = $meta['vorlage']; stand = $(if ($meta['stand']) { $meta['stand'] } else { $STAND_DEFAULT })
+    video = $meta['video']; vorlage = $meta['vorlage']; planer = $meta['planer']; stand = $(if ($meta['stand']) { $meta['stand'] } else { $STAND_DEFAULT })
     lead = $lead; leadFirst = (Plain ($leadParas | Select-Object -First 1).Replace("`n", ' ').Trim())
     sections = $sections; minutes = [Math]::Max(1, [Math]::Ceiling($words / 190))
   }
@@ -398,7 +398,12 @@ foreach ($t in $topics) {
   $html = $html.Replace('{{LEAD}}', $leadHtml)
   $html = $html.Replace('{{VIDEO}}', $video)
   $html = $html.Replace('{{SECTIONS}}', $sb.ToString())
-  $html = $html.Replace('{{TESTBOX}}', (Testbox $lb))
+  $planer = ''
+  if ($t.planer) {
+    if (-not (Test-Path (Join-Path $root ('content/seiten/planer-' + $t.planer + '.html')))) { throw "Planer fehlt: $($t.planer) in $($t.id)" }
+    $planer = '<div class="testbox"><p><strong>Rechne mit deinen Zahlen</strong>Direkt hier ausfüllen und als Excel oder PDF herunterladen.</p><a class="btn" href="../planer-' + $t.planer + '.html">Planer öffnen</a></div>'
+  }
+  $html = $html.Replace('{{TESTBOX}}', $planer + (Testbox $lb))
   $html = $html.Replace('{{PREV}}', $prev)
   $html = $html.Replace('{{NEXT}}', $next)
   $html = $html.Replace('{{MIN}}', [string]$t.minutes)

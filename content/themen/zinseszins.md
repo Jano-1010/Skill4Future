@@ -6,6 +6,7 @@ kurztitel: Zinseszins
 icon: 🔁
 reihenfolge: 2
 verwandt: etf, saeule3a, sparkonto
+planer: spar
 stand: Oktober 2026
 ---
 Zinseszins bedeutet, dass du Erträge nicht nur auf dein Startkapital, sondern auch auf bereits erhaltene Erträge bekommst. Mit der Zeit wächst dein Vermögen immer schneller. Deshalb zählt beim Vermögensaufbau die Zeit oft mehr als die Höhe der Einzahlung.
